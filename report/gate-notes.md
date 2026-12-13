@@ -209,3 +209,39 @@ a pull can still serve the memory copy, so a change may not appear until he pull
 The fetch itself is one GET of the 348 KB file straight from Firebase, measured at 0.20-0.22 s, and the
 app waits 350 ms before it recreates the screen. In practice the new channel is on screen one to three
 seconds after the pull.
+
+### Admin panel: writing to the library as its owner
+
+The panel used to write to Firebase with no credential. It now signs in as the owner and sends the
+resulting ID token on every read and write.
+
+- Secrets: `FB_EMAIL`, `FB_PASS`, `FB_KEY` (the project's web API key). Missing any of them and a save
+  is refused with a plain message; the panel never falls back to an anonymous write.
+- Sign-in is `accounts:signInWithPassword`, the token is cached in the PANEL KV namespace with its
+  expiry, and a cached token with more than five minutes left is reused without a call.
+- Inside the last five minutes the worker refreshes with `securetoken.googleapis.com` using the stored
+  refresh token, and only signs in again if that fails.
+- If Firebase answers 401 or 403 to a read or a write, the worker forces a fresh token and retries the
+  same request once. A second refusal is reported as a permissions error, not a success.
+- The token goes on the URL as `?auth=<idToken>`; the ETag/if-match check still runs, so a concurrent
+  change is still refused with 412.
+
+Tested against the Realtime Database emulator with a ruleset of this shape:
+
+```json
+{"rules":{"amirTv":{"content":{"channels":{
+  ".read":"auth != null",
+  ".write":"auth != null && auth.uid === 'owner-uid'"}}}}}
+```
+
+Results: owner token 200; no credential 401; a different uid 401; a plain uid string 401. Through the
+panel code: load and rename succeed and land in the emulator, a second call reuses the cached token, a
+missing secret and a wrong password both come back as clear errors with nothing written, an expired
+token refreshes, and a token the server rejects is replaced and the request retried once.
+
+Two things to remember:
+- An upload replaces every binding on the script, so secrets disappear unless they are re-applied.
+  `deploy_admin.py` now checks for them and re-applies from `/tmp/adm/secrets.json` when it can, and
+  warns loudly when it cannot.
+- The logo tab reads the same file with the same token, and falls back to an anonymous read only when
+  there is no credential at all, so it keeps working before the rules are published.
