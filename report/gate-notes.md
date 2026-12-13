@@ -346,3 +346,20 @@ is built on, and the panel would be handing out its own inventory. It is not a s
 database rules, and it does not make the tree private: it means the parked ruleset is no longer the only
 thing standing between a stranger and his upstreams. A sealed record is still world-readable as
 ciphertext, so anyone holding the key can open it; rotating the key means rewriting every record.
+
+### Editing a live link
+
+The edit form on a link exposes the source itself: the field takes either a channel number plus a
+server, or a full upstream URL, and the User-Agent field beside it overrides whatever the panel would
+have detected. Saving rewrites the same record: same id, same channel key, so the `/s/` URL and every
+segment token a player already holds keep working. The panel keeps the slug it had, so even the cosmetic
+middle of the URL stays put when only the source changes.
+
+A typed User-Agent wins over the one detected during the check, and is stored with the link, so the gate
+sends it upstream on every playlist and segment request. Clearing the field goes back to the detected
+one rather than sending nothing.
+
+Checked end to end on a live link, through the panel itself: its source was pointed at a different
+working stream, the unchanged `/s/` URL served the new stream within ten seconds, the record and the
+panel entry both showed the new source and the typed User-Agent, and pointing it back restored the
+original playlist byte for byte.
