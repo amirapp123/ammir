@@ -1,0 +1,57 @@
+Whole library, folder by folder. Channels 1005, playing 793. Server entries 1054, playing 848.
+Each channel and each server entry was tested on its own as the app does: link, playlist, real segment.
+
+SERVER GOAL            | channels  17 playing  15 | servers  19 playing  14
+beIN SPORTS            | channels  11 playing  11 | servers  46 playing  41
+Shahid Sports          | channels   5 playing   0 | servers   5 playing   0
+ALWAN SPORTS           | channels  10 playing   9 | servers  28 playing   0
+ARABIC SPORT           | channels  31 playing  24 | servers  26 playing  21
+AL-KASS SPORT          | channels  12 playing  11 | servers  22 playing   5
+ALL SPORTS             | channels  23 playing  14 | servers  18 playing  16
+WWE                    | channels   2 playing   1 | servers   6 playing   1
+STARZPLAY              | channels  18 playing  10 | servers  16 playing  10
+THAMANIA SPORT         | channels   6 playing   6 | servers   6 playing   6
+TOD                    | channels  18 playing  16 | servers  18 playing  17
+Fajer                  | channels   0 playing   0 | servers   0 playing   0
+BEIN MEDIA             | channels  28 playing  20 | servers  25 playing  19
+MAX VIP                | channels   3 playing   2 | servers   3 playing   2
+MBC                    | channels  17 playing  17 | servers  31 playing  30
+MBC PLUS               | channels  52 playing  37 | servers  54 playing  52
+NEWS                   | channels  56 playing  42 | servers  49 playing  44
+DOCUMENTARY            | channels   0 playing   0 | servers   0 playing   0
+KIDS                   | channels  26 playing  15 | servers  14 playing  11
+Roya TV                | channels   0 playing   0 | servers   0 playing   0
+OSN MEDIA              | channels  49 playing  49 | servers  49 playing  47
+ROTANA                 | channels  18 playing  10 | servers  13 playing  12
+MAJESTIC               | channels  10 playing  10 | servers  10 playing  10
+NETFLIX                | channels  57 playing  57 | servers  56 playing  56
+WEYYAK                 | channels   0 playing   0 | servers   0 playing   0
+Radio                  | channels   4 playing   2 | servers   5 playing   3
+FOOD TV                | channels   0 playing   0 | servers   0 playing   0
+ACTORS                 | channels   0 playing   0 | servers   0 playing   0
+Al Majd                | channels  14 playing  12 | servers  14 playing  14
+BoxOffice              | channels  20 playing  10 | servers  10 playing  10
+SHAHID VIP             | channels 132 playing 101 | servers 101 playing  99
+HOME CINEMA            | channels  12 playing  12 | servers  12 playing  12
+MOVIES CHANNEL         | channels  13 playing  13 | servers  13 playing  13
+ART CHANNELS           | channels  13 playing  13 | servers   5 playing   5
+STC TV                 | channels   9 playing   8 | servers   8 playing   7
+SHAHSA                 | channels   6 playing   6 | servers   4 playing   2
+SHOWTIME               | channels   7 playing   7 | servers   7 playing   7
+FILM ARABIC            | channels   6 playing   4 | servers   5 playing   4
+مصر                    | channels  22 playing  18 | servers  26 playing  17
+السعودية               | channels  53 playing  40 | servers  60 playing  46
+المغرب                 | channels  12 playing  10 | servers  15 playing  10
+قطر                    | channels  16 playing   7 | servers  17 playing   5
+الإمارات               | channels  19 playing  14 | servers  22 playing  16
+البحرين                | channels   4 playing   4 | servers   4 playing   4
+الكويت                 | channels  11 playing   7 | servers  13 playing  12
+الأردن                 | channels  18 playing  15 | servers  22 playing  14
+تونس                   | channels   5 playing   4 | servers   5 playing   4
+ليبيا                  | channels   6 playing   4 | servers   7 playing   5
+الجزائر                | channels   8 playing   6 | servers  10 playing   5
+العراق                 | channels  59 playing  46 | servers  71 playing  53
+السودان                | channels   3 playing   2 | servers   3 playing   2
+لبنان                  | channels  34 playing  27 | servers  44 playing  33
+فلسطين                 | channels  19 playing  17 | servers  26 playing  24
+سوريا                  | channels  11 playing   8 | servers  11 playing   8
