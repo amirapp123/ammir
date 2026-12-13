@@ -303,3 +303,46 @@ Order it must be applied in, because the panel starts refusing saves the moment 
 
 Doing 4 before 3 leaves the panel unable to save and, if the uid is wrong, unable to save even with a
 token. Doing 1 to 3 first costs nothing: the panel simply keeps using the credential once it exists.
+
+## Where a link's upstream lives, and why a swap keeps the same URL
+
+A protected link has three possible homes for its record, and the gate reads them in this order:
+
+1. **Firebase** `amirTv/gate/links/<id>`, the sealed record. This is the source of truth, because it is
+   what the panel writes every time a link is created or edited.
+2. **KV** `c:<id>`, the older seed rows. Kept as a fallback for links whose record predates the panel
+   store or has never been edited since.
+3. **The script-carried `FALLBACK` table**, for the one link that could not be put anywhere else while
+   the KV write cap was exhausted.
+
+The order matters. The public URL is `/s/<id>/<slug>.m3u8`, and the gate looks a link up by the `<id>`
+alone; the slug in the middle is ignored, so renaming a channel never breaks a URL that has already
+been handed out. Because the record is keyed by that id and the panel's edit form rewrites it in place
+(same id, same channel key, new upstream), pointing a channel at a different server keeps the exact
+same public link and the same segment tokens. Nothing has to be redistributed.
+
+That only holds while Firebase is read first. With KV read first, a link that had a KV row kept serving
+the old upstream after an edit: the panel wrote the new record, the gate never looked at it, and the
+change looked like it had been ignored. Firebase is therefore read first, and KV only when there is no
+record. Verified on a live link whose KV row still pointed at its original server: the swap was visible
+through the unchanged `/s/` URL within one cache window, and reverting it put the link back.
+
+The record cache inside the worker holds a resolved link for up to 60 seconds, so an edit can take up to
+a minute to appear, and the same minute to disappear when it is reverted.
+
+An edit is refused, with the panel's own error message, when the new upstream cannot be read from
+Cloudflare at all. The existing link is left untouched in that case, which is the safe way round: a
+channel can be re-pointed only at a server the gate can actually reach.
+
+## Sealing the records
+
+`amirTv` is a world-readable tree, so every record the panel and the gate keep there is sealed with
+AES-GCM under `GATE_KEY` before it is written, and stored as `{"e": "<base64>"}`. That covers the link
+records, the panel index, the gate's settings row and the playlist mirror. The key is a 32-byte secret
+set on both workers; it never appears in the repository, in a page, or in a log.
+
+Why it exists: without it, anyone who knows the database URL could read every upstream address the app
+is built on, and the panel would be handing out its own inventory. It is not a substitute for the
+database rules, and it does not make the tree private: it means the parked ruleset is no longer the only
+thing standing between a stranger and his upstreams. A sealed record is still world-readable as
+ciphertext, so anyone holding the key can open it; rotating the key means rewriting every record.
