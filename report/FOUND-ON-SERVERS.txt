@@ -1,54 +1,51 @@
-Channels with no source in the library that exist on the Xtream account or the MAC portal and play (52)
+Channels with no source in the library that were found on the Xtream account or the MAC portal, shipped in appamir and verified playing through the gate (49)
 
-Alwan Sport 1 | xtream | Alwan Sport 1 4K | id 738894
-Alwan Sport 2 | xtream | Alwan Sport 2 4K | id 738893
-Alwan Sport 3 | xtream | Alwan Sport 3 4K | id 738892
-Alwan Sport 4 | xtream | Alwan Sport 4 4K | id 738891
-Alwan Sport 5 | xtream | Alwan Sport 5 4K | id 738890
-Alwan Sport 6 | xtream | Alwan Sport 6 4K | id 738889
-Alwan Sport 7 | xtream | Alwan Sport 7 4K | id 738888
-Alwan Sport 9 | xtream | Alwan Sport 9 4K | id 738886
-Alwan Sport 10 | xtream | Alwan Sport 10 4K | id 738885
-Arryadia | portal | MA┃ ARRYADIA HD | id 368694
-Sharjah Sport | xtream | Sports: Sharjah Sport | id 421592
-Dubai Racing 3 | xtream | UAE: Dubai Racing 3 | id 138413
-KSA 24 Sport HD | xtream | Sports: KSA 24 Sport HD | id 421593
-YAS Sports HD | xtream | UAE: YAS Sports FHD | id 138411
-Al Kass 6 | xtream | SPORTS: AL KASS 6 FHD | id 842670
-Al Kass 7 | xtream | SPORTS: AL KASS 7 FHD | id 842669
-Al Kass 8 | xtream | SPORTS: AL KASS 8 FHD | id 842668
-Al Kass 10 | xtream | SPORTS: AL KASS 10 FHD | id 865675
-Al Kass Shoof 1 | xtream | SPORTS: AL KASS SHOOF 1 FHD | id 842667
-Al Kass Shoof 2 | xtream | SPORTS: AL KASS SHOOF 2 FHD | id 842666
-Al Kass Shoof 3 | xtream | SPORTS: AL KASS SHOOF 3 FHD | id 865676
-Bahrain Sports 1 | xtream | Sports: Bahrain Sports 1 HD | id 421606
-AL ZAEEM FHD | portal | AR┃ SHAHID VIP AL ZAEEM | id 672345
-Al Hadath | xtream | NEWS: Al Arabiya Al Hadath (4K) | id 123413
-Al Araby TV | xtream | NEWS: Al Araby (4K) | id 123542
-Al Araby TV 2 | portal | AR┃ AL ARABY 2 4K | id 369169
-Al Ekhbariya | xtream | KSA: Saudi Al Ekhbariya (4K) | id 123336
-Al Sharqiya News | portal | AR┃ AL SHARQIYA NEWS 4K +6H | id 794853
-Al Jazeera 2 | xtream | NEWS: Al Jazeera Mobasher 2 FHD | id 718084
-Karamesh Kids | xtream | Kids: Karamesh Kids | id 40753
-Gulli arabic | xtream | Kids: Gulli arabic | id 40743
-GULLI-BIL-ARABIC | xtream | STC TV: GULLI-BIL-ARABIC | id 323661
-FIX&FOXI | xtream | STC TV: FIX&FOXI | id 748580
-Kidz Zone Max | xtream | STC TV: Kidz Zone Max | id 323688
-Boomerang UK | portal | UK┃ BOOMERANG HD | id 823754
-B4U PLUS FHD | xtream | IN: B4U PLUS | id 652802
-NETFLIX DRAMA 2 | xtream | NETFLIX DRAMA 2 | id 487993
-SHAHID TOM AND JERRY 4K | xtream | Kids: Shahid Tom and Jerry | id 776451
-SHAHID WANASAH BABY 4K | xtream | Kids: Shahid Wanasah Baby | id 776442
-SHAHID VIP | portal | AR┃ SHAHID VIP الثقافية | id 672384
-SHAHID VIP LIVE HD | portal | AR┃ SHAHID VIP الثقافية | id 672384
-SHAHID RAGEL WE SET SETTAT 4K | portal | AR┃ SHAHID VIP RAGEL WE SET SETTAT | id 672356
-ART MOVIES | xtream | ART MOVIES | id 849445
-ART AMERICA | xtream | ART AMERICA | id 849446
-ART MIXTA | xtream | ART MIXTA | id 849447
-ART MASR | xtream | ART MASR | id 849440
-ART MASR 2 | xtream | ART MASR 2 | id 849441
-ART TURKI | xtream | ART TURKI | id 849444
-ART LEBANON | xtream | ART LEBANON | id 849443
-ART SYRIA | xtream | ART SYRIA | id 849442
-STC TV Sport 1 | xtream | ٍSTC TV Sport 1 | id 597714
-Shasha Sport 3 FHD | xtream | Shasha Sport 3 FHD | id 843170
+Alwan Sport 1 | Alwan_Sport_1.m3u8 | xtream Alwan Sport 1 4K | id 738894 | 1920x1080 50fps 4051kbps
+Alwan Sport 2 | Alwan_Sport_2.m3u8 | xtream Alwan Sport 2 4K | id 738893 | 1920x1080 50fps 4177kbps
+Alwan Sport 3 | Alwan_Sport_3.m3u8 | xtream Alwan Sport 3 4K | id 738892 | 1920x1080 50fps 4132kbps
+Alwan Sport 4 | Alwan_Sport_4.m3u8 | xtream Alwan Sport 4 4K | id 738891 | 1920x1080 50fps 3913kbps
+Alwan Sport 5 | Alwan_Sport_5.m3u8 | xtream Alwan Sport 5 4K | id 738890 | 1920x1080 50fps 3447kbps
+Alwan Sport 6 | Alwan_Sport_6.m3u8 | xtream Alwan Sport 6 4K | id 738889 | 1920x1080 50fps 3445kbps
+Alwan Sport 7 | Alwan_Sport_7.m3u8 | xtream Alwan Sport 7 4K | id 738888 | 1920x1080 50fps 3380kbps
+Alwan Sport 9 | Alwan_Sport_9.m3u8 | xtream Alwan Sport 9 4K | id 738886 | 1920x1080 50fps 2529kbps
+Alwan Sport 10 | Alwan_Sport_10.m3u8 | xtream Alwan Sport 10 4K | id 738885 | 1920x1080 50fps 2506kbps
+Sharjah Sport | Sharjah_Sport.m3u8 | xtream Sports: Sharjah Sport | id 421592 | 1920x1080 25fps 6844kbps
+Dubai Racing 3 | Dubai_Racing_3.m3u8 | xtream UAE: Dubai Racing 3 | id 138413 | 1440x1080 25fps 3026kbps
+KSA 24 Sport HD | KSA_24_Sport_HD.m3u8 | xtream Sports: KSA 24 Sport HD | id 421593 | 1280x720 25fps 3763kbps
+YAS Sports HD | YAS_Sports_HD.m3u8 | xtream UAE: YAS Sports FHD | id 138411 | 1280x720 50fps 3257kbps
+Al Kass 6 | Al_Kass_6.m3u8 | xtream SPORTS: AL KASS 6 FHD | id 842670 | 1920x1080 50fps 6661kbps
+Al Kass 7 | Al_Kass_7.m3u8 | xtream SPORTS: AL KASS 7 FHD | id 842669 | 1920x1080 50fps 7027kbps
+Al Kass 8 | Al_Kass_8.m3u8 | xtream SPORTS: AL KASS 8 FHD | id 842668 | 1920x1080 50fps 4422kbps
+Al Kass 10 | Al_Kass_10.m3u8 | xtream SPORTS: AL KASS 10 FHD | id 865675 | 1920x1080 50fps 5980kbps
+Al Kass Shoof 1 | Al_Kass_Shoof_1.m3u8 | xtream SPORTS: AL KASS SHOOF 1 FHD | id 842667 | 1280x720 25fps 4225kbps
+Al Kass Shoof 2 | Al_Kass_Shoof_2.m3u8 | xtream SPORTS: AL KASS SHOOF 2 FHD | id 842666 | 1280x720 50fps 3477kbps
+Al Kass Shoof 3 | Al_Kass_Shoof_3.m3u8 | xtream SPORTS: AL KASS SHOOF 3 FHD | id 865676 | 1280x720 50fps 3350kbps
+AL ZAEEM FHD | AL_ZAEEM_FHD.m3u8 | portal AR┃ SHAHID VIP AL ZAEEM | id 672345 | 1920x1080 25fps 6207kbps
+Al Hadath | Al_Hadath-2.m3u8 | xtream NEWS: Al Arabiya Al Hadath (4K) | id 123413 | 1920x1080 25fps 3186kbps
+Al Araby TV | Al_Araby_TV.m3u8 | xtream NEWS: Al Araby (4K) | id 123542 | 1440x1080 25fps 2904kbps
+Al Araby TV 2 | Al_Araby_TV_2.m3u8 | portal AR┃ AL ARABY 2 4K | id 369169 | 1920x1080 25fps 3788kbps
+Al Ekhbariya | Al_Ekhbariya-2.m3u8 | xtream KSA: Saudi Al Ekhbariya (4K) | id 123336 | 1920x1080 25fps 6849kbps
+Al Sharqiya News | Al_Sharqiya_News.m3u8 | portal AR┃ AL SHARQIYA NEWS 4K +6H | id 794853 | 1920x1080 50fps 5762kbps
+Al Jazeera 2 | Al_Jazeera_2.m3u8 | xtream NEWS: Al Jazeera Mobasher 2 FHD | id 718084 | 1920x1080 25fps 1780kbps
+Karamesh Kids | Karamesh_Kids.m3u8 | xtream Kids: Karamesh Kids | id 40753 | 1280x720 25fps 1217kbps
+Gulli arabic | Gulli_arabic.m3u8 | xtream Kids: Gulli arabic | id 40743 | 1280x720 25fps 2374kbps
+GULLI-BIL-ARABIC | GULLI_BIL_ARABIC.m3u8 | xtream STC TV: GULLI-BIL-ARABIC | id 323661 | 1280x720 25fps 2374kbps
+FIX&FOXI | FIX_FOXI.m3u8 | xtream STC TV: FIX&FOXI | id 748580 | 896x504 25fps 1820kbps
+Kidz Zone Max | Kidz_Zone_Max.m3u8 | xtream STC TV: Kidz Zone Max | id 323688 | 1920x1080 25fps 5469kbps
+Boomerang UK | Boomerang_UK.m3u8 | portal UK┃ BOOMERANG HD | id 823754 | 1920x1080 25fps 5826kbps
+NETFLIX DRAMA 2 | NETFLIX_DRAMA_2.m3u8 | xtream NETFLIX DRAMA 2 | id 487993 | 1920x1080 23.976fps 1586kbps
+SHAHID TOM AND JERRY 4K | SHAHID_TOM_AND_JERRY_4K.m3u8 | xtream Kids: Shahid Tom and Jerry | id 776451 | 1920x1080 29.97fps 3098kbps
+SHAHID WANASAH BABY 4K | SHAHID_WANASAH_BABY_4K.m3u8 | xtream Kids: Shahid Wanasah Baby | id 776442 | 1920x1080 25fps 3042kbps
+SHAHID VIP | SHAHID_VIP.m3u8 | portal AR┃ SHAHID VIP الثقافية | id 672384 | 1920x1080 25fps 6207kbps
+SHAHID VIP LIVE HD | SHAHID_VIP_LIVE_HD.m3u8 | portal AR┃ SHAHID VIP الثقافية | id 672384 | 1920x1080 25fps 6207kbps
+SHAHID RAGEL WE SET SETTAT 4K | SHAHID_RAGEL_WE_SET_SETTAT_4K.m3u8 | portal AR┃ SHAHID VIP RAGEL WE SET SETTAT | id 672356 | 1920x1080 25fps 2824kbps
+ART MOVIES | ART_MOVIES.m3u8 | xtream ART MOVIES | id 849445 | 1280x720 25fps 1798kbps
+ART AMERICA | ART_AMERICA.m3u8 | xtream ART AMERICA | id 849446 | 1280x534 25fps 2341kbps
+ART MIXTA | ART_MIXTA.m3u8 | xtream ART MIXTA | id 849447 | 1280x720 25fps 1825kbps
+ART MASR | ART_MASR.m3u8 | xtream ART MASR | id 849440 | 1280x720 25fps 2557kbps
+ART MASR 2 | ART_MASR_2.m3u8 | xtream ART MASR 2 | id 849441 | 1280x720 25fps 2288kbps
+ART TURKI | ART_TURKI.m3u8 | xtream ART TURKI | id 849444 | 1280x720 25fps 2539kbps
+ART LEBANON | ART_LEBANON.m3u8 | xtream ART LEBANON | id 849443 | 1280x720 25fps 2415kbps
+ART SYRIA | ART_SYRIA.m3u8 | xtream ART SYRIA | id 849442 | 1280x720 25fps 2346kbps
+STC TV Sport 1 | STC_TV_Sport_1.m3u8 | xtream ٍSTC TV Sport 1 | id 597714 | 1280x720 50fps 3350kbps
+Shasha Sport 3 FHD | Shasha_Sport_3_FHD.m3u8 | xtream Shasha Sport 3 FHD | id 843170 | 1920x1080 25fps 6950kbps

@@ -21,3 +21,5 @@ SHAHID BAB AL HARA 4K | portal: AR┃ SHAHID VIP BAB AL HARA (id 672366)
 SHAHID NASER AL QASSABY 4K | portal: AR┃ SHAHID VIP NASER Al QASSABY (id 672339)
 SHAHID SELFIE 4K | portal: AR┃ SHAHID VIP SELFIE (id 672353)
 SHAHID MARAYA 4K | portal: AR┃ SHAHID VIP MARAYA (id 672365)
+Arryadia | portal: HR┃ ARRYADIA (id 368694) | playlist comes back but the segment delivers nothing, twice
+Bahrain Sports 1 | xtream: id 421606 | playlist comes back but the segment delivers nothing, twice
