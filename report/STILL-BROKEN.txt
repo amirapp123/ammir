@@ -1,423 +1,173 @@
-Channels that do not play (212), then server entries that do not play (206)
+Library state after the hunt.
 
--- channels
-SERVER GOAL | On Sports Live | TimeoutError
-SERVER GOAL | On Sports Max | TimeoutError
-Shahid Sports | SHAHID SPORT 1 | not a playlist (200)
-Shahid Sports | SHAHID SPORT 2 | not a playlist (200)
-Shahid Sports | SHAHID SPORT 3 | not a playlist (200)
-Shahid Sports | SHAHID SPORT 4 | not a playlist (200)
-Shahid Sports | SHAHID SPORT 5 | not a playlist (200)
-ALWAN SPORTS | Alwan Sport 8 | HTTP 403
-ARABIC SPORT | Sharjah Sport 1 | file dead
-ARABIC SPORT | Zamalek TV | segment HTTP 502
-ARABIC SPORT | Al Ahly TV | segment HTTP 502
-ARABIC SPORT | Dubai Racing 1 | HTTP 502
-ARABIC SPORT | Dubai Racing 2 | HTTP 502
-ARABIC SPORT | Dubai Sport 2 HD | HTTP 502
-ARABIC SPORT | KTV Sport Plus (1080p) | file dead
-AL-KASS SPORT | Al Kass 8 | file dead
-ALL SPORTS | CBS Sports Golazo Network | HTTP 403
-ALL SPORTS | CBS Sports HQ | HTTP 403
-ALL SPORTS | DAZN Combat | HTTP 403
-ALL SPORTS | ESPN (United States) HD | HTTP 403
-ALL SPORTS | ESPN 2 (United States) HD | HTTP 403
-ALL SPORTS | ESPN 4 (Brazil) | HTTP 403
-ALL SPORTS | AS3 Sport TV | HTTP 403
-ALL SPORTS | Cricket Gold | HTTP 403
-ALL SPORTS | golf.m3u8 | HTTP 403
-WWE | WWE | file dead
-STARZPLAY | ABU DHABI SPORTS 1 PREMIUM FHD | HTTP 403
-STARZPLAY | ABU DHABI SPORTS 2 PREMIUM FHD | HTTP 403
-STARZPLAY | ABU DHABI SPORTS 2 PREMIUM HD | HTTP 403
-STARZPLAY | ABU DHABI SPORTS 3+ FHD | HTTP 403
-STARZPLAY | ABU DHABI SPORTS 3+ HD | HTTP 403
-STARZPLAY | AL ZAEEM FHD | file dead
-STARZPLAY | STARZPLAY SPORTS FHD | HTTP 403
-STARZPLAY | STARZPLAY SPORTS HD | HTTP 403
-TOD | TOD ONCE HD | HTTP 503
-TOD | TOD DIECISÉIS HD | file dead
-BEIN MEDIA | BEIN BOX OFFICE 1 FHD | HTTP 403
-BEIN MEDIA | BEIN BOX OFFICE 2 FHD | HTTP 403
-BEIN MEDIA | BEIN OD 1 MOVIES | HTTP 503
-BEIN MEDIA | BEIN OD 2 MOVIES | HTTP 503
-BEIN MEDIA | BEIN OD 3 MOVIES | HTTP 503
-BEIN MEDIA | BEIN OD 6 MOVIES | HTTP 503
-BEIN MEDIA | BEIN OD 7 MOVIES | HTTP 503
-BEIN MEDIA | BEIN OD 8 MOVIES | HTTP 503
-MAX VIP | MixTV | HTTP 502
-MBC PLUS | WANASAH | HTTP 503
-MBC PLUS | B4U PLUS | HTTP 503
-MBC PLUS | MBC+ POWER FHD | ConnectionResetError
-MBC PLUS | MBC+ POWER SPORT FHD | ConnectionResetError
-MBC PLUS | FOX MOVIES FHD | HTTP 401
-MBC PLUS | FOX ACTION MOVIES FHD | HTTP 401
-MBC PLUS | FOX LIFE FHD | ConnectionResetError
-MBC PLUS | GULLI BIL ARABIE FHD | HTTP 401
-MBC PLUS | TIJI TV FHD | HTTP 401
-MBC PLUS | FOX ACTION MOVIES HD | HTTP 401
-MBC PLUS | GULLI BIL ARABIE HD | HTTP 401
-MBC PLUS | TIJI TV HD | HTTP 401
-MBC PLUS | REEL PX FAMILY HD | HTTP 401
-MBC PLUS | REEL PX COMEDY HD | HTTP 401
-MBC PLUS | REEL PX ACTION HD | HTTP 401
-NEWS | Al Jazeera Mubasher 24 | HTTP 403
-NEWS | Alikhbaria Syria | HTTP 403
-NEWS | Al Masirah | HTTP 407
-NEWS | BBC Arabic | not a playlist (200)
-NEWS | BBC Persian | not a playlist (200)
-NEWS | Afghanistan International | HTTP 403
-NEWS | CNN International | HTTP 403
-NEWS | BBC News Africa | not a playlist (200)
-NEWS | CBS News 24/7 | HTTP 403
-NEWS | Euronews English | HTTP 403
-NEWS | WION | HTTP 403
-NEWS | Africanews English | HTTP 403
-NEWS | 24 Horas (Spain) | HTTP 403
-NEWS | Baku.TV | file dead
-KIDS | Majid Kids | HTTP 403
-KIDS | TAHA KIDS HD | HTTP 403
-KIDS | FIX&FOXI | file dead
-KIDS | Disney XD US | HTTP 403
-KIDS | Disney Channel US | HTTP 403
-KIDS | Boomerang US | HTTP 403
-KIDS | Nicktoons UK | HTTP 403
-KIDS | Cartoon Network FR HD | HTTP 403
-KIDS | BEIN OD 1 KIDS | HTTP 503
-KIDS | BEIN OD 2 KIDS | HTTP 503
-KIDS | BEIN OD 3 KIDS | HTTP 503
-ROTANA | ROTANA DRAMA FHD ² | file dead
-ROTANA | ROTANA CINEMA FHD ◉ | file dead
-ROTANA | ROTANA CINEMA FHD² | HTTP 403
-ROTANA | ROTANA CINEMA KSA FHD | HTTP 403
-ROTANA | ROTANA CLASSIC FHD² | HTTP 403
-ROTANA | ROTANA KHALIJIA FHD | HTTP 403
-ROTANA | B4U PLUS FHD | HTTP 403
-ROTANA | ZEE AFLAM FHD | HTTP 407
-Radio | Al Riyadh Radio | HTTP 502
-Radio | Alkhuzama Radio | file dead
-Al Majd | ALMAJD HADEETH | file dead
-Al Majd | ALMAJD KIDS | file dead
-BoxOffice | BoxOffice 01 | HTTP 403
-BoxOffice | BoxOffice 02 | HTTP 403
-BoxOffice | BoxOffice 03 | HTTP 403
-BoxOffice | BoxOffice 04 | HTTP 403
-BoxOffice | BoxOffice 05 | HTTP 403
-BoxOffice | BoxOffice 06 | HTTP 403
-BoxOffice | BoxOffice 07 | HTTP 403
-BoxOffice | BoxOffice 08 | HTTP 403
-BoxOffice | BoxOffice 09 | HTTP 403
-BoxOffice | BoxOffice 21 | HTTP 403
-SHAHID VIP | SHAHID MOVIES THRILLER 4K | HTTP 403
-SHAHID VIP | SHAHID BIG TIME + 4K | HTTP 403
-SHAHID VIP | SHAHID MAJID AL MOHANDIS 4K | HTTP 403
-SHAHID VIP | SHAHID MOVIES ACTION 4K | file dead
-SHAHID VIP | SHAHID AFLAM 4K | HTTP 403
-SHAHID VIP | SHAHID TASH 4K | HTTP 403
-SHAHID VIP | SHAHID THE GAME 4K | HTTP 403
-SHAHID VIP | SHAHID MASRAH MASR 4K | HTTP 403
-SHAHID VIP | SHAHID AL ASOUF 4K | HTTP 403
-SHAHID VIP | SHAHID AL KABEER AWI 4K | HTTP 403
-SHAHID VIP | SHAHID BAB AL HARA 4K | HTTP 403
-SHAHID VIP | SHAHID RED BULL TV 4K | HTTP 403
-SHAHID VIP | SHAHID NASER AL QASSABY 4K | HTTP 403
-SHAHID VIP | SHAHID RAGEL WE SET SETTAT 4K | file dead
-SHAHID VIP | SHAHID SELFIE 4K | HTTP 403
-SHAHID VIP | SHAHID ALSADMA 4K | HTTP 403
-SHAHID VIP | SHAHID MALEK BEL TAWEELA 4K | HTTP 403
-SHAHID VIP | SHAHID FREEJ CHANNEL 4K | HTTP 403
-SHAHID VIP | SHAHID MAWAEED AL ANDALUS 4K | HTTP 403
-SHAHID VIP | SHAHID SUFRAT RAMADAN 4K | HTTP 403
-SHAHID VIP | SHAHID MEN IN ISLAM 4K | HTTP 403
-SHAHID VIP | SHAHID STORIES FROM QURAN KIDS 4K | HTTP 403
-SHAHID VIP | SHAHID THE QURAN IN OUR LIVE 4K | HTTP 403
-SHAHID VIP | SHAHID ISLAM VALUES 4K | HTTP 403
-SHAHID VIP | SHAHID THE HOLY QURAN RECITED 4K | HTTP 403
-SHAHID VIP | SHAHID MARAYA 4K | HTTP 403
-SHAHID VIP | SHAHID QURAN ALKAREEM 4K | HTTP 403
-SHAHID VIP | SHAHID SUNNA NABAWIYAH 4K | HTTP 403
-SHAHID VIP | SHAHID COMEDY 1 | file dead
-SHAHID VIP | SHAHID COMEDY 2 | file dead
-SHAHID VIP | SHAHID COMEDY 3 | file dead
-STC TV | STC TV Cinema | HTTP 503
-FILM ARABIC | Zee Aflam | HTTP 407
-FILM ARABIC | Cima | HTTP 403
-مصر | Al Masriyah | HTTP 502
-مصر | CBC | HTTP 502
-مصر | CBC Drama | HTTP 407
-مصر | Rotana Cinema Egypt | HTTP 502
-السعودية | Abdulmajeed Abdullah | segment HTTP 502
-السعودية | Al Resalah | HTTP 502
-السعودية | Al Riyadh Radio | HTTP 502
-السعودية | Alwesam TV | HTTP 502
-السعودية | Dr Pal TV | HTTP 502
-السعودية | LBC | HTTP 502
-السعودية | MBC Loud | HTTP 502
-السعودية | Mohammed Abdo | segment HTTP 502
-السعودية | Nidae AlIslam Radio | HTTP 502
-السعودية | Rashid AlMajed | segment HTTP 502
-السعودية | Rotana Cinema KSA | HTTP 502
-السعودية | Rotana FM KSA | HTTP 502
-السعودية | Rotana Khalijia | HTTP 502
-المغرب | 2M Monde | HTTP 502
-المغرب | Al Maghribia | HTTP 502
-قطر | Alkass Four | HTTP 502
-قطر | Alkass One | HTTP 502
-قطر | Alkass SHOOF | HTTP 502
-قطر | Alkass SHOOF 2 | HTTP 502
-قطر | Alkass Six | HTTP 502
-قطر | Alkass Three | HTTP 502
-قطر | Alkass Two | HTTP 502
-قطر | Libya Al Ahrar TV | HTTP 502
-قطر | QBC | HTTP 502
-الإمارات | Al Sharqiya Min Kabla | file dead
-الإمارات | Dubai TV International | HTTP 502
-الإمارات | Fujairah TV | HTTP 502
-الإمارات | Pulse95 Radio | file dead
-الإمارات | Sharjah Sports | HTTP 502
-الكويت | KTV News | file dead
-الكويت | KTV Sport Plus | file dead
-الكويت | Marina TV | segment HTTP 502
-الكويت | Ritmu TV | HTTP 502
-الأردن | Alerth Alnabawi Channel | HTTP 502
-الأردن | Kaifa TV | HTTP 502
-الأردن | Melody FM Jordan | HTTP 502
-تونس | Jawhara TV | not a playlist (200)
-ليبيا | Libya Al Ahrar TV | HTTP 502
-ليبيا | Wasat TV | segment HTTP 502
-الجزائر | Elwatania TV | HTTP 502
-الجزائر | ALG| EL FADJR TV | segment HTTP 502
-العراق | Afaq TV | HTTP 407
-العراق | Afarin Baxcha | HTTP 502
-العراق | Al Iraqia | segment HTTP 502
-العراق | Al Janoub TV | TimeoutError
-العراق | Alhurra | HTTP 502
-العراق | Alhurra Iraq | HTTP 502
-العراق | Anwar TV2 | HTTP 502
-العراق | EmanTv | HTTP 502
-العراق | Kurdistan TV | segment HTTP 502
-العراق | Mixkurdy | file dead
-العراق | NRT TV | HTTP 502
-العراق | Samarra TV | HTTP 502
-العراق | UTV | HTTP 502
-السودان | Al Alamiya 2 | HTTP 502
-لبنان | Nabaa TV | HTTP 502
-لبنان | Nour Al Sharq | file dead
-لبنان | Nour El Shabeb | not a playlist (200)
-لبنان | Nour Mariam | not a playlist (200)
-لبنان | Noursat English | file dead
-لبنان | Tele Liban | HTTP 502
-لبنان | LBC HD | segment HTTP 502
-فلسطين | Kolalnas TV | HTTP 502
-فلسطين | Nablus TV | HTTP 502
-سوريا | Alikhbaria Syria | HTTP 502
-سوريا | Damascus Radio | TimeoutError
-سوريا | Prime | HTTP 502
+Channels: 1005 in the library, 793 were playing at the sweep, 46 repaired since, 166 still dead.
+Server entries: 1054, 848 playing at the sweep, 27 repaired in Alwan, 179 still dead.
+Every repair above was verified as the app does: link, playlist, real segment.
 
--- server entries
-SERVER GOAL | beIN Sports 1 | server SERVER GOAL | TimeoutError | https://amirtv-gate.odrive695.workers.dev/s/84b28f52260d3c95/bein-sports-1-serve
-SERVER GOAL | beIN Sports 2 | server SERVER GOAL | TimeoutError | https://amirtv-gate.odrive695.workers.dev/s/3198bf6eae6d950c/bein-sports-2-serve
-SERVER GOAL | beIN Sports 2 | server SERVER GOAL 2 | segment HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/2fd8a7e4dadf523b/bein-sports-2-serve
-SERVER GOAL | On Sports Live | server SERVER GOAL | TimeoutError | https://amirtv-gate.odrive695.workers.dev/s/8fc07e88ed047a9e/on-sports-live-serv
-SERVER GOAL | On Sports Max | server SERVER GOAL | TimeoutError | https://amirtv-gate.odrive695.workers.dev/s/2af2cc9e63103cdd/on-sports-max-serve
-beIN SPORTS | BEIN SPORTS 1 | server تلقائي | segment HTTP 403 | https://moh-12344.github.io/bein/bein1.m3u8
-beIN SPORTS | BEIN SPORTS 1 | server SERVER GOAL | TimeoutError | https://amirtv-gate.odrive695.workers.dev/s/84b28f52260d3c95/bein-sports-1-serve
-beIN SPORTS | BEIN SPORTS 2 | server SERVER GOAL | TimeoutError | https://amirtv-gate.odrive695.workers.dev/s/3198bf6eae6d950c/bein-sports-2-serve
-beIN SPORTS | BEIN SPORTS 4 | server SERVER GOAL | segment HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/2a7004eaf6e60529/bein-sports-4-serve
-beIN SPORTS | BEIN SPORTS 7 | server SERVER GOAL | segment HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/6bc9b87ef05d68ff/bein-sports-7-serve
-Shahid Sports | SHAHID SPORT 1 | server تلقائي | not a playlist (200) | https://amirtv-gate.odrive695.workers.dev/s/36cdb4d583940e89/shahid-sport-1.mpd
-Shahid Sports | SHAHID SPORT 2 | server تلقائي | not a playlist (200) | https://amirtv-gate.odrive695.workers.dev/s/3d0b7b3c357351a8/shahid-sport-2.mpd
-Shahid Sports | SHAHID SPORT 3 | server تلقائي | not a playlist (200) | https://amirtv-gate.odrive695.workers.dev/s/dd3311d21a635c4b/shahid-sport-3.mpd
-Shahid Sports | SHAHID SPORT 4 | server تلقائي | not a playlist (200) | https://amirtv-gate.odrive695.workers.dev/s/0b7778989862f03e/shahid-sport-4.mpd
-Shahid Sports | SHAHID SPORT 5 | server تلقائي | not a playlist (200) | https://amirtv-gate.odrive695.workers.dev/s/268b58306cf48a2a/shahid-sport-5.mpd
-ALWAN SPORTS | Alwan Sport 1 | server تلقائي | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/alwan-
-ALWAN SPORTS | Alwan Sport 1 | server SD | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/alwan-
-ALWAN SPORTS | Alwan Sport 1 | server HD | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/alwan-
-ALWAN SPORTS | Alwan Sport 1 | server 4K | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/alwan-
-ALWAN SPORTS | Alwan Sport 2 | server تلقائي | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/alwan-
-ALWAN SPORTS | Alwan Sport 2 | server SD | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/alwan-
-ALWAN SPORTS | Alwan Sport 2 | server HD | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/alwan-
-ALWAN SPORTS | Alwan Sport 2 | server 4K | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/alwan-
-ALWAN SPORTS | Alwan Sport 3 | server تلقائي | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/alwan-
-ALWAN SPORTS | Alwan Sport 3 | server SD | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/alwan-
-ALWAN SPORTS | Alwan Sport 3 | server HD | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/alwan-
-ALWAN SPORTS | Alwan Sport 3 | server 4K | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/alwan-
-ALWAN SPORTS | Alwan Sport 4 | server تلقائي | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/alwan-
-ALWAN SPORTS | Alwan Sport 4 | server SD | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/alwan-
-ALWAN SPORTS | Alwan Sport 4 | server HD | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/alwan-
-ALWAN SPORTS | Alwan Sport 4 | server 4K | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/alwan-
-ALWAN SPORTS | Alwan Sport 5 | server تلقائي | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/alwan-
-ALWAN SPORTS | Alwan Sport 5 | server SD | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/alwan-
-ALWAN SPORTS | Alwan Sport 5 | server HD | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/alwan-
-ALWAN SPORTS | Alwan Sport 5 | server 4K | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/alwan-
-ALWAN SPORTS | Alwan Sport 6 | server تلقائي | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/alwan-
-ALWAN SPORTS | Alwan Sport 6 | server SD | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/alwan-
-ALWAN SPORTS | Alwan Sport 6 | server HD | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/alwan-
-ALWAN SPORTS | Alwan Sport 6 | server 4K | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/alwan-
-ALWAN SPORTS | Alwan Sport 7 | server 4K | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/alwan-
-ALWAN SPORTS | Alwan Sport 8 | server 4K | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/alwan-
-ALWAN SPORTS | Alwan Sport 9 | server 4K | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/alwan-
-ALWAN SPORTS | Alwan Sport 10 | server 4K | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/alwan-
-ARABIC SPORT | Prime Syria | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/d788066a56a8f3a5/prime-syria.m3u8
-ARABIC SPORT | Sharjah Sport | server تلقائي | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/sharja
-ARABIC SPORT | Sharjah Sport | server FHD | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/sharja
-ARABIC SPORT | Zamalek TV | server تلقائي | segment HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/fe1c57ca53d2eb33/zamalek-tv.m3u8
-ARABIC SPORT | Al Ahly TV | server تلقائي | segment HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/18f1942c318946c2/al-ahly-tv.m3u8
-AL-KASS SPORT | Al Kass 6 | server تلقائي | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/al-kas
-AL-KASS SPORT | Al Kass 6 | server FHD | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/al-kas
-AL-KASS SPORT | Al Kass 6 | server FHD 2 | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/al-kas
-AL-KASS SPORT | Al Kass 7 | server تلقائي | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/al-kas
-AL-KASS SPORT | Al Kass 7 | server FHD | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/al-kas
-AL-KASS SPORT | Al Kass 7 | server FHD 2 | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/al-kas
-AL-KASS SPORT | Al Kass 8 | server تلقائي | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/al-kas
-AL-KASS SPORT | Al Kass 8 | server HD | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/al-kas
-AL-KASS SPORT | Al Kass 8 | server HD 2 | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/al-kas
-AL-KASS SPORT | Al Kass 10 | server FHD | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/al-kas
-AL-KASS SPORT | Al Kass Shoof 1 | server تلقائي | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/al-kas
-AL-KASS SPORT | Al Kass Shoof 1 | server FHD | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/al-kas
-AL-KASS SPORT | Al Kass Shoof 1 | server FHD 2 | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/al-kas
-AL-KASS SPORT | Al Kass Shoof 2 | server تلقائي | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/al-kas
-AL-KASS SPORT | Al Kass Shoof 2 | server HD | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/al-kas
-AL-KASS SPORT | Al Kass Shoof 2 | server HD 2 | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/al-kas
-AL-KASS SPORT | Al Kass Shoof 3 | server FHD | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/al-kas
-ALL SPORTS | F1 Channel | server تلقائي | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/f1-cha
-ALL SPORTS | F1 Channel | server FHD | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/f1-cha
-WWE | WWE | server HD | HTTP 403 | http://1.sharkpro.ink:80/live/7561512170/5952254616/847610.m3u8
-WWE | WWE | server تلقائي | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/wwe-au
-WWE | WWE | server FHD | HTTP 403 | http://1.sharkpro.ink:80/live/7561512170/5952254616/847613.m3u8
-WWE | WWE | server FHD 2 | HTTP 403 | http://1.sharkpro.ink:80/live/7561512170/5952254616/847612.m3u8
-WWE | WWE | server FHD HEVC | HTTP 503 | http://1.sharkpro.ink:80/live/7561512170/5952254616/847611.m3u8
-STARZPLAY | ABU DHABI SPORTS 1 PREMIUM FHD | server تلقائي | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/abu-dh
-STARZPLAY | ABU DHABI SPORTS 1 PREMIUM FHD | server HD | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/ad-spo
-STARZPLAY | ABU DHABI SPORTS 2 PREMIUM FHD | server تلقائي | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/abu-dh
-STARZPLAY | ABU DHABI SPORTS 2 PREMIUM FHD | server HD | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/ad-spo
-STARZPLAY | ABU DHABI SPORTS 2 PREMIUM HD | server تلقائي | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/abu-dh
-STARZPLAY | ABU DHABI SPORTS 2 PREMIUM HD | server HD | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/ad-spo
-TOD | TOD ONCE HD | server تلقائي | HTTP 503 | https://amirtv-gate.odrive695.workers.dev/r/4bc485d7df525acc/tod-once-hd.m3u8
-BEIN MEDIA | BEIN OD 1 MOVIES | server تلقائي | HTTP 503 | https://amirtv-gate.odrive695.workers.dev/r/52e6f696b4d88faf/bein-od-1-movies.m3
-BEIN MEDIA | BEIN OD 2 MOVIES | server تلقائي | HTTP 503 | https://amirtv-gate.odrive695.workers.dev/r/6485f589e5db7461/bein-od-2-movies.m3
-BEIN MEDIA | BEIN OD 3 MOVIES | server تلقائي | HTTP 503 | https://amirtv-gate.odrive695.workers.dev/r/95da142d12131f71/bein-od-3-movies.m3
-BEIN MEDIA | BEIN OD 6 MOVIES | server تلقائي | HTTP 503 | https://amirtv-gate.odrive695.workers.dev/r/bd0af05caf8ae0d0/bein-od-6-movies.m3
-BEIN MEDIA | BEIN OD 7 MOVIES | server تلقائي | HTTP 503 | https://amirtv-gate.odrive695.workers.dev/r/d9e31e309412ae1c/bein-od-7-movies.m3
-BEIN MEDIA | BEIN OD 8 MOVIES | server تلقائي | HTTP 503 | https://amirtv-gate.odrive695.workers.dev/r/2585bd43bb8b01b7/bein-od-8-movies.m3
-MAX VIP | MixTV | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/2b5cfe48c0e6c6ee/mixtv.m3u8
-MBC | MBC MAX | server تلقائي | not a playlist (200) | https://amirtv-gate.odrive695.workers.dev/s/a58a6fdd5b08e522/mbc-max.mpd
-MBC PLUS | WANASAH | server تلقائي | HTTP 503 | https://amirtv-gate.odrive695.workers.dev/r/7a6e15206a86c9f3/wanasah.m3u8
-MBC PLUS | B4U PLUS | server FHD | HTTP 503 | https://amirtv-gate.odrive695.workers.dev/r/4cceffa57b1f0bbd/b4u-plus.m3u8
-NEWS | Al Masirah | server تلقائي | HTTP 407 | https://amirtv-gate.odrive695.workers.dev/r/f57a2fc0592b18ef/x.m3u8
-NEWS | BBC Arabic | server تلقائي | not a playlist (200) | https://amirtv-gate.odrive695.workers.dev/s/4b88863e4bf5e328/bbc-arabic.mpd
-NEWS | BBC Persian | server تلقائي | not a playlist (200) | https://amirtv-gate.odrive695.workers.dev/s/4b8deafb93e674a6/bbc-persian.mpd
-NEWS | BBC News Africa | server تلقائي | not a playlist (200) | https://amirtv-gate.odrive695.workers.dev/s/d0a970e1afaf4a47/bbc-news-africa.m3u
-NEWS | France 24 English | server تلقائي | HTTP 407 | https://amirtv-gate.odrive695.workers.dev/r/741965c6ba9efa31/france-24-english.m
-KIDS | BEIN OD 1 KIDS | server تلقائي | HTTP 503 | https://amirtv-gate.odrive695.workers.dev/r/5bae154a138f1634/bein-od-1-kids.m3u8
-KIDS | BEIN OD 2 KIDS | server تلقائي | HTTP 503 | https://amirtv-gate.odrive695.workers.dev/r/65f612075ff89a87/bein-od-2-kids.m3u8
-KIDS | BEIN OD 3 KIDS | server تلقائي | HTTP 503 | https://amirtv-gate.odrive695.workers.dev/r/8c82f13987754470/bein-od-3-kids.m3u8
-OSN MEDIA | OSN Crime | server تلقائي | not a playlist (200) | https://amirtv-gate.odrive695.workers.dev/r/19d299a92ed17565/osn-crime.m3u8
-OSN MEDIA | OSN Safwah | server تلقائي | HTTP 407 | https://amirtv-gate.odrive695.workers.dev/r/37f032e57af34091/osn-safwah.m3u8
-ROTANA | ZEE AFLAM FHD | server تلقائي | HTTP 407 | https://amirtv-gate.odrive695.workers.dev/r/8ff0c58ed687e4b0/zee-aflam-fhd.m3u8
-Radio | Al Riyadh Radio | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/d31e415fdfc46100/al-riyadh-radio.m3u
-Radio | Al Riyadh Radio | server سيرفر إضافي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/f6a308bedc7cbe90/al-riyadh-radio.m3u
-SHAHID VIP | SHAHID MOVIES ACTION 4K | server تلقائي | not a playlist (200) | https://amirtv-gate.odrive695.workers.dev/r/ad57e5e4e75cb20f/x.m3u8
-SHAHID VIP | SHAHID RASHED ALMAJED 4K | server تلقائي | not a playlist (200) | https://amirtv-gate.odrive695.workers.dev/r/13cd8a25e2fa2a96/x.m3u8
-STC TV | STC TV Cinema | server تلقائي | HTTP 503 | https://amirtv-gate.odrive695.workers.dev/r/8481c297d3e5a333/stc-tv-cinema.m3u8
-SHAHSA | Shasha Sport 3 FHD | server تلقائي | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/shasha
-SHAHSA | Shasha Sport 3 FHD | server FHD | HTTP 403 | https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/shasha
-FILM ARABIC | Zee Aflam | server تلقائي | HTTP 407 | https://amirtv-gate.odrive695.workers.dev/r/71977ffc78bdbcf3/zee-aflam.m3u8
-مصر | Al Masriyah | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/28605a79a3119778/al-masriyah.m3u8
-مصر | CBC | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/f6ffc535e015afc4/cbc.m3u8
-مصر | CBC Drama | server تلقائي | HTTP 407 | https://amirtv-gate.odrive695.workers.dev/r/9eca765e1ed275f5/x.m3u8
-مصر | CBC Drama | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/caacc0f0aacf4cd5/cbc-drama.m3u8
-مصر | CBC Sofra | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/5b3711a13935a553/cbc-sofra.m3u8
-مصر | Huda TV | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/244dfb8c7647ef14/huda-tv.m3u8
-مصر | Mazzika | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/ce97cba21eaf8448/mazzika.m3u8
-مصر | Mix Hollywood | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/0747efbd53b5c7ca/mix-hollywood.m3u8
-مصر | Rotana Cinema Egypt | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/27bd0392eddff0a8/rotana-cinema-egypt
-السعودية | Abdulmajeed Abdullah | server تلقائي | segment HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/0a967dee1e96b5a5/abdulmajeed-abdulla
-السعودية | Al Resalah | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/1366d77e2a5d8dc3/al-resalah.m3u8
-السعودية | Al Riyadh Radio | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/fe50f0e6e0e1b6cc/al-riyadh-radio.m3u
-السعودية | Al Riyadh Radio | server سيرفر إضافي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/f6a308bedc7cbe90/al-riyadh-radio.m3u
-السعودية | Alwesam TV | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/89a55467e8e558f7/alwesam-tv.m3u8
-السعودية | Dr Pal TV | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/659e9c9a1bd9ebbe/dr-pal-tv.m3u8
-السعودية | LBC | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/a41154201a7d6866/lbc.m3u8
-السعودية | MBC Loud | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/51e7765bf1545c10/mbc-loud.m3u8
-السعودية | Mohammed Abdo | server تلقائي | segment HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/036d85560948657d/mohammed-abdo.m3u8
-السعودية | Nidae AlIslam Radio | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/3c2770b829f6556c/nidae-alislam-radio
-السعودية | Rashid AlMajed | server تلقائي | segment HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/db31a3a1a9c8f5a6/rashid-almajed.m3u8
-السعودية | Rotana Cinema KSA | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/19ce9d6b86efacdf/rotana-cinema-ksa.m
-السعودية | Rotana FM KSA | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/509b1e5fa7f39d7e/rotana-fm-ksa.m3u8
-السعودية | Rotana Khalijia | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/f819bcca05ec5bc7/rotana-khalijia.m3u
-المغرب | 2M | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/87a627ef4a133226/2m.m3u8
-المغرب | 2M Monde | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/f27ed2d07329ce6a/2m-monde.m3u8
-المغرب | Al Maghribia | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/6f19623d9916009b/al-maghribia.m3u8
-المغرب | Arryadia | server تلقائي | segment small 188B | https://amirtv-gate.odrive695.workers.dev/r/2c8aa5b161ce2931/arryadia.m3u8
-المغرب | CNA | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/a990407aebe6ff59/cna.m3u8
-قطر | Al Jazeera Documentary | server تلقائي | HTTP 407 | https://amirtv-gate.odrive695.workers.dev/r/86f4fb1189541080/x.m3u8
-قطر | Al Jazeera Documentary | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/eed1654a8859f547/al-jazeera-document
-قطر | Al Rayyan Al Qadeem | server تلقائي | segment HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/74be0854935e8a60/al-rayyan-al-qadeem
-قطر | Alkass Four | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/c4c12e5f62a3ca78/alkass-four.m3u8
-قطر | Alkass One | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/4941964c38b559f6/alkass-one.m3u8
-قطر | Alkass SHOOF | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/06511984f9d8998a/alkass-shoof.m3u8
-قطر | Alkass SHOOF 2 | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/7d67ce3e66b6271f/alkass-shoof-2.m3u8
-قطر | Alkass Six | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/b054af86ef387e82/alkass-six.m3u8
-قطر | Alkass Three | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/c5b2d845a72aa678/alkass-three.m3u8
-قطر | Alkass Two | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/24d33173e848e8d7/alkass-two.m3u8
-قطر | Libya Al Ahrar TV | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/239f0f325bb0319d/libya-al-ahrar-tv.m
-قطر | QBC | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/fbd49e3fec4f2381/qbc.m3u8
-الإمارات | Dubai TV International | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/f5c4cbbb04a24b10/dubai-tv-internatio
-الإمارات | Fujairah TV | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/f8e7d30a8ac8a284/fujairah-tv.m3u8
-الإمارات | Nour TV | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/9f78494e8ae3bef0/nour-tv.m3u8
-الإمارات | OSN Movies Action | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/7e1c1e1518dcd0de/osn-movies-action.m
-الإمارات | Peace TV Chinese | server تلقائي | segment HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/73ce30090193f72d/peace-tv-chinese.m3
-الإمارات | Sharjah Sports | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/277933c8208e9e1d/sharjah-sports.m3u8
-الكويت | Ritmu TV | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/e9242ebf9c63843a/ritmu-tv.m3u8
-الأردن | Alerth Alnabawi Channel | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/b0840fdabc48fd74/alerth-alnabawi-cha
-الأردن | Jordan Sport | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/8e3212a5a1bfd3af/jordan-sport.m3u8
-الأردن | Kaifa TV | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/5629f751ec8bc575/kaifa-tv.m3u8
-الأردن | Melody FM Jordan | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/8f12b0b156176e9e/melody-fm-jordan.m3
-الأردن | Radio Fann Jordan Studio | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/3ae6d4ba7cc031cd/radio-fann-jordan-s
-الأردن | Radio Yaqeen Jordan City View | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/f62877848011e6fe/radio-yaqeen-jordan
-الأردن | Rotana Radio Jordan Studio | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/3b4ddd664fc1fca0/rotana-radio-jordan
-الأردن | Rotana Tarab Jordan City View | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/a055152d06fe6e73/rotana-tarab-jordan
-تونس | Jawhara TV | server تلقائي | not a playlist (200) | https://amirtv-gate.odrive695.workers.dev/s/7de5637a783234a0/jawhara-tv.m3u8
-ليبيا | Libya Al Ahrar TV | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/b9ac1c3d96c2918d/libya-al-ahrar-tv.m
-ليبيا | Wasat TV | server تلقائي | segment HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/6bd26b4f171101c4/wasat-tv.m3u8
-الجزائر | CNA | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/c79fff5cd222ac25/cna.m3u8
-الجزائر | El-Heddaf TV | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/ec4e65fc8037a350/el-heddaf-tv.m3u8
-الجزائر | Elwatania TV | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/e48f2cf88dd1eac5/elwatania-tv.m3u8
-الجزائر | TV2 | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/ff85a47f570c4b50/tv2.m3u8
-الجزائر | ALG| EL FADJR TV | server تلقائي | segment HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/3dadf52bdff57112/alg-el-fadjr-tv.m3u
-العراق | Afaq TV | server تلقائي | HTTP 407 | https://amirtv-gate.odrive695.workers.dev/r/5030dcc38dd43dc8/x.m3u8
-العراق | Afaq TV | server تلقائي | TimeoutError | https://amirtv-gate.odrive695.workers.dev/s/b46ab29fbbc4573a/afaq-tv.m3u8
-العراق | Afarin Baxcha | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/92561ab2eca60d0b/afarin-baxcha.m3u8
-العراق | Al Iraqia | server تلقائي | segment HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/e0a337c72503d19f/al-iraqia.m3u8
-العراق | Al Janoub TV | server تلقائي | TimeoutError | https://amirtv-gate.odrive695.workers.dev/s/0fa9b10a2074db50/al-janoub-tv.m3u8
-العراق | Al Sharqiya | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/f2f7b3ead6245d92/al-sharqiya.m3u8
-العراق | Al-Naeem TV | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/6e328d10a10995d1/al-naeem-tv.m3u8
-العراق | Al-Sharqiya News | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/72a8a0e2074d44b3/al-sharqiya-news.m3
-العراق | Alhurra | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/670abbb993de92ff/alhurra.m3u8
-العراق | Alhurra Iraq | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/cd7841c08b99efeb/alhurra-iraq.m3u8
-العراق | Anwar TV2 | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/1ed9cb860fdb02b3/anwar-tv2.m3u8
-العراق | EmanTv | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/aad4b2b3c70a2844/emantv.m3u8
-العراق | Iraq Future | server تلقائي | segment HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/86225a0f52bd1070/iraq-future.m3u8
-العراق | Kurdistan TV | server تلقائي | segment HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/36a40ee23363249c/kurdistan-tv.m3u8
-العراق | Mixkurdy | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/10f8c4503b9dd52c/mixkurdy.m3u8
-العراق | NRT TV | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/7ccb1e94346ff656/nrt-tv.m3u8
-العراق | Samarra TV | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/464427b929b53f1a/samarra-tv.m3u8
-العراق | UTV | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/cb8983ed8d7ff57d/utv.m3u8
-السودان | Al Alamiya 2 | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/62fcff8d744c51a9/al-alamiya-2.m3u8
-لبنان | Al Ittihad | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/5a5c7022706df286/al-ittihad.m3u8
-لبنان | Al Jadeed | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/c5ddd0ff0b04da14/al-jadeed.m3u8
-لبنان | CharityTV | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/a6c61befe2b44573/charitytv.m3u8
-لبنان | Nabaa TV | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/711f7666cf562156/nabaa-tv.m3u8
-لبنان | Nour El Shabeb | server تلقائي | not a playlist (200) | https://amirtv-gate.odrive695.workers.dev/s/b88c36a11c13f3f9/nour-el-shabeb.m3u8
-لبنان | Nour Mariam | server تلقائي | not a playlist (200) | https://amirtv-gate.odrive695.workers.dev/s/8486fec4a903acb8/nour-mariam.m3u8
-لبنان | Senses TV | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/737532029a3083ff/senses-tv.m3u8
-لبنان | Tele Liban | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/c171daed6d1c86a8/tele-liban.m3u8
-لبنان | LBC HD | server تلقائي | segment HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/74ca73e76f866252/lbc-hd.m3u8
-لبنان | LBC International | server تلقائي | segment HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/1ccb7c9f34d63fae/lbc-international.m
-لبنان | LBC 2 HD | server تلقائي | segment HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/822f674937052a50/lbc-2-hd.m3u8
-فلسطين | Kolalnas TV | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/495fb216736ce9b1/kolalnas-tv.m3u8
-فلسطين | Nablus TV | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/1372a91ca3f86b76/nablus-tv.m3u8
-سوريا | Alikhbaria Syria | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/cf1a4d67a5428e4d/alikhbaria-syria.m3
-سوريا | Damascus Radio | server تلقائي | TimeoutError | https://amirtv-gate.odrive695.workers.dev/s/52eb6aa4c21a2bf5/damascus-radio.m3u8
-سوريا | Prime | server تلقائي | HTTP 502 | https://amirtv-gate.odrive695.workers.dev/s/42da01938705a355/prime.m3u8
+Channels still dead (166):
+ALL SPORTS | AS3 Sport TV
+ALL SPORTS | CBS Sports Golazo Network
+ALL SPORTS | CBS Sports HQ
+ALL SPORTS | Cricket Gold
+ALL SPORTS | DAZN Combat
+ALL SPORTS | ESPN (United States) HD
+ALL SPORTS | ESPN 2 (United States) HD
+ALL SPORTS | ESPN 4 (Brazil)
+ALL SPORTS | golf.m3u8
+ARABIC SPORT | KTV Sport Plus (1080p)
+ARABIC SPORT | Sharjah Sport 1
+BEIN MEDIA | BEIN BOX OFFICE 1 FHD
+BEIN MEDIA | BEIN BOX OFFICE 2 FHD
+BEIN MEDIA | BEIN OD 1 MOVIES
+BEIN MEDIA | BEIN OD 2 MOVIES
+BEIN MEDIA | BEIN OD 3 MOVIES
+BEIN MEDIA | BEIN OD 6 MOVIES
+BEIN MEDIA | BEIN OD 7 MOVIES
+BEIN MEDIA | BEIN OD 8 MOVIES
+BoxOffice | BoxOffice 01
+BoxOffice | BoxOffice 02
+BoxOffice | BoxOffice 03
+BoxOffice | BoxOffice 04
+BoxOffice | BoxOffice 05
+BoxOffice | BoxOffice 06
+BoxOffice | BoxOffice 07
+BoxOffice | BoxOffice 08
+BoxOffice | BoxOffice 09
+BoxOffice | BoxOffice 21
+FILM ARABIC | Cima
+FILM ARABIC | Zee Aflam
+KIDS | BEIN OD 1 KIDS
+KIDS | BEIN OD 2 KIDS
+KIDS | BEIN OD 3 KIDS
+KIDS | Cartoon Network FR HD
+KIDS | Majid Kids
+KIDS | TAHA KIDS HD
+MAX VIP | MixTV
+MBC PLUS | B4U PLUS
+MBC PLUS | FOX LIFE FHD
+MBC PLUS | FOX MOVIES FHD
+MBC PLUS | GULLI BIL ARABIE FHD
+MBC PLUS | GULLI BIL ARABIE HD
+MBC PLUS | MBC+ POWER FHD
+MBC PLUS | MBC+ POWER SPORT FHD
+MBC PLUS | REEL PX ACTION HD
+MBC PLUS | REEL PX COMEDY HD
+MBC PLUS | REEL PX FAMILY HD
+MBC PLUS | TIJI TV FHD
+MBC PLUS | TIJI TV HD
+MBC PLUS | WANASAH
+NEWS | 24 Horas (Spain)
+NEWS | Afghanistan International
+NEWS | Africanews English
+NEWS | Al Jazeera Mubasher 24
+NEWS | Al Masirah
+NEWS | Alikhbaria Syria
+NEWS | BBC News Africa
+NEWS | BBC Persian
+NEWS | Baku.TV
+NEWS | CBS News 24/7
+NEWS | Euronews English
+ROTANA | B4U PLUS FHD
+ROTANA | ROTANA CINEMA FHD²
+ROTANA | ROTANA CINEMA KSA FHD
+ROTANA | ROTANA CLASSIC FHD²
+ROTANA | ROTANA DRAMA FHD ²
+ROTANA | ROTANA KHALIJIA FHD
+ROTANA | ZEE AFLAM FHD
+Radio | Al Riyadh Radio
+Radio | Alkhuzama Radio
+SERVER GOAL | On Sports Max
+SHAHID VIP | SHAHID AL KABEER AWI 4K
+SHAHID VIP | SHAHID ALSADMA 4K
+SHAHID VIP | SHAHID BAB AL HARA 4K
+SHAHID VIP | SHAHID BIG TIME + 4K
+SHAHID VIP | SHAHID FREEJ CHANNEL 4K
+SHAHID VIP | SHAHID ISLAM VALUES 4K
+SHAHID VIP | SHAHID MAJID AL MOHANDIS 4K
+SHAHID VIP | SHAHID MALEK BEL TAWEELA 4K
+SHAHID VIP | SHAHID MARAYA 4K
+SHAHID VIP | SHAHID MAWAEED AL ANDALUS 4K
+SHAHID VIP | SHAHID MEN IN ISLAM 4K
+SHAHID VIP | SHAHID MOVIES THRILLER 4K
+SHAHID VIP | SHAHID NASER AL QASSABY 4K
+SHAHID VIP | SHAHID QURAN ALKAREEM 4K
+SHAHID VIP | SHAHID RED BULL TV 4K
+SHAHID VIP | SHAHID SELFIE 4K
+SHAHID VIP | SHAHID STORIES FROM QURAN KIDS 4K
+SHAHID VIP | SHAHID SUFRAT RAMADAN 4K
+SHAHID VIP | SHAHID SUNNA NABAWIYAH 4K
+SHAHID VIP | SHAHID THE GAME 4K
+SHAHID VIP | SHAHID THE HOLY QURAN RECITED 4K
+SHAHID VIP | SHAHID THE QURAN IN OUR LIVE 4K
+STARZPLAY | ABU DHABI SPORTS 1 PREMIUM FHD
+STARZPLAY | ABU DHABI SPORTS 2 PREMIUM FHD
+STARZPLAY | ABU DHABI SPORTS 2 PREMIUM HD
+STARZPLAY | ABU DHABI SPORTS 3+ FHD
+STARZPLAY | ABU DHABI SPORTS 3+ HD
+STARZPLAY | AL ZAEEM FHD
+STARZPLAY | STARZPLAY SPORTS FHD
+STARZPLAY | STARZPLAY SPORTS HD
+STC TV | STC TV Cinema
+Shahid Sports | SHAHID SPORT 1
+Shahid Sports | SHAHID SPORT 2
+Shahid Sports | SHAHID SPORT 3
+Shahid Sports | SHAHID SPORT 4
+Shahid Sports | SHAHID SPORT 5
+TOD | TOD ONCE HD
+الأردن | Alerth Alnabawi Channel
+الأردن | Kaifa TV
+الأردن | Melody FM Jordan
+الإمارات | Al Sharqiya Min Kabla
+الإمارات | Dubai TV International
+الإمارات | Fujairah TV
+الإمارات | Pulse95 Radio
+الجزائر | ALG| EL FADJR TV
+الجزائر | Elwatania TV
+السعودية | Abdulmajeed Abdullah
+السعودية | Al Resalah
+السعودية | Al Riyadh Radio
+السعودية | Alwesam TV
+السعودية | Dr Pal TV
+السعودية | MBC Loud
+السعودية | Mohammed Abdo
+السعودية | Nidae AlIslam Radio
+السعودية | Rashid AlMajed
+السعودية | Rotana Cinema KSA
+السعودية | Rotana FM KSA
+السعودية | Rotana Khalijia
+السودان | Al Alamiya 2
+العراق | Afaq TV
+العراق | Al Janoub TV
+العراق | Alhurra
+العراق | Alhurra Iraq
+العراق | Anwar TV2
+العراق | EmanTv
+العراق | Mixkurdy
+العراق | Samarra TV
+الكويت | KTV News
+الكويت | KTV Sport Plus
+الكويت | Marina TV
+الكويت | Ritmu TV
+سوريا | Alikhbaria Syria
+سوريا | Damascus Radio
+سوريا | Prime
+فلسطين | Kolalnas TV
+فلسطين | Nablus TV
+قطر | Alkass Four
+قطر | Alkass One
+قطر | Alkass SHOOF
+قطر | Alkass SHOOF 2
+قطر | Alkass Six
+قطر | Alkass Three
+قطر | Alkass Two
+قطر | Libya Al Ahrar TV
+قطر | QBC
+لبنان | Nabaa TV
+لبنان | Nour Al Sharq
+لبنان | Nour El Shabeb
+لبنان | Noursat English
+لبنان | Tele Liban
+ليبيا | Libya Al Ahrar TV
+ليبيا | Wasat TV
+مصر | Al Masriyah
+مصر | Rotana Cinema Egypt
