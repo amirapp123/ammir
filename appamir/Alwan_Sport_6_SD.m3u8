@@ -1,0 +1,3 @@
+#EXTM3U
+#EXT-X-STREAM-INF:BANDWIDTH=925000,RESOLUTION=720x576,FRAME-RATE=25,NAME="576p H.264"
+https://amirtv-gate.odrive695.workers.dev/p/cec74fec3031bc49.m3u8
