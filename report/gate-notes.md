@@ -195,3 +195,17 @@ the app reads `content/channels` with 56. It now reads the same file the app doe
 
 The database itself still accepts anonymous writes. That was left alone on purpose; the ETag
 check is what protects the panel from clobbering a change made elsewhere.
+
+#### How fast a panel change reaches the app
+
+The app treats `content/channels` as gated: `Api.fetch` builds no disk cache file for it, and the
+request sets `Cache-Control: no-cache` with `setUseCaches(false)`. The only cache is the in-process
+`Api.MEM` map, and `Api.get(path, force, cb)` returns the memory copy only when `force` is false.
+
+Pull-to-refresh calls `doRefresh`, which clears `Api.MEM` and recreates the activity, so every screen
+re-fetches from Firebase. A cold start does the same because the map is empty. Switching tabs without
+a pull can still serve the memory copy, so a change may not appear until he pulls or restarts.
+
+The fetch itself is one GET of the 348 KB file straight from Firebase, measured at 0.20-0.22 s, and the
+app waits 350 ms before it recreates the screen. In practice the new channel is on screen one to three
+seconds after the pull.
