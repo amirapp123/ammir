@@ -281,3 +281,25 @@ The ruleset needs one addition before it is published, or panel saves to the new
 
 If Firebase is unreachable, links that still have a KV row keep resolving and anything already cached
 keeps playing for up to a minute; links created after this change answer 404 until it is back.
+
+### The reviewed database ruleset (`report/database.rules.json`)
+
+This file is the reviewed Realtime Database ruleset. It was checked against the emulator (110 checks in
+review, and the two suites in this repo run against it too) and it has **not** been deployed. His decision
+on 13 Dec was "not now", so nothing about it is live: the database still accepts anonymous writes.
+
+What it does when it is applied: every write in the database needs a signed-in user whose uid matches the
+one named at the top, with narrow exceptions for the counters, comments and stats the app itself writes.
+Reads stay public under `amirTv`, which is what the app needs, and the `gate` node gives the panel write
+access to the link records.
+
+Order it must be applied in, because the panel starts refusing saves the moment the rules land:
+
+1. Create his Firebase Auth user in the console (email and password), and note its uid.
+2. Replace `AMIR_UID` in the file with that uid, in all three places.
+3. Set `FB_EMAIL`, `FB_PASS` and `FB_KEY` as secrets on the `amirtv-admin` worker and confirm a save
+   works (the library tab shows "الحفظ ببيانات الدخول" when the credential is being used).
+4. Only then paste the ruleset into the database rules editor and publish.
+
+Doing 4 before 3 leaves the panel unable to save and, if the uid is wrong, unable to save even with a
+token. Doing 1 to 3 first costs nothing: the panel simply keeps using the credential once it exists.

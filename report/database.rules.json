@@ -1,0 +1,57 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": "auth != null && auth.uid === 'AMIR_UID'",
+
+    "amirTv": {
+      ".read": true,
+
+      "groups": {},
+      "content": {
+        "popularity": {
+          "ch": { "$key": { ".write": true } },
+          "vod": { "$key": { ".write": true } }
+        }
+      },
+      "settings": {},
+      "meta": {},
+
+      "gate": {
+        "links": { "$id": { ".write": "auth != null && auth.uid === 'AMIR_UID'" } },
+        "panel": { ".write": "auth != null && auth.uid === 'AMIR_UID'" }
+      },
+
+      "community": {
+        "comments": { "$matchId": { "$commentId": { ".write": true } } },
+        "profiles": { "$guestId": { ".write": true } },
+        "predictions": { "$matchId": { "$guestId": { ".write": true } } }
+      },
+
+      "stats": {
+        "d": { "$day": { "$metric": { ".write": true } } },
+        "ch": { "$key": { ".write": true } },
+        "users": { "$id": { ".write": true } },
+        "match": { "$matchId": { ".write": true } }
+      },
+
+      "board": { "$entry": { ".write": true } },
+      "fans": { "$matchId": { "meta": { ".write": true } } },
+      "inbox": { "$msgId": { ".write": true } },
+      "guestData": { "$guestId": { ".write": true } },
+      "boot": { "$stage": { ".write": true } },
+      "crash": { ".write": true },
+      "analytics": {
+        "events": { "$n": { ".write": true } },
+        "errors": { "$n": { ".write": true } }
+      }
+    },
+
+    "channels": { ".read": true },
+    "categories": { ".read": true },
+    "posts": { ".read": true },
+    "matches": { ".read": true },
+    "settings": { ".read": true },
+    "users": { ".read": true },
+    "admin_logs": { ".read": true }
+  }
+}
