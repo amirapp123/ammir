@@ -158,5 +158,15 @@ Resolution order for a player card:
 3. the `n` parameter, when it is already Arabic
 4. the English name
 
-The badge is always `لاعب`. A player with no photo gets initials on the crest plate; Arabic
-initials are joined with a space so the letters do not connect into one word.
+The badge is always `لاعب`.
+
+Photo order: TMDB's `profile_path` first. When TMDB has no photo for the person, the worker
+asks en.wikipedia for the lead image of the article with that exact name
+(`action=query&titles=<name>&prop=pageimages`, `redirects=1`, 640px). Only the article that
+matches the name exactly is used, never a search hit; a missing page or a disambiguation page
+is ignored. That image is served straight from Wikimedia (the OG worker allows
+`upload.wikimedia.org` and `thumb.wikimedia.org`).
+
+Initials on the crest plate are the last resort, for a player with neither a TMDB nor a
+Wikipedia image. Arabic initials are joined with a space so the letters do not connect into
+one word.
