@@ -48,7 +48,7 @@ Writes are capped daily (error 10048). New mappings go in the in-worker `FALLBAC
 need a redeploy. Merge into the map read from the live source; never rebuild it from an old
 copy, or the previously deployed entries are lost.
 
-## Rule 2: never inline wasm into a Worker as base64
+## Rule 3: never inline wasm into a Worker as base64
 
 Cloudflare Workers refuse to compile wasm from bytes. `WebAssembly.instantiate(bytes)` throws
 "Wasm code generation disallowed by embedder", so a base64 blob in the source fails at runtime
@@ -66,3 +66,59 @@ channel logo via /og/, match card from the amirtv-og worker). The dynamic per-ch
 point at amirtv.surge.sh/img/v7/channels/*.png. Not a live risk while the site stays put; if the
 site ever moves or its public dir is rebuilt without those files, channel previews lose their
 picture. The fix is to mirror the logos into the repo and serve them from /og/.
+
+## Share cards: one renderer, two workers
+
+`amirtv-og` draws every share image. Two routes:
+
+- `/m?home=&away=&comp=&time=&hs=&as=&minute=&homeCrest=&awayCrest=` - the match card.
+  Home sits on the right (RTL), score prints `as : hs` so the numbers line up under the
+  crests, crests ride on a plate of #2f2f36 -> #1c1c21 with a gold ring at 0.55.
+- `/c?k=film|series|channel|player|generic&t=<title>&m=<meta line>&b=<badge>&i=<image url>` -
+  every other card. `k` only chooses the artwork box: square for a channel logo, 2:3 for a
+  poster or a person's photo, centred brand card for `generic`.
+
+The gate builds those URLs and puts them in `og:image`; it never renders an image itself.
+`amirtv-gate` routes: `/i?t=<vod|series|live|channel|player|match>&id=&n=` for every link the
+app emits, and `/m?id=&hn=&an=&hs=&as=&st=&dt=&lg=` for matches, using the app's own
+parameter names. Any t the gate does not recognise, or a known t with no id, returns a
+branded `generic` card with a 200 - never a 404, never a blank.
+
+### Fonts inside the renderer
+
+resvg-wasm 2.6 has no per-glyph fallback and drops a whole text element when it meets two
+`<tspan>`s in some orders. So every string is split into script runs (`richText` in
+/tmp/ogwork/cards.mjs): an Arabic run rendered with Noto Sans Arabic, a Latin run with
+Ubuntu, each with `textLength` set from a width estimate so the runs cannot overlap. Keep
+Arabic lines to characters the Arabic font actually has - `·`, `(` and `)` come out as
+boxes; use `،` instead.
+
+### Team names on a match card
+
+Resolution order, and it must stay this order:
+
+1. `TEAMS` - the app's own map, 792 entries, lifted from the APK's `assets/assets/teams_ar.json`.
+   The app is the authority; do not override an entry it already has.
+2. `SUPP` - our supplementary map, 85 entries, for teams the app's map misses. Built on
+   2026-12-13 by pulling every team playing that day across ESPN's soccer scoreboards and
+   checking which ones the app's map could not resolve. Covers Wellington Phoenix, the
+   A-League, the Scandinavian, Dutch, Belgian, Turkish, Portuguese, Greek and South American
+   clubs, plus Atlético Madrid and Wolves. Written by hand, in Arabic; extend it the same way
+   when a team turns up English on a card.
+3. The raw ESPN name, in English. Should be rare. Never machine-transliterate.
+
+Both maps are embedded in the worker source (`const TEAMS`, `const SUPP`), so a change is a
+redeploy. Keys are lowercased, punctuation stripped, accents folded and club suffixes
+(fc, afc, cf, sc, ac, club, cd, ud, sv, bk, if, ff, fk, nk, kk, sk, ii, b) dropped, then the
+longest prefix is tried - `Western Sydney Wanderers FC` finds `western sydney wanderers`.
+
+The accent bug worth remembering: `arTeam` used to compare without folding accents, so
+`Atlético Madrid` and `Vitória de Guimarães` missed entries that were already in the app's
+map. Fold with `s.normalize("NFD").replace(/[\u0300-\u036f]/g, "")` before comparing.
+
+### League line on a match card
+
+`lg` from the link wins. Otherwise the fixtures feed
+(`https://amirtv.surge.sh/bc/fixtures.json`) is matched on the two team names for its Arabic
+league name. Failing both, ESPN's English league name is used. A hand-typed `/m` link with no
+`lg` can therefore read English; links from the app always carry it.
