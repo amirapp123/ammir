@@ -1,3 +1,3 @@
 #EXTM3U
 #EXT-X-STREAM-INF:BANDWIDTH=1743000,RESOLUTION=1280x720,FRAME-RATE=25,NAME="720p H.264"
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8?aws.manifestfilter=video_height:144-720;video_codec:H264&video_height=144-720&video_codec=H264
+https://amirtv-gate.odrive695.workers.dev/p/300f133dab7e02f4
