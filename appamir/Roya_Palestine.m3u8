@@ -1,0 +1,3 @@
+#EXTM3U
+#EXT-X-STREAM-INF:BANDWIDTH=2500000,RESOLUTION=854x480,FRAME-RATE=25.0,NAME="480p"
+https://amirtv-gate.odrive695.workers.dev/p/fa3a91a5cbd6da66.m3u8
