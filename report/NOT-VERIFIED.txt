@@ -1,0 +1,20 @@
+Files built tonight that do not yet reach a segment in my check, so they are not counted as done (18)
+
+SHAHID_VIP_LIVE_HD.m3u8
+SHAHID_AFLAM_4K.m3u8
+ALMAJD_KIDS.m3u8
+SHAHID_MOVIES_ACTION_4K.m3u8
+SHAHID_COMEDY_2.m3u8
+SHAHID_RAGEL_WE_SET_SETTAT_4K.m3u8
+Al_Hadath.m3u8
+Bahrain_Sports_1-2.m3u8
+SHAHID_MASRAH_MASR_4K.m3u8
+WWE.m3u8
+Al_Ekhbariya.m3u8
+SHAHID_AL_ASOUF_4K.m3u8
+SHAHID_COMEDY_3.m3u8
+ALMAJD_HADEETH.m3u8
+Arryadia-2.m3u8
+TOD_DIECISÉIS_HD.m3u8
+SHAHID_COMEDY_1.m3u8
+ROTANA_CINEMA_FHD_◉.m3u8
