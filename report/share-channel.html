@@ -262,6 +262,13 @@
   }
 
   function run(){
+    if (window.__DATA && window.__DATA.mode === "match") {
+      var D = window.__DATA;
+      q = new URLSearchParams("t=match&home="+encodeURIComponent(D.home||"")+"&away="+encodeURIComponent(D.away||"")+
+        "&comp="+encodeURIComponent(D.comp||"")+"&time="+encodeURIComponent(D.time||"")+
+        "&homeCrest="+encodeURIComponent(D.homeCrest||"")+"&awayCrest="+encodeURIComponent(D.awayCrest||""));
+      forMatch(); return;
+    }
     if (window.__DATA) { render(window.__DATA); return; }
     var d = q.get("d");
     if (d && fromInline(d)) return;

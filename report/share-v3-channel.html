@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{OG_TITLE}}</title>
+<!-- SSR: replace the six lines below per item so WhatsApp and Telegram show artwork + title -->
+<meta property="og:type" content="{{OG_TYPE}}">
+<meta property="og:site_name" content="AMIR TV">
+<meta property="og:title" content="{{OG_TITLE}}">
+<meta property="og:description" content="{{OG_DESC}}">
+<meta property="og:image" content="{{OG_IMAGE}}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="{{OG_URL}}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#000;
+    --glass:rgba(28,28,30,.72);
+    --glass-2:rgba(28,28,30,.5);
+    --hair:rgba(255,255,255,.10);
+    --accent:#0a84ff;
+    --text:#f5f5f7;
+    --muted:rgba(235,235,245,.6);
+    --radius:22px;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{height:100%}
+  body{
+    margin:0;background:var(--bg);color:var(--text);
+    font-family:'Readex Pro',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+    display:flex;align-items:center;justify-content:center;
+    min-height:100dvh;overflow:hidden;
+  }
+  /* ambient light behind the artwork */
+  .glow{
+    position:fixed;inset:-20% -20% auto -20%;height:70vh;pointer-events:none;
+    background:radial-gradient(60% 60% at 50% 0%,rgba(10,132,255,.20),rgba(10,132,255,0) 70%);
+    filter:blur(20px);
+  }
+  .screen{
+    position:relative;width:100%;max-width:430px;height:100dvh;
+    padding:max(16px,env(safe-area-inset-top)) 20px max(14px,env(safe-area-inset-bottom));
+    display:flex;flex-direction:column;gap:18px;
+  }
+  header{display:flex;align-items:center;justify-content:center;padding-top:6px}
+  .brand{display:flex;align-items:center;gap:9px;opacity:.95}
+  .brand svg{display:block}
+  .brand .wm{font-weight:600;letter-spacing:.22em;font-size:14px}
+  .brand .wm b{color:var(--accent);font-weight:700}
+
+  .artwrap{
+    flex:1;display:flex;align-items:center;justify-content:center;min-height:0;padding:4px 0;
+  }
+  .art{
+    position:relative;border-radius:var(--radius);overflow:hidden;
+    background:var(--glass);border:.5px solid var(--hair);
+    box-shadow:0 26px 60px -18px rgba(0,0,0,.9),0 0 0 .5px rgba(255,255,255,.05) inset;
+    max-height:100%;
+  }
+  .art.poster{aspect-ratio:2/3;height:100%;max-width:290px}
+  .art.poster img{width:100%;height:100%;object-fit:cover;display:block}
+  .art.channel{width:190px;height:190px;border-radius:44px;display:grid;place-items:center;background:linear-gradient(180deg,rgba(40,40,44,.9),rgba(18,18,20,.9))}
+  .art.channel img{width:74%;height:74%;object-fit:contain}
+  .art.match{width:100%;max-width:330px;padding:28px 20px;display:flex;align-items:center;justify-content:space-between;gap:8px;overflow:hidden}
+  .crest{flex:0 0 auto;width:104px;height:104px;border-radius:50%;background:radial-gradient(120% 120% at 30% 20%,#ffffff,#ececf0 70%,#dcdce2);box-shadow:0 12px 26px -12px rgba(0,0,0,.85),0 0 0 .5px rgba(255,255,255,.55) inset;display:grid;place-items:center;overflow:hidden}
+  .crest img{width:70%;height:70%;object-fit:contain}
+  .crest .fallback{width:100%;height:100%;background:transparent;border-radius:50%}
+  .crest .fallback .mono{font-size:30px;background:none;-webkit-text-fill-color:#1b1b1e;color:#1b1b1e}
+  .crest img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 8px 18px rgba(0,0,0,.6))}
+  .vs{font-size:13px;color:var(--muted);font-weight:500;letter-spacing:.08em}
+
+  /* designed fallback, never a grey box */
+  .fallback{
+    width:100%;height:100%;display:grid;place-items:center;
+    background:
+      radial-gradient(120% 90% at 20% 0%,rgba(10,132,255,.30),transparent 60%),
+      radial-gradient(120% 90% at 100% 100%,rgba(255,214,10,.16),transparent 55%),
+      linear-gradient(180deg,#1b1b1e,#0d0d0f);
+  }
+  .fallback .mono{
+    font-weight:700;font-size:44px;letter-spacing:.06em;
+    background:linear-gradient(180deg,#fff,rgba(255,255,255,.55));
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .fallback.small .mono{font-size:26px}
+
+  .meta{text-align:center;padding:0 6px}
+  .title{
+    font-size:22px;line-height:1.35;font-weight:600;margin:0 0 6px;
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+  }
+  .sub{font-size:13.5px;color:var(--muted);font-weight:400;display:flex;gap:8px;justify-content:center;align-items:center;flex-wrap:wrap}
+  .dot{width:3px;height:3px;border-radius:50%;background:var(--muted);opacity:.7}
+  .pill{font-size:11.5px;padding:3px 9px;border-radius:999px;border:.5px solid var(--hair);background:var(--glass-2);color:var(--text);direction:ltr;unicode-bidi:isolate}
+
+  .actions{display:flex;flex-direction:column;gap:4px}
+  .btn{
+    display:flex;align-items:center;justify-content:center;gap:8px;
+    height:52px;border-radius:999px;border:none;cursor:pointer;
+    font-family:inherit;font-size:15.5px;font-weight:600;text-decoration:none;
+  }
+  .btn.primary{background:var(--accent);color:#fff;box-shadow:0 10px 30px -10px rgba(10,132,255,.9)}
+  .btn.primary:active{transform:scale(.985)}
+  .btn.secondary{
+    background:transparent;color:rgba(235,235,245,.55);font-weight:500;height:40px;font-size:13.5px;
+    border:none;text-decoration:underline;text-decoration-color:rgba(235,235,245,.22);text-underline-offset:4px;
+  }
+  footer{text-align:center;font-size:11px;color:rgba(235,235,245,.34);padding-bottom:10px}
+</style>
+</head>
+<body>
+<div class="glow"></div>
+<div class="screen">
+  <header>
+    <div class="brand">
+      <span class="wm">AMIR <b>TV</b></span>
+    </div>
+  </header>
+
+  <div class="artwrap">
+    <div class="art poster" id="art">
+      <img id="artimg" alt="" referrerpolicy="no-referrer">
+      <div class="fallback" id="fallback" style="display:none"><div class="mono" id="mono">A</div></div>
+    </div>
+  </div>
+
+  <div class="meta">
+    <h1 class="title" id="title">…</h1>
+    <div class="sub" id="sub"></div>
+  </div>
+
+  <div class="actions">
+    <a class="btn primary" id="open" href="#">افتح في التطبيق</a>
+    <a class="btn secondary" id="get" href="https://amirtv.surge.sh/amirtv.apk">نزّل التطبيق</a>
+  </div>
+  <footer>AMIR TV · قنوات وأفلام ومباريات</footer>
+</div>
+
+<script>window.__Q="?frame=1&d=eyJtb2RlIjogImNoYW5uZWwiLCAidGl0bGUiOiAiYmVJTiBTcG9ydHMgMSIsICJpbWFnZSI6ICJodHRwczovL2FtaXJ0di5zdXJnZS5zaC9pbWcvdjcvY2hhbm5lbHMvYmVpbi1zcG9ydHMtaGQxLnBuZyIsICJzdWIiOiBbeyJ0ZXh0IjogImJlSU4gU1BPUlRTIn1dfQ%3D%3D";</script>
+<script>
+(function(){
+  var GATE = "https://amirtv-gate.odrive695.workers.dev";
+  var DB   = "https://amirx-9ceab-default-rtdb.firebaseio.com/amirTv/content/";
+  var q    = new URLSearchParams(window.__Q || location.search);
+  var type = (q.get("t") || "vod").toLowerCase();
+  var id   = q.get("id") || "";
+
+  var elArt = document.getElementById("art"),
+      img   = document.getElementById("artimg"),
+      fb    = document.getElementById("fallback"),
+      mono  = document.getElementById("mono"),
+      ttl   = document.getElementById("title"),
+      sub   = document.getElementById("sub"),
+      open  = document.getElementById("open");
+
+  function esc(s){ return String(s==null?"":s); }
+
+  function setMeta(title, desc, image){
+    document.title = title + " · AMIR TV";
+    var set = function(sel, attr, val){
+      var m = document.querySelector(sel); if (m) m.setAttribute(attr, val);
+    };
+    set('meta[property="og:title"]',"content", title + " · AMIR TV");
+    set('meta[property="og:description"]',"content", desc);
+    set('meta[property="og:image"]',"content", image);
+    set('meta[name="twitter:image"]',"content", image);
+  }
+
+  function showFallback(letter, small){
+    img.style.display = "none";
+    fb.style.display = "grid";
+    if (small) fb.classList.add("small");
+    mono.textContent = letter || "A";
+  }
+
+  function artwork(src, letter, mode){
+    if (!src){ showFallback(letter, mode === "channel"); return; }
+    img.referrerPolicy = "no-referrer";
+    img.onerror = function(){ showFallback(letter, mode === "channel"); };
+    img.src = src;
+  }
+
+  function proxied(u){
+    // route any known image host through our gate so it is https and cached
+    if (!u) return "";
+    var m = /^https?:\/\/([^\/]+)(\/.*)$/.exec(u);
+    if (!m) return u;
+    var host = m[1].split(":")[0];
+    if (host === "image.tmdb.org" || host === "smart-demo.cyou" || host === "103.205.17.76")
+      return GATE + "/i/x/" + host + m[2];
+    return u;
+  }
+
+  function initials(name){
+    var p = String(name||"").trim().split(/\s+/);
+    return (p[0] ? p[0][0] : "A").toUpperCase();
+  }
+
+  function render(o){
+    elArt.className = "art " + o.mode;
+    ttl.textContent = o.title;
+    sub.innerHTML = "";
+    (o.sub || []).forEach(function(part, i){
+      if (i) { var d = document.createElement("span"); d.className = "dot"; sub.appendChild(d); }
+      var s = document.createElement(part.pill ? "span" : "span");
+      if (part.pill) s.className = "pill";
+      s.textContent = part.text;
+      sub.appendChild(s);
+    });
+    artwork(o.image, o.letter || initials(o.title), o.mode);
+    open.href = o.open || "#";
+    setMeta(o.title, o.desc || "شاهد على AMIR TV", o.og || o.image || "");
+  }
+
+  function forMatch(){
+    var home = q.get("home") || "الفريق الأول",
+        away = q.get("away") || "الفريق الثاني";
+    var crests = document.createElement("div");
+    elArt.className = "art match";
+    img.style.display = "none"; fb.style.display = "none";
+    elArt.innerHTML = "";
+    var h = document.createElement("div"); h.className = "crest";
+    var v = document.createElement("div"); v.className = "vs"; v.textContent = "VS";
+    var a = document.createElement("div"); a.className = "crest";
+    var mk = function(host, url, letter){
+      if (!url){ var f = document.createElement("div"); f.className="fallback small"; f.innerHTML='<div class="mono">'+letter+'</div>'; host.appendChild(f); return; }
+      var im = document.createElement("img"); im.src = proxied(url); im.referrerPolicy="no-referrer";
+      im.onerror = function(){ host.innerHTML = '<div class="fallback small"><div class="mono">'+letter+'</div></div>'; };
+      host.appendChild(im);
+    };
+    mk(h, q.get("homeCrest"), initials(home));
+    mk(a, q.get("awayCrest"), initials(away));
+    elArt.appendChild(h); elArt.appendChild(v); elArt.appendChild(a);
+
+    ttl.textContent = home + " × " + away;
+    sub.innerHTML = "";
+    var bits = [];
+    if (q.get("time")) bits.push({text:q.get("time")});
+    if (q.get("comp")) bits.push({text:q.get("comp")});
+    bits.forEach(function(b,i){ if(i){var d=document.createElement("span");d.className="dot";sub.appendChild(d);} var s=document.createElement("span"); s.textContent=b.text; sub.appendChild(s); });
+    open.href = q.get("open") || "#";
+    setMeta(home + " × " + away, (q.get("comp")||"مباراة") + " · " + (q.get("time")||""), q.get("og") || "");
+  }
+
+  function fromInline(d){
+    var o;
+    try { o = JSON.parse(decodeURIComponent(escape(atob(d)))); } catch(e){ try { o = JSON.parse(atob(d)); } catch(e2){ return false; } }
+    if (o.mode === "match"){
+      window.__Q = "t=match&home="+encodeURIComponent(o.home||"")+"&away="+encodeURIComponent(o.away||"")+
+        "&comp="+encodeURIComponent(o.comp||"")+"&time="+encodeURIComponent(o.time||"")+
+        "&homeCrest="+encodeURIComponent(o.homeCrest||"")+"&awayCrest="+encodeURIComponent(o.awayCrest||"");
+      q = new URLSearchParams(window.__Q);
+      forMatch(); return true;
+    }
+    render({mode:o.mode||"poster", title:o.title||"", image:o.image||"", sub:o.sub||[], desc:o.desc||"", letter:o.letter||""});
+    return true;
+  }
+
+  function run(){
+    if (window.__DATA && window.__DATA.mode === "match") {
+      var D = window.__DATA;
+      q = new URLSearchParams("t=match&home="+encodeURIComponent(D.home||"")+"&away="+encodeURIComponent(D.away||"")+
+        "&comp="+encodeURIComponent(D.comp||"")+"&time="+encodeURIComponent(D.time||"")+
+        "&homeCrest="+encodeURIComponent(D.homeCrest||"")+"&awayCrest="+encodeURIComponent(D.awayCrest||""));
+      forMatch(); return;
+    }
+    if (window.__DATA) { render(window.__DATA); return; }
+    var d = q.get("d");
+    if (d && fromInline(d)) return;
+    if (type === "match") { forMatch(); return; }
+
+    if (type === "channel"){
+      fetch(DB + "channels/groups.json").then(function(r){ return r.json(); }).then(function(groups){
+        var found = null, folder = "";
+        (groups || []).forEach(function(g){
+          (g.channels || []).forEach(function(c){ if (!found && (c.name === id || String(c.id) === id)) { found = c; folder = g.name; } });
+        });
+        if (!found){ render({mode:"channel", title:id || "قناة", sub:[{text:"AMIR TV"}], letter:initials(id), desc:"قناة على AMIR TV"}); return; }
+        render({mode:"channel", title:found.name, image:proxied(found.img), letter:initials(found.name),
+                sub:[{text:folder || "قنوات"}], desc:"قناة " + found.name + " على AMIR TV"});
+      }).catch(function(){ render({mode:"channel", title:id || "قناة", sub:[{text:"AMIR TV"}], letter:initials(id)}); });
+      return;
+    }
+
+    var node = (type === "series") ? "catalog/series" : "catalog/vod";
+    var key  = id || "";
+    fetch(DB + node + "/" + encodeURIComponent(key) + ".json").then(function(r){ return r.json(); }).then(function(list){
+      var item = (list && list[0]) || null;
+      if (!item){
+        render({mode:"poster", title:id || "AMIR TV", sub:[{text:"AMIR TV"}], letter:"A"});
+        return;
+      }
+      var sub = [];
+      var m = /\((\d{4})\)\s*$/.exec(item.name || "");
+      var clean = (item.name || "").replace(/\s*\(\d{4}\)\s*$/, "");
+      if (m) sub.push({text:m[1]});
+      if (item.rating) sub.push({text:item.rating + " ★", pill:true});
+      if (type === "series") sub.push({text:"مسلسل"});
+      render({mode:"poster", title:clean || item.name, image:proxied(item.img), letter:initials(clean || item.name),
+              sub:sub, desc:(clean || item.name) + " على AMIR TV"});
+    }).catch(function(){ render({mode:"poster", title:id || "AMIR TV", sub:[{text:"AMIR TV"}], letter:"A"}); });
+  }
+  if (new URLSearchParams(window.__Q || location.search).get("frame")) {
+    document.body.style.background = "#050506";
+    var sc = document.querySelector(".screen");
+    sc.style.width = "390px"; sc.style.height = "844px"; sc.style.maxWidth = "390px";
+    sc.style.borderRadius = "46px"; sc.style.overflow = "hidden";
+    sc.style.border = "1px solid rgba(255,255,255,.12)";
+    sc.style.boxShadow = "0 40px 90px -30px rgba(0,0,0,.95)";
+  }
+  run();
+})();
+</script>
+</body>
+</html>
