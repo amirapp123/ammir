@@ -245,3 +245,39 @@ Two things to remember:
   warns loudly when it cannot.
 - The logo tab reads the same file with the same token, and falls back to an anonymous read only when
   there is no credential at all, so it keeps working before the rules are published.
+
+### Link storage moved off KV onto Firebase
+
+Workers KV has a daily write cap and we hit it, which left the panel's upload tab dead for the rest of
+the day. Link records now live in the user's own database:
+
+- `amirTv/gate/links/<id>` holds one gate record per link: `u` upstream, `ua` user agent, `k` channel
+  key, plus the optional `h`, `m`, `d`, `cy`, `hr` and an `exp` in milliseconds.
+- `amirTv/gate/panel.json` holds the panel's own link list, the same array it used to keep in KV.
+- The panel writes both. The gate reads `gate/links/<id>` when a KV row is missing.
+
+Resolution order inside the gate's `chan()`: in-memory cache, then KV `c:<id>` (the legacy rows, kept so
+every link already shared keeps working), then Firebase, then the script's FALLBACK table. Records from
+Firebase are cached in memory for 60 seconds, KV rows for 10. `exp` is honoured, so a link with a past
+expiry answers 404.
+
+The public URL shapes are unchanged: `/s/<id>/<slug>.m3u8` for a protected link and `/p/<name>.m3u8` for
+the plain redirects. Existing KV rows still resolve and are never rewritten.
+
+Tested on the emulator with the reviewed ruleset: a link that exists only in Firebase resolves and gets
+rewritten to gate tokens, a legacy KV link resolves the same way, an expired record answers 404, an
+unknown id answers 404, and the user agent from the record reaches the upstream in both cases.
+
+The ruleset needs one addition before it is published, or panel saves to the new nodes are refused:
+
+```json
+"amirTv": {
+  "gate": {
+    "links": { "$id": { ".write": "auth != null && auth.uid === 'AMIR_UID'" } },
+    "panel": { ".write": "auth != null && auth.uid === 'AMIR_UID'" }
+  }
+}
+```
+
+If Firebase is unreachable, links that still have a KV row keep resolving and anything already cached
+keeps playing for up to a minute; links created after this change answer 404 until it is back.
