@@ -1,0 +1,88 @@
+Channel-level problems (86)
+
+ALL SPORTS | Al Iraqia Sport | duplicate name x3
+ALL SPORTS | Arryadia | duplicate name x3
+ALL SPORTS | Bahrain Sports 1 | duplicate name x3
+ALL SPORTS | Bahrain Sports 2 | duplicate name x3
+ARABIC SPORT | Al Iraqia Sport | duplicate name x3
+ARABIC SPORT | Arryadia | duplicate name x3
+ARABIC SPORT | Bahrain Sports 1 | duplicate name x3
+ARABIC SPORT | Bahrain Sports 2 | duplicate name x3
+ARABIC SPORT | Jordan Sport | duplicate name x2
+ARABIC SPORT | Oman Sport | duplicate name x2
+MBC | MBC 2 | duplicate name x2
+MBC | MBC 3 | duplicate name x2
+MBC | MBC 4 | duplicate name x2
+MBC | MBC 5 | duplicate name x3
+MBC | MBC ACTION | duplicate name x2
+MBC | MBC BOLLYWOOD | duplicate name x2
+MBC | MBC DRAMA | duplicate name x2
+MBC | MBC IRAQ | duplicate name x2
+MBC | MBC MASR | duplicate name x2
+MBC | MBC MASR 2 | duplicate name x2
+MBC | MBC MAX | duplicate name x2
+MBC | MBC PERSIA | duplicate name x2
+MBC PLUS | MBC 2 | duplicate name x2
+MBC PLUS | MBC 3 | duplicate name x2
+MBC PLUS | MBC 4 | duplicate name x2
+MBC PLUS | MBC 5 | duplicate name x3
+MBC PLUS | MBC ACTION | duplicate name x2
+MBC PLUS | MBC BOLLYWOOD | duplicate name x2
+MBC PLUS | MBC DRAMA | duplicate name x2
+MBC PLUS | MBC IRAQ | duplicate name x2
+MBC PLUS | MBC MASR | duplicate name x2
+MBC PLUS | MBC MASR 2 | duplicate name x2
+MBC PLUS | MBC MAX | duplicate name x2
+MBC PLUS | MBC PERSIA | duplicate name x2
+MBC PLUS | ROTANA KIDS FHD | duplicate name x2
+NEWS | Al Arabiya English | duplicate name x2
+NEWS | Al Ekhbariya | duplicate name x2
+NEWS | Al Ghad TV | duplicate name x2
+NEWS | Al Hadath | duplicate name x2
+NEWS | Al Iraqia News | duplicate name x2
+NEWS | Al Yaum TV | duplicate name x2
+NEWS | Alalam News Channel Syria | duplicate name x2
+NEWS | Alghadeer TV | duplicate name x2
+NEWS | Alikhbaria Syria | duplicate name x2
+NEWS | Asharq News | duplicate name x2
+NEWS | Kurdistan 24 | duplicate name x2
+NEWS | Rudaw TV | duplicate name x2
+ROTANA | ROTANA KIDS FHD | duplicate name x2
+Radio | Al Riyadh Radio | duplicate name x2
+Radio | Alkhuzama Radio | duplicate name x2
+Radio | Asharq Radio | duplicate name x2
+Radio | El Radio 9090 FM | duplicate name x2
+SERVER GOAL | Oman Sport | duplicate name x2
+Shahid Sports | SHAHID SPORT 3 | not in the legacy mirror
+Shahid Sports | SHAHID SPORT 4 | not in the legacy mirror
+Shahid Sports | SHAHID SPORT 5 | not in the legacy mirror
+الأردن | Jordan Sport | duplicate name x2
+الإمارات | Al Yaum TV | duplicate name x2
+البحرين | Bahrain Sports 1 | duplicate name x3
+البحرين | Bahrain Sports 2 | duplicate name x3
+الجزائر | CNA | duplicate name x2
+الجزائر | StoryChannel TV | duplicate name x4
+السعودية | Al Arabiya English | duplicate name x2
+السعودية | Al Ekhbariya | duplicate name x2
+السعودية | Al Hadath | duplicate name x2
+السعودية | Al Riyadh Radio | duplicate name x2
+السعودية | Alkhuzama Radio | duplicate name x2
+السعودية | Asharq News | duplicate name x2
+السعودية | Asharq Radio | duplicate name x2
+العراق | Al Iraqia News | duplicate name x2
+العراق | Al Iraqia Sport | duplicate name x3
+العراق | Alghadeer TV | duplicate name x2
+العراق | Kurdistan 24 | duplicate name x2
+العراق | Rudaw TV | duplicate name x2
+المغرب | Arryadia | duplicate name x3
+المغرب | CNA | duplicate name x2
+المغرب | MBC 5 | duplicate name x3
+المغرب | StoryChannel TV | duplicate name x4
+تونس | StoryChannel TV | duplicate name x4
+سوريا | Alalam News Channel Syria | duplicate name x2
+سوريا | Alikhbaria Syria | duplicate name x2
+قطر | Libya Al Ahrar TV | duplicate name x2
+ليبيا | Libya Al Ahrar TV | duplicate name x2
+ليبيا | StoryChannel TV | duplicate name x4
+مصر | Al Ghad TV | duplicate name x2
+مصر | El Radio 9090 FM | duplicate name x2
