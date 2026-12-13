@@ -22,3 +22,9 @@ STARZPLAY | STARZPLAY SPORTS HD | candidate: AR┃ STARZPLAY AD SPORTS 1 HD (por
 MBC PLUS | WANASAH | candidate: Kids: Shahid Wanasah Baby (xtream)
 MBC PLUS | B4U PLUS | candidate: UK: B4U PLUS VIP (xtream)
 MBC PLUS | MBC+ POWER FHD | candidate: UK: SHE RA AND THE PRINCESSES OF POWER ꜱᴇʀɪᴇ (xtream)
+
+These play, but the catalogue entry is a different regional feed than the channel in the library. Not wired, because the name does not match the feed:
+MBC PLUS | B4U PLUS | candidate: UK: B4U PLUS VIP (plays, 1920x1080 7377kbps)
+MBC PLUS | TIJI TV FHD | candidate: AF: TIJI (plays, 1280x720 777kbps)
+MBC PLUS | TIJI TV HD | candidate: AF: TIJI (plays, 1280x720 777kbps)
+ROTANA | B4U PLUS FHD | candidate: UK: B4U PLUS VIP (plays, 1920x1080 7407kbps)
