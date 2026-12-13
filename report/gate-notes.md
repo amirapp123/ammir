@@ -122,3 +122,18 @@ map. Fold with `s.normalize("NFD").replace(/[\u0300-\u036f]/g, "")` before compa
 (`https://amirtv.surge.sh/bc/fixtures.json`) is matched on the two team names for its Arabic
 league name. Failing both, ESPN's English league name is used. A hand-typed `/m` link with no
 `lg` can therefore read English; links from the app always carry it.
+
+### Player cards (t=player)
+
+The id in the link is a TMDB person id, and the badge is always `لاعب` - t=player is only
+emitted by the app's footballer bio screen.
+
+Resolution, in this order:
+
+1. `/person/<id>?language=ar`. If it answers with an id, that is the identity, photo or no photo.
+2. Only when that 404s (2026-12-13: Haaland's link carried 253989, which TMDB no longer has;
+   the real id is 2910734) - one `/search/person?query=<n>` and accept a hit only if its
+   `name` or `original_name` matches the link's `n` exactly after folding. No fuzzy hits.
+3. Otherwise the initials of the name, in gold, on the crest plate. Never an empty frame and
+   never a same-named stranger's photo: an id that resolves is the identity, so the search is
+   not allowed to fill in a missing photo for a live id (Salah's TMDB entry has none).
