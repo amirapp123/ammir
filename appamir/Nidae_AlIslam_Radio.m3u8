@@ -1,3 +1,3 @@
 #EXTM3U
-#EXT-X-STREAM-INF:,NAME="unknown"
+#EXT-X-STREAM-INF:NAME="unknown"
 https://live.kwikmotion.com/sbrksanedaradiolive/srpksanedaradio/playlist.m3u8

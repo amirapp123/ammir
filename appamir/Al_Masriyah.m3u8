@@ -1,3 +1,3 @@
 #EXTM3U
-#EXT-X-STREAM-INF:,NAME="unknown"
+#EXT-X-STREAM-INF:NAME="unknown"
 http://185.9.2.18/chid_247/index.m3u8
