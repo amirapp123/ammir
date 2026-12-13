@@ -1,107 +1,208 @@
-Linkip server, ids 90000 to 90100, probed one at a time with the app user agent.
-For each live id I took a frame from a real segment and read the channel off it. Where the frame did not identify the channel, it says unknown.
+Linkip server. Ids probed one at a time with the app user agent; for each live id a frame was taken from a real segment.
+The logo region of the frame was cropped and enlarged, and the channel named from that logo and the on-screen name.
+Crops are in report/linkip-logos/<id>.jpg so every name can be checked against the picture it came from.
 
 id | state | channel
-90000 | dead | HTTPError
-90001 | live | beIN BoxOffice (movie feed)
+90000 | dead | dead (HTTPError)
+90001 | live | unknown
 90002 | live | unknown
-90003 | live | unknown
-90004 | live | unknown
+90003 | live | Home Cinema
+90004 | live | Home Cinema
 90005 | live | unknown
 90006 | live | unknown
-90007 | live | unknown
-90008 | live | unknown
-90009 | live | unknown
-90010 | live | unknown
-90011 | live | beIN BoxOffice (movie feed)
-90012 | live | beIN BoxOffice (movie feed)
-90013 | live | beIN BoxOffice (movie feed)
-90014 | live | beIN BoxOffice (movie feed)
-90015 | live | beIN BoxOffice (movie feed)
-90016 | live | beIN BoxOffice (movie feed)
-90017 | live | beIN BoxOffice (movie feed)
-90018 | live | beIN BoxOffice (movie feed)
-90019 | live | beIN BoxOffice (movie feed)
-90020 | live | beIN BoxOffice (movie feed)
-90021 | live | beIN BoxOffice (movie feed)
-90022 | live | beIN BoxOffice (movie feed)
-90023 | live | beIN BoxOffice (movie feed)
-90024 | live | beIN BoxOffice (movie feed)
-90025 | live | beIN BoxOffice (movie feed)
-90026 | live | beIN BoxOffice (movie feed, WPP break screen)
-90027 | live | beIN BoxOffice (movie feed)
-90028 | live | beIN BoxOffice (movie feed)
-90029 | live | beIN BoxOffice (movie feed)
+90007 | live | Home Cinema
+90008 | live | Home Cinema
+90009 | live | Home Cinema
+90010 | live | Home Cinema
+90011 | live | unknown
+90012 | live | unknown
+90013 | live | unknown
+90014 | live | unknown
+90015 | live | unknown
+90016 | live | unknown
+90017 | live | unknown
+90018 | live | unknown
+90019 | live | unknown
+90020 | live | unknown
+90021 | live | unknown
+90022 | live | unknown
+90023 | live | unknown
+90024 | live | unknown
+90025 | live | unknown
+90026 | live | unknown
+90027 | live | unknown
+90028 | live | unknown
+90029 | live | unknown
 90030 | live | unknown
 90031 | live | unknown
 90032 | live | unknown
 90033 | live | unknown
-90034 | live | unknown
+90034 | live | Home Cinema
 90035 | live | unknown
-90036 | live | unknown
-90037 | live | unknown
+90036 | live | BoxOffice Premium HD
+90037 | live | BoxOffice Premium 2 HD
 90038 | live | unknown
 90039 | live | unknown
 90040 | live | unknown
-90041 | live | unknown
+90041 | live | logo captured, name unknown
 90042 | live | unknown
-90043 | live | unknown
-90044 | live | unknown
-90045 | live | unknown
-90046 | live | unknown
-90047 | live | unknown
-90048 | live | unknown
-90049 | live | unknown
-90050 | live | unknown
-90051 | live | unknown
-90052 | live | unknown
-90053 | live | KTV Comedy
-90054 | live | KTV Comedy
-90055 | live | KTV Comedy
-90056 | live | KTV Comedy
-90057 | live | KTV Comedy
-90058 | live | KTV Kids
-90059 | live | KTV Kids
-90060 | live | KTV Hindi
-90061 | live | KTV Hindi
-90062 | live | KTV Drama
-90063 | live | KTV Super Hero
-90064 | live | KTV Variety
-90065 | live | unknown
-90066 | live | unknown
-90067 | live | unknown
-90068 | live | unknown
-90069 | live | unknown
-90070 | live | unknown
-90071 | live | unknown
-90072 | live | unknown
-90073 | live | unknown
-90074 | live | unknown
-90075 | live | unknown
+90043 | live | Aflam 1 HD
+90044 | live | Aflam 2 HD
+90045 | live | Aflam 3 HD
+90046 | live | Classic HD
+90047 | live | Cinema HD
+90048 | live | Comedy HD
+90049 | live | Theatre HD (Masrahiyat)
+90050 | live | Theatre HD (Masrahiyat)
+90051 | live | Theatre Zaman HD
+90052 | live | Theatre Comedy HD
+90053 | live | unknown
+90054 | live | unknown
+90055 | live | unknown
+90056 | live | unknown
+90057 | live | unknown
+90058 | live | unknown
+90059 | live | unknown
+90060 | live | unknown
+90061 | live | unknown
+90062 | live | unknown
+90063 | live | unknown
+90064 | live | unknown
+90065 | live | KTV Classic
+90066 | live | KTV Masr7yat
+90067 | live | KTV Masr7 Masr
+90068 | live | KTV Kids
+90069 | live | KTV Kids 2
+90070 | live | KTV Documentary
+90071 | live | KTV Hindi
+90072 | live | KTV Hindi 2
+90073 | live | KTV Super Hero
+90074 | live | KTV Thriller
+90075 | live | Shahid VIP Theatre
 90076 | live | unknown
-90077 | live | unknown
-90078 | live | Almajd (drama feed)
-90079 | live | Almajd (drama feed)
-90080 | live | Almajd (drama feed)
-90081 | live | Almajd Kids
-90082 | live | Almajd Kids
-90083 | live | Alwan Quran
-90084 | live | Alwan Quran
-90085 | live | Alwan Quran
-90086 | live | Alwan Quran
-90087 | live | Alwan Quran
-90088 | live | Alwan Quran
-90089 | live | Alwan Quran
-90090 | live | Alwan Quran
-90091 | live | Alwan Quran
-90092 | live | unknown
-90093 | live | unknown
-90094 | live | unknown
-90095 | live | unknown
-90096 | live | unknown
-90097 | live | unknown
-90098 | live | unknown
-90099 | live | unknown
-90100 | live | unknown
+90077 | live | Shahid VIP Theatre
+90078 | live | unknown
+90079 | live | unknown
+90080 | live | unknown
+90081 | live | unknown
+90082 | live | unknown
+90083 | live | unknown
+90084 | live | unknown
+90085 | live | unknown
+90086 | live | unknown
+90087 | live | unknown
+90088 | live | unknown
+90089 | live | unknown
+90090 | live | unknown
+90091 | live | unknown
+90092 | live | logo captured, name unknown
+90093 | live | logo captured, name unknown
+90094 | live | logo captured, name unknown
+90095 | live | logo captured, name unknown
+90096 | live | logo captured, name unknown
+90097 | live | logo captured, name unknown
+90098 | live | logo captured, name unknown
+90099 | live | logo captured, name unknown
+90100 | live | logo captured, name unknown
+90101 | live | logo captured, name unknown
+90102 | live | logo captured, name unknown
+90103 | live | logo captured, name unknown
+90104 | live | logo captured, name unknown
+90105 | live | logo captured, name unknown
+90106 | live | logo captured, name unknown
+90107 | dead | dead (no frame)
+90108 | dead | dead (no frame)
+90109 | dead | dead (no frame)
+90110 | dead | dead (no frame)
+90111 | dead | dead (no frame)
+90112 | dead | dead (no frame)
+90113 | dead | dead (no frame)
+90114 | dead | dead (no frame)
+90115 | dead | dead (no frame)
+90116 | dead | dead (no frame)
+90117 | dead | dead (no frame)
+90118 | dead | dead (no frame)
+90119 | dead | dead (no frame)
+90120 | dead | dead (no frame)
+90121 | dead | dead (no frame)
+90122 | dead | dead (no frame)
+90123 | dead | dead (HTTPError)
+90124 | dead | dead (no frame)
+90125 | dead | dead (no frame)
+90126 | live | Balance (Bil Nenes)
+90127 | dead | dead (no frame)
+90128 | dead | dead (no frame)
+90129 | dead | dead (no frame)
+90130 | dead | dead (no frame)
+90131 | dead | dead (no frame)
+90132 | dead | dead (no frame)
+90133 | live | logo captured, name unknown
+90134 | live | logo captured, name unknown
+90135 | live | logo captured, name unknown
+90136 | live | logo captured, name unknown
+90137 | live | logo captured, name unknown
+90138 | live | logo captured, name unknown
+90139 | dead | dead (no frame)
+90140 | dead | dead (no frame)
+90141 | dead | dead (no frame)
+90142 | dead | dead (no frame)
+90143 | dead | dead (no frame)
+90144 | live | logo captured, name unknown
+90145 | dead | dead (no frame)
+90146 | dead | dead (no frame)
+90147 | dead | dead (no frame)
+90148 | dead | dead (no frame)
+90149 | live | Balance (Bil Nenes)
+90150 | dead | dead (no frame)
+90151 | dead | dead (no frame)
+90152 | dead | dead (no frame)
+90153 | dead | dead (no frame)
+90154 | dead | dead (no frame)
+90155 | dead | dead (no frame)
+90156 | dead | dead (no frame)
+90157 | dead | dead (no frame)
+90158 | dead | dead (no frame)
+90159 | dead | dead (no frame)
+90160 | dead | dead (no frame)
+90161 | dead | dead (HTTPError)
+90162 | dead | dead (HTTPError)
+90163 | dead | dead (HTTPError)
+90164 | dead | dead (HTTPError)
+90165 | dead | dead (HTTPError)
+90166 | dead | dead (HTTPError)
+90167 | dead | dead (HTTPError)
+90168 | dead | dead (HTTPError)
+90169 | dead | dead (HTTPError)
+90170 | dead | dead (HTTPError)
+90171 | dead | dead (HTTPError)
+90172 | dead | dead (HTTPError)
+90173 | dead | dead (HTTPError)
+90174 | dead | dead (HTTPError)
+90175 | dead | dead (HTTPError)
+90176 | dead | dead (HTTPError)
+90177 | dead | dead (HTTPError)
+90178 | dead | dead (HTTPError)
+90179 | dead | dead (HTTPError)
+90180 | dead | dead (HTTPError)
+90181 | dead | dead (HTTPError)
+90182 | dead | dead (HTTPError)
+90183 | dead | dead (HTTPError)
+90184 | dead | dead (HTTPError)
+90185 | dead | dead (HTTPError)
+90186 | dead | dead (HTTPError)
+90187 | dead | dead (HTTPError)
+90188 | dead | dead (HTTPError)
+90189 | dead | dead (HTTPError)
+90190 | dead | dead (HTTPError)
+90191 | dead | dead (HTTPError)
+90192 | dead | dead (HTTPError)
+90193 | dead | dead (HTTPError)
+90194 | dead | dead (HTTPError)
+90195 | dead | dead (HTTPError)
+90196 | dead | dead (HTTPError)
+90197 | dead | dead (HTTPError)
+90198 | dead | dead (HTTPError)
+90199 | dead | dead (HTTPError)
+90200 | dead | dead (HTTPError)
 
-Probed 101, live 100, dead 1, named 46 of the live ones.
+Probed 201, live 115, dead 86, named 33.
