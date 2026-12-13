@@ -1,0 +1,85 @@
+Channels still on the dead second gate, with the reason (83)
+
+Alwan Sport 8 | no source in our set
+Bahrain Sports 1 | short segment 253
+CBS Sports Golazo Network | no source in our set
+CBS Sports HQ | no source in our set
+DAZN Combat | no source in our set
+ESPN (United States) HD | no source in our set
+ESPN 2 (United States) HD | no source in our set
+ESPN 4 (Brazil) | no source in our set
+AS3 Sport TV | no source in our set
+Cricket Gold | no source in our set
+golf.m3u8 | no source in our set
+ABU DHABI SPORTS 1 PREMIUM FHD | no source in our set
+ABU DHABI SPORTS 2 PREMIUM FHD | no source in our set
+ABU DHABI SPORTS 2 PREMIUM HD | no source in our set
+ABU DHABI SPORTS 3+ FHD | no source in our set
+ABU DHABI SPORTS 3+ HD | no source in our set
+AL ZAEEM FHD | playlist bad
+STARZPLAY SPORTS FHD | no source in our set
+STARZPLAY SPORTS HD | no source in our set
+BeIN Boomerang HD | no source in our set
+BEIN BOX OFFICE 1 FHD | no source in our set
+BEIN BOX OFFICE 2 FHD | no source in our set
+Al Jazeera Mubasher 24 | no source in our set
+Alikhbaria Syria | no source in our set
+Al Yaum TV | short segment 713
+Afghanistan International | no source in our set
+CNN International | no source in our set
+CBS News 24/7 | no source in our set
+Euronews English | no source in our set
+WION | no source in our set
+Africanews English | no source in our set
+24 Horas (Spain) | no source in our set
+Majid Kids | no source in our set
+TAHA KIDS HD | no source in our set
+Disney XD US | no source in our set
+Disney Channel US | no source in our set
+Boomerang US | no source in our set
+Nicktoons UK | no source in our set
+Cartoon Network FR HD | no source in our set
+ROTANA CINEMA FHD² | no source in our set
+ROTANA CINEMA KSA FHD | no source in our set
+ROTANA CLASSIC FHD² | no source in our set
+ROTANA KHALIJIA FHD | no source in our set
+B4U PLUS FHD | no source in our set
+BoxOffice 01 | no source in our set
+BoxOffice 02 | no source in our set
+BoxOffice 03 | no source in our set
+BoxOffice 04 | no source in our set
+BoxOffice 05 | no source in our set
+BoxOffice 06 | no source in our set
+BoxOffice 07 | no source in our set
+BoxOffice 08 | no source in our set
+BoxOffice 09 | no source in our set
+BoxOffice 21 | no source in our set
+SHAHID MOVIES THRILLER 4K | no source in our set
+SHAHID BIG TIME + 4K | no source in our set
+SHAHID MAJID AL MOHANDIS 4K | no source in our set
+SHAHID AFLAM 4K | no source in our set
+SHAHID TASH 4K | no source in our set
+SHAHID THE GAME 4K | no source in our set
+SHAHID MASRAH MASR 4K | no source in our set
+SHAHID AL ASOUF 4K | no source in our set
+SHAHID AL KABEER AWI 4K | no source in our set
+SHAHID BAB AL HARA 4K | no source in our set
+SHAHID RED BULL TV 4K | no source in our set
+SHAHID NASER AL QASSABY 4K | no source in our set
+SHAHID RAGEL WE SET SETTAT 4K | playlist bad
+SHAHID SELFIE 4K | no source in our set
+SHAHID ALSADMA 4K | no source in our set
+SHAHID MALEK BEL TAWEELA 4K | no source in our set
+SHAHID FREEJ CHANNEL 4K | no source in our set
+SHAHID MAWAEED AL ANDALUS 4K | no source in our set
+SHAHID SUFRAT RAMADAN 4K | no source in our set
+SHAHID MEN IN ISLAM 4K | no source in our set
+SHAHID STORIES FROM QURAN KIDS 4K | no source in our set
+SHAHID THE QURAN IN OUR LIVE 4K | no source in our set
+SHAHID ISLAM VALUES 4K | no source in our set
+SHAHID THE HOLY QURAN RECITED 4K | no source in our set
+SHAHID MARAYA 4K | no source in our set
+SHAHID QURAN ALKAREEM 4K | no source in our set
+SHAHID SUNNA NABAWIYAH 4K | no source in our set
+Cima | no source in our set
+Boomerang UK | only match in our set was the same source as Boomerang HD, which is a different feed; left on its old link

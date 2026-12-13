@@ -1,0 +1,41 @@
+Channels whose default url was on the dead second gate and now points at our gate (39)
+
+Alwan Sport 1 | was amirtv-gate.oko84461.workers.dev | now https://amirtv-gate.odrive695.workers.dev/p/b4c60d9d212de3b0.m3u8
+Alwan Sport 2 | was amirtv-gate.oko84461.workers.dev | now https://amirtv-gate.odrive695.workers.dev/p/858f5447a1adaa69.m3u8
+Alwan Sport 3 | was amirtv-gate.oko84461.workers.dev | now https://amirtv-gate.odrive695.workers.dev/p/89b7f23fe15e9aeb.m3u8
+Alwan Sport 4 | was amirtv-gate.oko84461.workers.dev | now https://amirtv-gate.odrive695.workers.dev/p/24bac979353adb46.m3u8
+Alwan Sport 5 | was amirtv-gate.oko84461.workers.dev | now https://amirtv-gate.odrive695.workers.dev/p/cbb8bc5133fc0135.m3u8
+Alwan Sport 6 | was amirtv-gate.oko84461.workers.dev | now https://amirtv-gate.odrive695.workers.dev/p/3c92984df8fbb633.m3u8
+Alwan Sport 7 | was amirtv-gate.oko84461.workers.dev | now https://amirtv-gate.odrive695.workers.dev/p/2b220d3817e92b23.m3u8
+Alwan Sport 9 | was amirtv-gate.oko84461.workers.dev | now https://amirtv-gate.odrive695.workers.dev/p/cf18e65649ee12a1.m3u8
+Alwan Sport 10 | was amirtv-gate.oko84461.workers.dev | now https://amirtv-gate.odrive695.workers.dev/p/e515f9bb27868784.m3u8
+Al Kass 6 | was amirtv-gate.oko84461.workers.dev | now https://amirtv-gate.odrive695.workers.dev/p/9009e9708a7aea54.m3u8
+Al Kass 7 | was amirtv-gate.oko84461.workers.dev | now https://amirtv-gate.odrive695.workers.dev/p/a1c8549dd8355785.m3u8
+Al Kass 8 | was amirtv-gate.oko84461.workers.dev | now https://amirtv-gate.odrive695.workers.dev/p/3c2984d127fb6ba3.m3u8
+Al Kass 10 | was amirtv-gate.oko84461.workers.dev | now https://amirtv-gate.odrive695.workers.dev/p/b7bd96b3c6867ef9.m3u8
+Al Kass Shoof 1 | was amirtv-gate.oko84461.workers.dev | now https://amirtv-gate.odrive695.workers.dev/p/cb5f43340034d998.m3u8
+Al Kass Shoof 2 | was amirtv-gate.oko84461.workers.dev | now https://amirtv-gate.odrive695.workers.dev/p/7997c1bcd569833d.m3u8
+Al Kass Shoof 3 | was amirtv-gate.oko84461.workers.dev | now https://amirtv-gate.odrive695.workers.dev/p/3a1adee2d4643c5b.m3u8
+F1 Channel | was amirtv-gate.oko84461.workers.dev | now https://amirtv-gate.odrive695.workers.dev/p/2206e459315dabc3.m3u8
+WWE | was amirtv-gate.oko84461.workers.dev | now https://amirtv-gate.odrive695.workers.dev/p/645b806a824a8dc5.m3u8
+Al Hadath | was amirtv-gate.oko84461.workers.dev | now https://amirtv-gate.odrive695.workers.dev/p/cc153fc626fd26e0.m3u8
+Al Araby TV | was amirtv-gate.oko84461.workers.dev | now https://amirtv-gate.odrive695.workers.dev/p/836c132cfa175178.m3u8
+Al Araby TV 2 | was amirtv-gate.oko84461.workers.dev | now https://amirtv-gate.odrive695.workers.dev/p/2c1a23dcaf79ef3f.m3u8
+Al Ekhbariya | was amirtv-gate.oko84461.workers.dev | now https://amirtv-gate.odrive695.workers.dev/p/38f1040643a0abad.m3u8
+Al Iraqia News | was amirtv-gate.oko84461.workers.dev | now https://amirtv-gate.odrive695.workers.dev/p/3d19178848725b11.m3u8
+Al Sharqiya News | was amirtv-gate.oko84461.workers.dev | now https://amirtv-gate.odrive695.workers.dev/p/674018ad37a96cc1.m3u8
+Alalam News Channel Syria | was amirtv-gate.oko84461.workers.dev | now https://amirtv-gate.odrive695.workers.dev/p/0846bba5e69a5278.m3u8
+Al Arabiya English | was amirtv-gate.oko84461.workers.dev | now https://amirtv-gate.odrive695.workers.dev/p/5413010ef737fc86.m3u8
+Al Jazeera 2 | was amirtv-gate.oko84461.workers.dev | now https://amirtv-gate.odrive695.workers.dev/p/687d5aed1fad6370.m3u8
+Karamesh Kids | was amirtv-gate.oko84461.workers.dev | now https://amirtv-gate.odrive695.workers.dev/p/4a944457fa23e52e.m3u8
+Gulli arabic | was amirtv-gate.oko84461.workers.dev | now https://amirtv-gate.odrive695.workers.dev/p/d9110c812cd4ffaf.m3u8
+Boomerang HD | was amirtv-gate.oko84461.workers.dev | now https://amirtv-gate.odrive695.workers.dev/p/45f461fa5a512eff.m3u8
+GULLI-BIL-ARABIC | was amirtv-gate.oko84461.workers.dev | now https://amirtv-gate.odrive695.workers.dev/p/eb57e03f19d3e20f.m3u8
+FIX&FOXI | was amirtv-gate.oko84461.workers.dev | now https://amirtv-gate.odrive695.workers.dev/p/baa3f90b5649038b.m3u8
+Kidz Zone Max | was amirtv-gate.oko84461.workers.dev | now https://amirtv-gate.odrive695.workers.dev/p/215bd427fd9512c2.m3u8
+NETFLIX DRAMA 2 | was amirtv-gate.oko84461.workers.dev | now https://amirtv-gate.odrive695.workers.dev/p/921efc8e68c3c89e.m3u8
+SHAHID TOM AND JERRY 4K | was amirtv-gate.oko84461.workers.dev | now https://amirtv-gate.odrive695.workers.dev/p/760cc82379391324.m3u8
+SHAHID WANASAH BABY 4K | was amirtv-gate.oko84461.workers.dev | now https://amirtv-gate.odrive695.workers.dev/p/94c28355e9e4a670.m3u8
+SHAHID VIP | was amirtv-gate.oko84461.workers.dev | now https://amirtv-gate.odrive695.workers.dev/p/60c7b7b339511b44.m3u8
+SHAHID VIP LIVE HD | was amirtv-gate.oko84461.workers.dev | now https://amirtv-gate.odrive695.workers.dev/p/60c7b7b339511b44.m3u8
+STC TV Sport 1 | was amirtv-gate.oko84461.workers.dev | now https://amirtv-gate.odrive695.workers.dev/p/1a2f220b40b92b48.m3u8
