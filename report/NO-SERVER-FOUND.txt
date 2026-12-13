@@ -1,0 +1,140 @@
+Channels with no working source anywhere we hold (138)
+
+AL-KASS SPORT | Al Kass 10 | second gate
+AL-KASS SPORT | Al Kass 6 | second gate
+AL-KASS SPORT | Al Kass 7 | second gate
+AL-KASS SPORT | Al Kass 8 | second gate
+AL-KASS SPORT | Al Kass Shoof 1 | second gate
+AL-KASS SPORT | Al Kass Shoof 2 | second gate
+AL-KASS SPORT | Al Kass Shoof 3 | second gate
+ALL SPORTS | AS3 Sport TV | second gate
+ALL SPORTS | Bahrain Sports 1 | second gate
+ALL SPORTS | CBS Sports Golazo Network | second gate
+ALL SPORTS | CBS Sports HQ | second gate
+ALL SPORTS | Cricket Gold | second gate
+ALL SPORTS | DAZN Combat | second gate
+ALL SPORTS | ESPN (United States) HD | second gate
+ALL SPORTS | ESPN 2 (United States) HD | second gate
+ALL SPORTS | ESPN 4 (Brazil) | second gate
+ALL SPORTS | golf.m3u8 | second gate
+ALWAN SPORTS | Alwan Sport 1 | second gate
+ALWAN SPORTS | Alwan Sport 10 | second gate
+ALWAN SPORTS | Alwan Sport 2 | second gate
+ALWAN SPORTS | Alwan Sport 3 | second gate
+ALWAN SPORTS | Alwan Sport 4 | second gate
+ALWAN SPORTS | Alwan Sport 5 | second gate
+ALWAN SPORTS | Alwan Sport 6 | second gate
+ALWAN SPORTS | Alwan Sport 7 | second gate
+ALWAN SPORTS | Alwan Sport 8 | second gate
+ALWAN SPORTS | Alwan Sport 9 | second gate
+ARABIC SPORT | Arryadia | second gate
+ARABIC SPORT | Dubai Racing 1 | second gate
+ARABIC SPORT | Dubai Racing 2 | second gate
+ARABIC SPORT | Dubai Racing 3 | second gate
+ARABIC SPORT | Dubai Sport 2 HD | second gate
+ARABIC SPORT | KSA 24 Sport HD | second gate
+ARABIC SPORT | Sharjah Sport | second gate
+ARABIC SPORT | YAS Sports HD | second gate
+ART CHANNELS | ART AMERICA | second gate
+ART CHANNELS | ART LEBANON | second gate
+ART CHANNELS | ART MASR | second gate
+ART CHANNELS | ART MASR 2 | second gate
+ART CHANNELS | ART MIXTA | second gate
+ART CHANNELS | ART MOVIES | second gate
+ART CHANNELS | ART SYRIA | second gate
+ART CHANNELS | ART TURKI | second gate
+BEIN MEDIA | BEIN BOX OFFICE 1 FHD | second gate
+BEIN MEDIA | BEIN BOX OFFICE 2 FHD | second gate
+BEIN MEDIA | BeIN Boomerang HD | second gate
+BoxOffice | BoxOffice 01 | second gate
+BoxOffice | BoxOffice 02 | second gate
+BoxOffice | BoxOffice 03 | second gate
+BoxOffice | BoxOffice 04 | second gate
+BoxOffice | BoxOffice 05 | second gate
+BoxOffice | BoxOffice 06 | second gate
+BoxOffice | BoxOffice 07 | second gate
+BoxOffice | BoxOffice 08 | second gate
+BoxOffice | BoxOffice 09 | second gate
+BoxOffice | BoxOffice 21 | second gate
+FILM ARABIC | Cima | second gate
+KIDS | Boomerang HD | second gate
+KIDS | Boomerang UK | second gate
+KIDS | Boomerang US | second gate
+KIDS | Cartoon Network FR HD | second gate
+KIDS | Disney Channel US | second gate
+KIDS | Disney XD US | second gate
+KIDS | FIX&FOXI | second gate
+KIDS | GULLI-BIL-ARABIC | second gate
+KIDS | Gulli arabic | second gate
+KIDS | Karamesh Kids | second gate
+KIDS | Kidz Zone Max | second gate
+KIDS | Majid Kids | second gate
+KIDS | Nicktoons UK | second gate
+KIDS | TAHA KIDS HD | second gate
+NETFLIX | NETFLIX DRAMA 2 | second gate
+NEWS | 24 Horas (Spain) | second gate
+NEWS | Afghanistan International | second gate
+NEWS | Africanews English | second gate
+NEWS | Al Arabiya English | second gate
+NEWS | Al Araby TV | second gate
+NEWS | Al Araby TV 2 | second gate
+NEWS | Al Ekhbariya | second gate
+NEWS | Al Hadath | second gate
+NEWS | Al Iraqia News | second gate
+NEWS | Al Jazeera 2 | second gate
+NEWS | Al Jazeera Mubasher 24 | second gate
+NEWS | Al Sharqiya News | second gate
+NEWS | Al Yaum TV | second gate
+NEWS | Alalam News Channel Syria | second gate
+NEWS | Alikhbaria Syria | second gate
+NEWS | CBS News 24/7 | second gate
+NEWS | CNN International | second gate
+NEWS | Euronews English | second gate
+NEWS | WION | second gate
+ROTANA | B4U PLUS FHD | second gate
+ROTANA | ROTANA CINEMA FHD² | second gate
+ROTANA | ROTANA CINEMA KSA FHD | second gate
+ROTANA | ROTANA CLASSIC FHD² | second gate
+ROTANA | ROTANA KHALIJIA FHD | second gate
+SHAHID VIP | SHAHID AFLAM 4K | second gate
+SHAHID VIP | SHAHID AL ASOUF 4K | second gate
+SHAHID VIP | SHAHID AL KABEER AWI 4K | second gate
+SHAHID VIP | SHAHID ALSADMA 4K | second gate
+SHAHID VIP | SHAHID BAB AL HARA 4K | second gate
+SHAHID VIP | SHAHID BIG TIME + 4K | second gate
+SHAHID VIP | SHAHID FREEJ CHANNEL 4K | second gate
+SHAHID VIP | SHAHID ISLAM VALUES 4K | second gate
+SHAHID VIP | SHAHID MAJID AL MOHANDIS 4K | second gate
+SHAHID VIP | SHAHID MALEK BEL TAWEELA 4K | second gate
+SHAHID VIP | SHAHID MARAYA 4K | second gate
+SHAHID VIP | SHAHID MASRAH MASR 4K | second gate
+SHAHID VIP | SHAHID MAWAEED AL ANDALUS 4K | second gate
+SHAHID VIP | SHAHID MEN IN ISLAM 4K | second gate
+SHAHID VIP | SHAHID MOVIES THRILLER 4K | second gate
+SHAHID VIP | SHAHID NASER AL QASSABY 4K | second gate
+SHAHID VIP | SHAHID QURAN ALKAREEM 4K | second gate
+SHAHID VIP | SHAHID RAGEL WE SET SETTAT 4K | second gate
+SHAHID VIP | SHAHID RED BULL TV 4K | second gate
+SHAHID VIP | SHAHID SELFIE 4K | second gate
+SHAHID VIP | SHAHID STORIES FROM QURAN KIDS 4K | second gate
+SHAHID VIP | SHAHID SUFRAT RAMADAN 4K | second gate
+SHAHID VIP | SHAHID SUNNA NABAWIYAH 4K | second gate
+SHAHID VIP | SHAHID TASH 4K | second gate
+SHAHID VIP | SHAHID THE GAME 4K | second gate
+SHAHID VIP | SHAHID THE HOLY QURAN RECITED 4K | second gate
+SHAHID VIP | SHAHID THE QURAN IN OUR LIVE 4K | second gate
+SHAHID VIP | SHAHID TOM AND JERRY 4K | second gate
+SHAHID VIP | SHAHID VIP | second gate
+SHAHID VIP | SHAHID VIP LIVE HD | second gate
+SHAHID VIP | SHAHID WANASAH BABY 4K | second gate
+SHAHSA | Shasha Sport 3 FHD | second gate
+STARZPLAY | ABU DHABI SPORTS 1 PREMIUM FHD | second gate
+STARZPLAY | ABU DHABI SPORTS 2 PREMIUM FHD | second gate
+STARZPLAY | ABU DHABI SPORTS 2 PREMIUM HD | second gate
+STARZPLAY | ABU DHABI SPORTS 3+ FHD | second gate
+STARZPLAY | ABU DHABI SPORTS 3+ HD | second gate
+STARZPLAY | AL ZAEEM FHD | second gate
+STARZPLAY | STARZPLAY SPORTS FHD | second gate
+STARZPLAY | STARZPLAY SPORTS HD | second gate
+STC TV | STC TV Sport 1 | second gate
+السعودية | Rotana FM KSA | bad url
