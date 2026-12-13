@@ -89,9 +89,9 @@
   }
   .sub{font-size:13.5px;color:var(--muted);font-weight:400;display:flex;gap:8px;justify-content:center;align-items:center;flex-wrap:wrap}
   .dot{width:3px;height:3px;border-radius:50%;background:var(--muted);opacity:.7}
-  .pill{font-size:11.5px;padding:3px 9px;border-radius:999px;border:.5px solid var(--hair);background:var(--glass-2);color:var(--text)}
+  .pill{font-size:11.5px;padding:3px 9px;border-radius:999px;border:.5px solid var(--hair);background:var(--glass-2);color:var(--text);direction:ltr;unicode-bidi:isolate}
 
-  .actions{display:flex;flex-direction:column;gap:10px}
+  .actions{display:flex;flex-direction:column;gap:4px}
   .btn{
     display:flex;align-items:center;justify-content:center;gap:8px;
     height:52px;border-radius:999px;border:none;cursor:pointer;
@@ -100,8 +100,8 @@
   .btn.primary{background:var(--accent);color:#fff;box-shadow:0 10px 30px -10px rgba(10,132,255,.9)}
   .btn.primary:active{transform:scale(.985)}
   .btn.secondary{
-    background:transparent;color:rgba(235,235,245,.72);font-weight:500;height:44px;font-size:14px;
-    border:.5px solid var(--hair);
+    background:transparent;color:rgba(235,235,245,.55);font-weight:500;height:40px;font-size:13.5px;
+    border:none;text-decoration:underline;text-decoration-color:rgba(235,235,245,.22);text-underline-offset:4px;
   }
   footer{text-align:center;font-size:11px;color:rgba(235,235,245,.34);padding-bottom:2px}
 </style>
@@ -286,7 +286,7 @@
       var m = /\((\d{4})\)\s*$/.exec(item.name || "");
       var clean = (item.name || "").replace(/\s*\(\d{4}\)\s*$/, "");
       if (m) sub.push({text:m[1]});
-      if (item.rating) sub.push({text:"★ " + item.rating, pill:true});
+      if (item.rating) sub.push({text:item.rating + " ★", pill:true});
       if (type === "series") sub.push({text:"مسلسل"});
       render({mode:"poster", title:clean || item.name, image:proxied(item.img), letter:initials(clean || item.name),
               sub:sub, desc:(clean || item.name) + " على AMIR TV"});
