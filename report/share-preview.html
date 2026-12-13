@@ -3,13 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>AMIR TV</title>
+<title>{{OG_TITLE}}</title>
 <!-- SSR: replace the six lines below per item so WhatsApp and Telegram show artwork + title -->
-<meta property="og:type" content="video.movie">
+<meta property="og:type" content="{{OG_TYPE}}">
 <meta property="og:site_name" content="AMIR TV">
-<meta property="og:title" content="AMIR TV">
-<meta property="og:description" content="شاهد على AMIR TV">
-<meta property="og:image" content="https://amirtv.surge.sh/img/v6/og-default.png">
+<meta property="og:title" content="{{OG_TITLE}}">
+<meta property="og:description" content="{{OG_DESC}}">
+<meta property="og:image" content="{{OG_IMAGE}}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="{{OG_URL}}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -47,7 +50,8 @@
   header{display:flex;align-items:center;justify-content:center;padding-top:6px}
   .brand{display:flex;align-items:center;gap:9px;opacity:.95}
   .brand svg{display:block}
-  .brand span{font-weight:600;letter-spacing:.14em;font-size:13px}
+  .brand .wm{font-weight:600;letter-spacing:.22em;font-size:14px}
+  .brand .wm b{color:var(--accent);font-weight:700}
 
   .artwrap{
     flex:1;display:flex;align-items:center;justify-content:center;min-height:0;padding:4px 0;
@@ -62,8 +66,11 @@
   .art.poster img{width:100%;height:100%;object-fit:cover;display:block}
   .art.channel{width:190px;height:190px;border-radius:44px;display:grid;place-items:center;background:linear-gradient(180deg,rgba(40,40,44,.9),rgba(18,18,20,.9))}
   .art.channel img{width:74%;height:74%;object-fit:contain}
-  .art.match{width:100%;max-width:330px;padding:44px 24px;display:flex;align-items:center;justify-content:space-between;gap:10px}
-  .crest{width:96px;height:96px;display:grid;place-items:center}
+  .art.match{width:100%;max-width:330px;padding:28px 20px;display:flex;align-items:center;justify-content:space-between;gap:8px;overflow:hidden}
+  .crest{flex:0 0 auto;width:104px;height:104px;border-radius:50%;background:radial-gradient(120% 120% at 30% 20%,#ffffff,#ececf0 70%,#dcdce2);box-shadow:0 12px 26px -12px rgba(0,0,0,.85),0 0 0 .5px rgba(255,255,255,.55) inset;display:grid;place-items:center;overflow:hidden}
+  .crest img{width:70%;height:70%;object-fit:contain}
+  .crest .fallback{width:100%;height:100%;background:transparent;border-radius:50%}
+  .crest .fallback .mono{font-size:30px;background:none;-webkit-text-fill-color:#1b1b1e;color:#1b1b1e}
   .crest img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 8px 18px rgba(0,0,0,.6))}
   .vs{font-size:13px;color:var(--muted);font-weight:500;letter-spacing:.08em}
 
@@ -111,11 +118,7 @@
 <div class="screen">
   <header>
     <div class="brand">
-      <svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true">
-        <path d="M13 2.6 24 22.4H2L13 2.6Z" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/>
-        <path d="M13 11.4 18 20.6H8L13 11.4Z" fill="#0a84ff"/>
-      </svg>
-      <span>AMIR TV</span>
+      <span class="wm">AMIR <b>TV</b></span>
     </div>
   </header>
 
@@ -258,6 +261,7 @@
   }
 
   function run(){
+    if (window.__DATA) { render(window.__DATA); return; }
     var d = q.get("d");
     if (d && fromInline(d)) return;
     if (type === "match") { forMatch(); return; }
