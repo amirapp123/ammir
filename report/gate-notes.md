@@ -170,3 +170,28 @@ is ignored. That image is served straight from Wikimedia (the OG worker allows
 Initials on the crest plate are the last resort, for a player with neither a TMDB nor a
 Wikipedia image. Arabic initials are joined with a space so the letters do not connect into
 one word.
+
+### Admin panel: the المكتبة tab
+
+The panel worker (`amirtv-admin`) now has a library tab that edits the file the app reads,
+`amirTv/content/channels/groups.json`, in place. Its client script is served from `/lib.js`
+and adds the tab at runtime, so the panel's own page string stays untouched apart from one
+script tag.
+
+What it does: search across all folders, filter by folder, rename a channel, edit its link,
+add or remove a server entry, add a channel to a folder, delete a channel. Every write is
+one read-modify-write of the whole array, guarded by Firebase's ETag: the panel loads the
+file with `X-Firebase-ETag: true`, remembers the ETag, and sends it back as `if-match` on the
+PUT. If anything else changed the file in between, Firebase answers 412 and the panel refuses
+the save and tells him to reload. A save only rewrites the channel it touched; every other
+field and every other channel keeps its exact value and key order.
+
+Rules the tab enforces: a channel link and every server link must end in `.m3u8`; a new
+channel copies the key shape of the folder's first channel so the app sees the same fields
+it expects (`epgId`, `tvgId`, `group`, `img`, `pin`, `servers`); delete needs two taps.
+
+Also fixed: the logo tab was reading `amirTv/groups.json`, an old copy with 54 folders, while
+the app reads `content/channels` with 56. It now reads the same file the app does.
+
+The database itself still accepts anonymous writes. That was left alone on purpose; the ETag
+check is what protects the panel from clobbering a change made elsewhere.
