@@ -1,3 +1,3 @@
 #EXTM3U
 #EXT-X-STREAM-INF:RESOLUTION=720x576,FRAME-RATE=25,NAME="576p H.264"
-https://amirtv-gate.odrive695.workers.dev/p/a760927105c45867
+https://cdn.streamlane.tv/hls/ltv/master.m3u8

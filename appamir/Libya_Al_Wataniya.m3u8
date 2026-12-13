@@ -1,3 +1,3 @@
 #EXTM3U
 #EXT-X-STREAM-INF:BANDWIDTH=201000,RESOLUTION=320x180,FRAME-RATE=25,NAME="unknown H.264"
-https://amirtv-gate.odrive695.workers.dev/p/546e88fdbc4d97d6
+https://cdn-globecast.akamaized.net/live/eds/libya_al_watanya/hls_roku/index.m3u8

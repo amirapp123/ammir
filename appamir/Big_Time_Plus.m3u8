@@ -1,3 +1,3 @@
 #EXTM3U
 #EXT-X-STREAM-INF:BANDWIDTH=2909000,RESOLUTION=1920x1080,FRAME-RATE=25,NAME="1080p H.264"
-https://amirtv-gate.odrive695.workers.dev/p/fa2c797402c83858
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-big-time-plus/924283f994779a311c1389698ff7e736/index.m3u8

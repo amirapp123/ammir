@@ -1,3 +1,3 @@
 #EXTM3U
 #EXT-X-STREAM-INF:BANDWIDTH=3641000,RESOLUTION=1920x1080,FRAME-RATE=50,NAME="1080p HEVC"
-https://amirtv-gate.odrive695.workers.dev/p/debdf7e622413ba5
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=798793&extension=m3u8

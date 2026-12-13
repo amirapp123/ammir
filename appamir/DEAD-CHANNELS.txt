@@ -1,0 +1,140 @@
+Channels removed from appamir: no stored source played when tested.
+Test: gate link -> 302 -> playlist -> real media segment.
+Count: 136
+
+2M Monde	provider 403
+ALG| EL FADJR TV	provider 404
+Abdulmajeed Abdullah	provider 404
+Afaq TV	provider 407
+Afarin Baxcha	URLError
+Al Ahly TV	provider 404
+Al Alamiya 2	provider 404
+Al Iraqia	provider 404
+Al Iraqia Sport	provider 404
+Al Janoub TV	URLError
+Al Maghribia	provider 404
+Al Masirah	provider 407
+Al Masriyah	provider 404
+Al Mayadeen	not video: application/vnd.apple.mp
+Al Resalah	provider 403
+Al Riyadh Radio	provider 404
+Al Riyadh Radio	provider 404
+Al-Sharqiya News	URLError
+Alerth Alnabawi Channel	provider 404
+Alhurra	URLError
+Alhurra Iraq	URLError
+Alikhbaria Syria	provider 404
+Alkass Four	provider 403
+Alkass One	provider 403
+Alkass SHOOF	provider 403
+Alkass SHOOF 2	provider 403
+Alkass Six	provider 403
+Alkass Three	provider 403
+Alkass Two	provider 403
+Alkhuzama Radio	IncompleteRead
+Alwesam TV	provider 404
+Anwar TV2	provider 403
+Avar TV	provider 404
+B4U PLUS	provider 503
+BBC Arabic	not video: application/dash+xml
+BBC News Africa	not video: application/dash+xml
+BBC Persian	not video: application/dash+xml
+BEIN OD 1 KIDS	provider 503
+BEIN OD 1 MOVIES	provider 503
+BEIN OD 2 KIDS	provider 503
+BEIN OD 2 MOVIES	provider 503
+BEIN OD 3 KIDS	provider 503
+BEIN OD 3 MOVIES	provider 503
+BEIN OD 6 MOVIES	provider 503
+BEIN OD 7 MOVIES	provider 503
+BEIN OD 8 MOVIES	provider 503
+CBC	provider 404
+CBC Drama	provider 407
+CNA	provider 403
+CNA	provider 403
+Damascus Radio	TimeoutError
+Dr Pal TV	URLError
+Dubai TV International	provider 404
+El-Heddaf TV	provider 404
+Elwatania TV	URLError
+EmanTv	provider 404
+FOX ACTION MOVIES FHD	provider 401
+FOX ACTION MOVIES HD	provider 401
+FOX LIFE FHD	ConnectionResetError
+FOX MOVIES FHD	provider 401
+FarmodaTV	provider 404
+Fujairah TV	provider 403
+GULLI BIL ARABIE FHD	provider 401
+GULLI BIL ARABIE HD	provider 401
+Jawhara TV	not video: text/html
+Jeddah Radio	IncompleteRead
+KSA SPORTS 2 HD	provider 404
+Kaifa TV	provider 404
+Kolalnas TV	provider 403
+Kurdistan TV	provider 404
+Kuwait Sports 2	not video: application/vnd.apple.mp
+LBC	provider 403
+LBC HD	provider 429
+LBC International	provider 429
+Libya Al Ahrar TV	provider 404
+Libya Al Ahrar TV	provider 404
+MBC Loud	provider 403
+MBC MAX	not video: application/dash+xml
+MBC+ POWER FHD	ConnectionResetError
+MBC+ POWER SPORT FHD	ConnectionResetError
+Marina TV	URLError
+Melody FM Jordan	provider 404
+MixTV	provider 404
+Mohammed Abdo	provider 404
+NRT TV	provider 404
+Nabaa TV	URLError
+Nablus TV	provider 404
+Nidae AlIslam Radio	provider 404
+Nour El Shabeb	not video: application/x-mpegURL
+Nour Mariam	not video: application/x-mpegURL
+OSN Movies FAMILY	provider 503
+OSN TFC	provider 407
+Oman Sport	not video: application/vnd.apple.mp
+Oman Sport	not video: application/vnd.apple.mp
+On Sports Live	TimeoutError
+On Sports Max	TimeoutError
+Peace TV Chinese	provider 404
+Prime	RemoteDisconnected
+QBC	provider 403
+Qatar Television	IncompleteRead
+Qatar Television 2	IncompleteRead
+REEL PX ACTION HD	provider 401
+REEL PX COMEDY HD	provider 401
+REEL PX FAMILY HD	provider 401
+Rashid AlMajed	provider 404
+Ritmu TV	URLError
+Rotana Cinema Egypt	provider 403
+Rotana Cinema KSA	provider 403
+Rotana Khalijia	provider 403
+SHAHID SPORT 1	not video: application/dash+xml
+SHAHID SPORT 2	not video: application/dash+xml
+SHAHID SPORT 3	not video: application/dash+xml
+SHAHID SPORT 4	not video: application/dash+xml
+SHAHID SPORT 5	not video: application/dash+xml
+SHAHID TURKI 1	not video: text/html; charset=UTF-8
+SHAHID TURKI 2	not video: text/html; charset=UTF-8
+SHAHID TURKI 3	not video: text/html; charset=UTF-8
+SHAHID TURKI 4	not video: text/html; charset=UTF-8
+SHAHID TURKI 5	not video: text/html; charset=UTF-8
+SHAHID TURKI 6	not video: text/html; charset=UTF-8
+SHAHID TURKI 7	not video: text/html; charset=UTF-8
+SHAHID TURKI 8	not video: text/html; charset=UTF-8
+STC TV Cinema	provider 503
+Samarra TV	provider 500
+Sharjah Radio	IncompleteRead
+Sharjah Sports	provider 403
+TIJI TV FHD	provider 401
+TIJI TV HD	provider 401
+TOD ONCE HD	provider 503
+Tele Liban	provider 401
+UTV	RemoteDisconnected
+WANASAH	provider 503
+Wasat TV	provider 403
+ZEE AFLAM FHD	provider 407
+Zamalek TV	provider 404
+Zee Aflam	provider 407

@@ -1,3 +1,3 @@
 #EXTM3U
 #EXT-X-STREAM-INF:BANDWIDTH=2172000,RESOLUTION=1280x720,FRAME-RATE=25,NAME="720p H.264"
-https://amirtv-gate.odrive695.workers.dev/p/b0ecfa75d1963151
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=689871&extension=m3u8
