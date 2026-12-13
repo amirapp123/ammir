@@ -1,0 +1,3 @@
+#EXTM3U
+#EXT-X-STREAM-INF:BANDWIDTH=3064000,RESOLUTION=1280x720,FRAME-RATE=25,NAME="720p H.264"
+https://streaming.zaytonatube.com:8081/AlMadinatv/almadina21/index.m3u8

@@ -1,0 +1,3 @@
+#EXTM3U
+#EXT-X-STREAM-INF:BANDWIDTH=1690000,FRAME-RATE=50,NAME="unknown H.264"
+http://ar.ycncdn.online/live/022/index.m3u8

@@ -1,0 +1,3 @@
+#EXTM3U
+#EXT-X-STREAM-INF:,NAME="unknown"
+https://vs-cmaf-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/hevc_iptv_mse_v0.mpd

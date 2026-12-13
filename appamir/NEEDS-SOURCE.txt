@@ -1,0 +1,141 @@
+Channels with no original provider URL in our data (their only source is the second gate).
+Count: 138
+
+Alwan Sport 1
+Alwan Sport 2
+Alwan Sport 3
+Alwan Sport 4
+Alwan Sport 5
+Alwan Sport 6
+Alwan Sport 7
+Alwan Sport 8
+Alwan Sport 9
+Alwan Sport 10
+Arryadia
+Sharjah Sport
+Dubai Racing 1
+Dubai Racing 2
+Dubai Racing 3
+Dubai Sport 2 HD
+KSA 24 Sport HD
+YAS Sports HD
+Al Kass 6
+Al Kass 7
+Al Kass 8
+Al Kass 10
+Al Kass Shoof 1
+Al Kass Shoof 2
+Al Kass Shoof 3
+Bahrain Sports 1
+CBS Sports Golazo Network
+CBS Sports HQ
+DAZN Combat
+ESPN (United States) HD
+ESPN 2 (United States) HD
+ESPN 4 (Brazil)
+AS3 Sport TV
+Cricket Gold
+golf.m3u8
+ABU DHABI SPORTS 1 PREMIUM FHD
+ABU DHABI SPORTS 2 PREMIUM FHD
+ABU DHABI SPORTS 2 PREMIUM HD
+ABU DHABI SPORTS 3+ FHD
+ABU DHABI SPORTS 3+ HD
+AL ZAEEM FHD
+STARZPLAY SPORTS FHD
+STARZPLAY SPORTS HD
+BeIN Boomerang HD
+BEIN BOX OFFICE 1 FHD
+BEIN BOX OFFICE 2 FHD
+Al Jazeera Mubasher 24
+Al Hadath
+Al Araby TV
+Al Araby TV 2
+Al Ekhbariya
+Al Iraqia News
+Al Sharqiya News
+Alikhbaria Syria
+Alalam News Channel Syria
+Al Yaum TV
+Afghanistan International
+Al Arabiya English
+CNN International
+CBS News 24/7
+Euronews English
+WION
+Africanews English
+Al Jazeera 2
+24 Horas (Spain)
+Majid Kids
+Karamesh Kids
+Gulli arabic
+Boomerang HD
+TAHA KIDS HD
+GULLI-BIL-ARABIC
+FIX&FOXI
+Kidz Zone Max
+Disney XD US
+Disney Channel US
+Boomerang US
+Nicktoons UK
+Boomerang UK
+Cartoon Network FR HD
+ROTANA CINEMA FHD²
+ROTANA CINEMA KSA FHD
+ROTANA CLASSIC FHD²
+ROTANA KHALIJIA FHD
+B4U PLUS FHD
+NETFLIX DRAMA 2
+BoxOffice 01
+BoxOffice 02
+BoxOffice 03
+BoxOffice 04
+BoxOffice 05
+BoxOffice 06
+BoxOffice 07
+BoxOffice 08
+BoxOffice 09
+BoxOffice 21
+SHAHID TOM AND JERRY 4K
+SHAHID WANASAH BABY 4K
+SHAHID VIP
+SHAHID VIP LIVE HD
+SHAHID MOVIES THRILLER 4K
+SHAHID BIG TIME + 4K
+SHAHID MAJID AL MOHANDIS 4K
+SHAHID AFLAM 4K
+SHAHID TASH 4K
+SHAHID THE GAME 4K
+SHAHID MASRAH MASR 4K
+SHAHID AL ASOUF 4K
+SHAHID AL KABEER AWI 4K
+SHAHID BAB AL HARA 4K
+SHAHID RED BULL TV 4K
+SHAHID NASER AL QASSABY 4K
+SHAHID RAGEL WE SET SETTAT 4K
+SHAHID SELFIE 4K
+SHAHID ALSADMA 4K
+SHAHID MALEK BEL TAWEELA 4K
+SHAHID FREEJ CHANNEL 4K
+SHAHID MAWAEED AL ANDALUS 4K
+SHAHID SUFRAT RAMADAN 4K
+SHAHID MEN IN ISLAM 4K
+SHAHID STORIES FROM QURAN KIDS 4K
+SHAHID THE QURAN IN OUR LIVE 4K
+SHAHID ISLAM VALUES 4K
+SHAHID THE HOLY QURAN RECITED 4K
+SHAHID MARAYA 4K
+SHAHID QURAN ALKAREEM 4K
+SHAHID SUNNA NABAWIYAH 4K
+ART MOVIES
+ART AMERICA
+ART MIXTA
+ART MASR
+ART MASR 2
+ART TURKI
+ART LEBANON
+ART SYRIA
+STC TV Sport 1
+Shasha Sport 3 FHD
+Cima
+Rotana FM KSA

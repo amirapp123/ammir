@@ -1,0 +1,3 @@
+#EXTM3U
+#EXT-X-STREAM-INF:BANDWIDTH=1531000,RESOLUTION=1920x1080,FRAME-RATE=30,NAME="1080p H.264"
+https://stream.atvsat.com/atvsatlive/smil:atvsatlive.smil/playlist.m3u8

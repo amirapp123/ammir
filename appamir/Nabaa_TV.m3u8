@@ -1,0 +1,3 @@
+#EXTM3U
+#EXT-X-STREAM-INF:,NAME="unknown"
+http://31.14.40.237:1935/live/Nabaa/playlist.m3u8

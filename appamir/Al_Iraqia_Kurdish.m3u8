@@ -1,0 +1,3 @@
+#EXTM3U
+#EXT-X-STREAM-INF:BANDWIDTH=2788000,RESOLUTION=1280x720,FRAME-RATE=50,NAME="720p H.264"
+https://imn-live.esite-lab.com/hls/iraqia-kurdish.m3u8
