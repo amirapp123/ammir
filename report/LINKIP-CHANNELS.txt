@@ -1,0 +1,107 @@
+Linkip server, ids 90000 to 90100, probed one at a time with the app user agent.
+For each live id I took a frame from a real segment and read the channel off it. Where the frame did not identify the channel, it says unknown.
+
+id | state | channel
+90000 | dead | HTTPError
+90001 | live | beIN BoxOffice (movie feed)
+90002 | live | unknown
+90003 | live | unknown
+90004 | live | unknown
+90005 | live | unknown
+90006 | live | unknown
+90007 | live | unknown
+90008 | live | unknown
+90009 | live | unknown
+90010 | live | unknown
+90011 | live | beIN BoxOffice (movie feed)
+90012 | live | beIN BoxOffice (movie feed)
+90013 | live | beIN BoxOffice (movie feed)
+90014 | live | beIN BoxOffice (movie feed)
+90015 | live | beIN BoxOffice (movie feed)
+90016 | live | beIN BoxOffice (movie feed)
+90017 | live | beIN BoxOffice (movie feed)
+90018 | live | beIN BoxOffice (movie feed)
+90019 | live | beIN BoxOffice (movie feed)
+90020 | live | beIN BoxOffice (movie feed)
+90021 | live | beIN BoxOffice (movie feed)
+90022 | live | beIN BoxOffice (movie feed)
+90023 | live | beIN BoxOffice (movie feed)
+90024 | live | beIN BoxOffice (movie feed)
+90025 | live | beIN BoxOffice (movie feed)
+90026 | live | beIN BoxOffice (movie feed, WPP break screen)
+90027 | live | beIN BoxOffice (movie feed)
+90028 | live | beIN BoxOffice (movie feed)
+90029 | live | beIN BoxOffice (movie feed)
+90030 | live | unknown
+90031 | live | unknown
+90032 | live | unknown
+90033 | live | unknown
+90034 | live | unknown
+90035 | live | unknown
+90036 | live | unknown
+90037 | live | unknown
+90038 | live | unknown
+90039 | live | unknown
+90040 | live | unknown
+90041 | live | unknown
+90042 | live | unknown
+90043 | live | unknown
+90044 | live | unknown
+90045 | live | unknown
+90046 | live | unknown
+90047 | live | unknown
+90048 | live | unknown
+90049 | live | unknown
+90050 | live | unknown
+90051 | live | unknown
+90052 | live | unknown
+90053 | live | KTV Comedy
+90054 | live | KTV Comedy
+90055 | live | KTV Comedy
+90056 | live | KTV Comedy
+90057 | live | KTV Comedy
+90058 | live | KTV Kids
+90059 | live | KTV Kids
+90060 | live | KTV Hindi
+90061 | live | KTV Hindi
+90062 | live | KTV Drama
+90063 | live | KTV Super Hero
+90064 | live | KTV Variety
+90065 | live | unknown
+90066 | live | unknown
+90067 | live | unknown
+90068 | live | unknown
+90069 | live | unknown
+90070 | live | unknown
+90071 | live | unknown
+90072 | live | unknown
+90073 | live | unknown
+90074 | live | unknown
+90075 | live | unknown
+90076 | live | unknown
+90077 | live | unknown
+90078 | live | Almajd (drama feed)
+90079 | live | Almajd (drama feed)
+90080 | live | Almajd (drama feed)
+90081 | live | Almajd Kids
+90082 | live | Almajd Kids
+90083 | live | Alwan Quran
+90084 | live | Alwan Quran
+90085 | live | Alwan Quran
+90086 | live | Alwan Quran
+90087 | live | Alwan Quran
+90088 | live | Alwan Quran
+90089 | live | Alwan Quran
+90090 | live | Alwan Quran
+90091 | live | Alwan Quran
+90092 | live | unknown
+90093 | live | unknown
+90094 | live | unknown
+90095 | live | unknown
+90096 | live | unknown
+90097 | live | unknown
+90098 | live | unknown
+90099 | live | unknown
+90100 | live | unknown
+
+Probed 101, live 100, dead 1, named 46 of the live ones.
