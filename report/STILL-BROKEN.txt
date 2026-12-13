@@ -1,173 +1,248 @@
-Library state after the hunt.
+STILL-BROKEN - channels in the live library that do not play
+Checked 2026-12-13 08:34, library time Africa/Cairo.
 
-Channels: 1005 in the library, 793 were playing at the sweep, 46 repaired since, 166 still dead.
-Server entries: 1054, 848 playing at the sweep, 27 repaired in Alwan, 179 still dead.
-Every repair above was verified as the app does: link, playlist, real segment.
+Total channels: 1010
+Playing: 834
+Not playing: 176
 
-Channels still dead (166):
-ALL SPORTS | AS3 Sport TV
-ALL SPORTS | CBS Sports Golazo Network
-ALL SPORTS | CBS Sports HQ
-ALL SPORTS | Cricket Gold
-ALL SPORTS | DAZN Combat
-ALL SPORTS | ESPN (United States) HD
-ALL SPORTS | ESPN 2 (United States) HD
-ALL SPORTS | ESPN 4 (Brazil)
-ALL SPORTS | golf.m3u8
-ARABIC SPORT | KTV Sport Plus (1080p)
-ARABIC SPORT | Sharjah Sport 1
-BEIN MEDIA | BEIN BOX OFFICE 1 FHD
-BEIN MEDIA | BEIN BOX OFFICE 2 FHD
-BEIN MEDIA | BEIN OD 1 MOVIES
-BEIN MEDIA | BEIN OD 2 MOVIES
-BEIN MEDIA | BEIN OD 3 MOVIES
-BEIN MEDIA | BEIN OD 6 MOVIES
-BEIN MEDIA | BEIN OD 7 MOVIES
-BEIN MEDIA | BEIN OD 8 MOVIES
-BoxOffice | BoxOffice 01
-BoxOffice | BoxOffice 02
-BoxOffice | BoxOffice 03
-BoxOffice | BoxOffice 04
-BoxOffice | BoxOffice 05
-BoxOffice | BoxOffice 06
-BoxOffice | BoxOffice 07
-BoxOffice | BoxOffice 08
-BoxOffice | BoxOffice 09
-BoxOffice | BoxOffice 21
-FILM ARABIC | Cima
-FILM ARABIC | Zee Aflam
-KIDS | BEIN OD 1 KIDS
-KIDS | BEIN OD 2 KIDS
-KIDS | BEIN OD 3 KIDS
-KIDS | Cartoon Network FR HD
-KIDS | Majid Kids
-KIDS | TAHA KIDS HD
-MAX VIP | MixTV
-MBC PLUS | B4U PLUS
-MBC PLUS | FOX LIFE FHD
-MBC PLUS | FOX MOVIES FHD
-MBC PLUS | GULLI BIL ARABIE FHD
-MBC PLUS | GULLI BIL ARABIE HD
-MBC PLUS | MBC+ POWER FHD
-MBC PLUS | MBC+ POWER SPORT FHD
-MBC PLUS | REEL PX ACTION HD
-MBC PLUS | REEL PX COMEDY HD
-MBC PLUS | REEL PX FAMILY HD
-MBC PLUS | TIJI TV FHD
-MBC PLUS | TIJI TV HD
-MBC PLUS | WANASAH
-NEWS | 24 Horas (Spain)
-NEWS | Afghanistan International
-NEWS | Africanews English
-NEWS | Al Jazeera Mubasher 24
-NEWS | Al Masirah
-NEWS | Alikhbaria Syria
-NEWS | BBC News Africa
-NEWS | BBC Persian
-NEWS | Baku.TV
-NEWS | CBS News 24/7
-NEWS | Euronews English
-ROTANA | B4U PLUS FHD
-ROTANA | ROTANA CINEMA FHD²
-ROTANA | ROTANA CINEMA KSA FHD
-ROTANA | ROTANA CLASSIC FHD²
-ROTANA | ROTANA DRAMA FHD ²
-ROTANA | ROTANA KHALIJIA FHD
-ROTANA | ZEE AFLAM FHD
-Radio | Al Riyadh Radio
-Radio | Alkhuzama Radio
-SERVER GOAL | On Sports Max
-SHAHID VIP | SHAHID AL KABEER AWI 4K
-SHAHID VIP | SHAHID ALSADMA 4K
-SHAHID VIP | SHAHID BAB AL HARA 4K
-SHAHID VIP | SHAHID BIG TIME + 4K
-SHAHID VIP | SHAHID FREEJ CHANNEL 4K
-SHAHID VIP | SHAHID ISLAM VALUES 4K
-SHAHID VIP | SHAHID MAJID AL MOHANDIS 4K
-SHAHID VIP | SHAHID MALEK BEL TAWEELA 4K
-SHAHID VIP | SHAHID MARAYA 4K
-SHAHID VIP | SHAHID MAWAEED AL ANDALUS 4K
-SHAHID VIP | SHAHID MEN IN ISLAM 4K
-SHAHID VIP | SHAHID MOVIES THRILLER 4K
-SHAHID VIP | SHAHID NASER AL QASSABY 4K
-SHAHID VIP | SHAHID QURAN ALKAREEM 4K
-SHAHID VIP | SHAHID RED BULL TV 4K
-SHAHID VIP | SHAHID SELFIE 4K
-SHAHID VIP | SHAHID STORIES FROM QURAN KIDS 4K
-SHAHID VIP | SHAHID SUFRAT RAMADAN 4K
-SHAHID VIP | SHAHID SUNNA NABAWIYAH 4K
-SHAHID VIP | SHAHID THE GAME 4K
-SHAHID VIP | SHAHID THE HOLY QURAN RECITED 4K
-SHAHID VIP | SHAHID THE QURAN IN OUR LIVE 4K
-STARZPLAY | ABU DHABI SPORTS 1 PREMIUM FHD
-STARZPLAY | ABU DHABI SPORTS 2 PREMIUM FHD
-STARZPLAY | ABU DHABI SPORTS 2 PREMIUM HD
-STARZPLAY | ABU DHABI SPORTS 3+ FHD
-STARZPLAY | ABU DHABI SPORTS 3+ HD
-STARZPLAY | AL ZAEEM FHD
-STARZPLAY | STARZPLAY SPORTS FHD
-STARZPLAY | STARZPLAY SPORTS HD
-STC TV | STC TV Cinema
-Shahid Sports | SHAHID SPORT 1
-Shahid Sports | SHAHID SPORT 2
-Shahid Sports | SHAHID SPORT 3
-Shahid Sports | SHAHID SPORT 4
-Shahid Sports | SHAHID SPORT 5
-TOD | TOD ONCE HD
-الأردن | Alerth Alnabawi Channel
-الأردن | Kaifa TV
-الأردن | Melody FM Jordan
-الإمارات | Al Sharqiya Min Kabla
-الإمارات | Dubai TV International
-الإمارات | Fujairah TV
-الإمارات | Pulse95 Radio
-الجزائر | ALG| EL FADJR TV
-الجزائر | Elwatania TV
-السعودية | Abdulmajeed Abdullah
-السعودية | Al Resalah
-السعودية | Al Riyadh Radio
-السعودية | Alwesam TV
-السعودية | Dr Pal TV
-السعودية | MBC Loud
-السعودية | Mohammed Abdo
-السعودية | Nidae AlIslam Radio
-السعودية | Rashid AlMajed
-السعودية | Rotana Cinema KSA
-السعودية | Rotana FM KSA
-السعودية | Rotana Khalijia
-السودان | Al Alamiya 2
-العراق | Afaq TV
-العراق | Al Janoub TV
-العراق | Alhurra
-العراق | Alhurra Iraq
-العراق | Anwar TV2
-العراق | EmanTv
-العراق | Mixkurdy
-العراق | Samarra TV
-الكويت | KTV News
-الكويت | KTV Sport Plus
-الكويت | Marina TV
-الكويت | Ritmu TV
-سوريا | Alikhbaria Syria
-سوريا | Damascus Radio
-سوريا | Prime
-فلسطين | Kolalnas TV
-فلسطين | Nablus TV
-قطر | Alkass Four
-قطر | Alkass One
-قطر | Alkass SHOOF
-قطر | Alkass SHOOF 2
-قطر | Alkass Six
-قطر | Alkass Three
-قطر | Alkass Two
-قطر | Libya Al Ahrar TV
-قطر | QBC
-لبنان | Nabaa TV
-لبنان | Nour Al Sharq
-لبنان | Nour El Shabeb
-لبنان | Noursat English
-لبنان | Tele Liban
-ليبيا | Libya Al Ahrar TV
-ليبيا | Wasat TV
-مصر | Al Masriyah
-مصر | Rotana Cinema Egypt
+Each channel was asked for its playlist and then for a real video segment. Anything that did not hand back a segment counts as not playing.
+
+SERVER GOAL (1)
+  On Sports Max
+
+ARABIC SPORT (2)
+  KSA SPORTS 2 HD
+  KTV Sport Plus (1080p)
+
+ALL SPORTS (9)
+  CBS Sports Golazo Network
+  CBS Sports HQ
+  DAZN Combat
+  ESPN (United States) HD
+  ESPN 2 (United States) HD
+  ESPN 4 (Brazil)
+  AS3 Sport TV
+  Cricket Gold
+  golf.m3u8
+
+STARZPLAY (8)
+  ABU DHABI SPORTS 1 PREMIUM FHD
+  ABU DHABI SPORTS 2 PREMIUM FHD
+  ABU DHABI SPORTS 2 PREMIUM HD
+  ABU DHABI SPORTS 3+ FHD
+  ABU DHABI SPORTS 3+ HD
+  AL ZAEEM FHD
+  STARZPLAY SPORTS FHD
+  STARZPLAY SPORTS HD
+
+TOD (2)
+  TOD ONCE HD
+  TOD DIECISÉIS HD
+
+BEIN MEDIA (8)
+  BEIN BOX OFFICE 1 FHD
+  BEIN BOX OFFICE 2 FHD
+  BEIN OD 1 MOVIES
+  BEIN OD 2 MOVIES
+  BEIN OD 3 MOVIES
+  BEIN OD 6 MOVIES
+  BEIN OD 7 MOVIES
+  BEIN OD 8 MOVIES
+
+MAX VIP (1)
+  MixTV
+
+MBC PLUS (14)
+  WANASAH
+  B4U PLUS
+  MBC+ POWER FHD
+  MBC+ POWER SPORT FHD
+  ROTANA KIDS FHD
+  FOX MOVIES FHD
+  FOX LIFE FHD
+  GULLI BIL ARABIE FHD
+  TIJI TV FHD
+  GULLI BIL ARABIE HD
+  TIJI TV HD
+  REEL PX FAMILY HD
+  REEL PX COMEDY HD
+  REEL PX ACTION HD
+
+NEWS (11)
+  Al Jazeera Mubasher 24
+  Alikhbaria Syria
+  Al Masirah
+  Afghanistan International
+  BBC News Africa
+  CBS News 24/7
+  Euronews English
+  RT Arabic
+  TRT Arabi
+  Africanews English
+  24 Horas (Spain)
+
+KIDS (6)
+  Majid Kids
+  TAHA KIDS HD
+  Cartoon Network FR HD
+  BEIN OD 1 KIDS
+  BEIN OD 2 KIDS
+  BEIN OD 3 KIDS
+
+OSN MEDIA (1)
+  OSN Crime
+
+ROTANA (9)
+  ROTANA DRAMA FHD ²
+  ROTANA CINEMA FHD ◉
+  ROTANA CINEMA FHD²
+  ROTANA CINEMA KSA FHD
+  ROTANA CLASSIC FHD²
+  ROTANA KHALIJIA FHD
+  ROTANA KIDS FHD
+  B4U PLUS FHD
+  ZEE AFLAM FHD
+
+Radio (1)
+  Al Riyadh Radio
+
+SHAHID VIP (34)
+  SHAHID VIP
+  SHAHID VIP LIVE HD
+  SHAHID MOVIES THRILLER 4K
+  SHAHID BIG TIME + 4K
+  SHAHID MAJID AL MOHANDIS 4K
+  SHAHID AFLAM 4K
+  SHAHID TASH 4K
+  SHAHID THE GAME 4K
+  SHAHID MASRAH MASR 4K
+  SHAHID AL ASOUF 4K
+  SHAHID AL KABEER AWI 4K
+  SHAHID BAB AL HARA 4K
+  SHAHID RED BULL TV 4K
+  SHAHID NASER AL QASSABY 4K
+  SHAHID SELFIE 4K
+  SHAHID ALSADMA 4K
+  SHAHID MALEK BEL TAWEELA 4K
+  SHAHID FREEJ CHANNEL 4K
+  SHAHID MAWAEED AL ANDALUS 4K
+  SHAHID SUFRAT RAMADAN 4K
+  SHAHID MEN IN ISLAM 4K
+  SHAHID STORIES FROM QURAN KIDS 4K
+  SHAHID THE QURAN IN OUR LIVE 4K
+  SHAHID ISLAM VALUES 4K
+  SHAHID THE HOLY QURAN RECITED 4K
+  SHAHID MARAYA 4K
+  SHAHID QURAN ALKAREEM 4K
+  SHAHID SUNNA NABAWIYAH 4K
+  SHAHID ACTION 2
+  SHAHID ACTION 3
+  SHAHID BOLLYWOOD 1
+  SHAHID BOLLYWOOD 2
+  SHAHID BOLLYWOOD 3
+  SHAHID BOLLYWOOD 4
+
+STC TV (2)
+  STC THMANYAH
+  STC TV Cinema
+
+SHAHSA (2)
+  Shasha Sport 3 FHD
+  Shasha Sport 3 HD
+
+FILM ARABIC (2)
+  Zee Aflam
+  Cima
+
+مصر (2)
+  Al Masriyah
+  Rotana Cinema Egypt
+
+السعودية (15)
+  Abdulmajeed Abdullah
+  Al Resalah
+  Al Riyadh Radio
+  Alwesam TV
+  Asharq Discovery
+  Asharq Documentary
+  Dr Pal TV
+  MBC Loud
+  Mohammed Abdo
+  Nidae AlIslam Radio
+  Quran Radio
+  Rashid AlMajed
+  Rotana Cinema KSA
+  Rotana FM KSA
+  Rotana Khalijia
+
+المغرب (1)
+  CNA
+
+قطر (10)
+  Al Jazeera Documentary
+  Alkass Four
+  Alkass One
+  Alkass SHOOF
+  Alkass SHOOF 2
+  Alkass Six
+  Alkass Three
+  Alkass Two
+  Libya Al Ahrar TV
+  QBC
+
+الإمارات (3)
+  Dubai TV International
+  Fujairah TV
+  Sharjah Radio Quran
+
+الكويت (2)
+  Ch4Teen Documentary
+  Ritmu TV
+
+الأردن (2)
+  Alerth Alnabawi Channel
+  Kaifa TV
+
+تونس (2)
+  Jawhara TV
+  Mosaique FM
+
+ليبيا (2)
+  Libya Al Ahrar TV
+  Wasat TV
+
+الجزائر (3)
+  CNA
+  Elwatania TV
+  ALG| EL FADJR TV
+
+العراق (9)
+  Afaq TV
+  Al Janoub TV
+  Alhurra
+  Alhurra Iraq
+  Anwar TV2
+  EmanTv
+  Imam Hussein TV 4
+  Mixkurdy
+  Samarra TV
+
+السودان (1)
+  Al Alamiya 2
+
+لبنان (4)
+  Lana TV
+  Nabaa TV
+  Nour El Shabeb
+  Tele Liban
+
+فلسطين (3)
+  Holy Quran Radio Nablus
+  Kolalnas TV
+  Nablus TV
+
+سوريا (4)
+  Alikhbaria Syria
+  Althania
+  Damascus Radio
+  Prime
