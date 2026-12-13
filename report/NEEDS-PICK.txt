@@ -1,0 +1,10 @@
+Channels where more than one catalogue entry could be the channel (8)
+
+Dubai Racing 1 | candidates: xtream: UAE: Dubai Racing 1 (id 35459) ; portal: HR┃ DUBAI RACING 1 HD (id 627521) ; portal: AE┃ DUBAI RACING 1 (id 660659)
+Dubai Racing 2 | candidates: xtream: UAE: Dubai Racing 2 (id 138412) ; portal: HR┃ DUBAI RACING 2 HD (id 627522) ; portal: AE┃ DUBAI RACING 2 (id 660658)
+CNN International | candidates: xtream: CAR: CNN INTERNATIONAL (id 749131) ; xtream: NO| CNN INTERNATIONAL (id 746843) ; xtream: NEWS: USA: CNN International HD (id 366028)
+WION | candidates: xtream: IN: Wion TV (id 652519) ; portal: UK┃ WION 8K (id 828034) ; portal: AR┃ WION TV 4K (id 369133)
+Boomerang HD | candidates: xtream: UK: Boomerang (id 771545) ; xtream: UK: BOOMERANG VIP (id 772085) ; xtream: SW| BOOMERANG HD (id 744993)
+Disney Channel US | candidates: portal: US┃ MC MUSIC DISNEY (id 385956) ; portal: NL┃ DISNEY+ THIS IS US (id 2271150)
+Cartoon Network FR HD | candidates: xtream: FR| CARTOON NETWORK FHD (id 743845) ; portal: FR┃ CARTOON NETWORK FHD (id 941712) ; xtream: FR| CARTOON NETWORK HEVC (id 743794)
+Cima | candidates: xtream: Film: Cima (id 51653) ; xtream: EGY- CIMA TV (id 867687) ; portal: EG┃ CIMA TV (id 660244)
