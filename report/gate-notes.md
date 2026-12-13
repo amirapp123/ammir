@@ -47,3 +47,13 @@ After every deploy, re-check, in this order:
 Writes are capped daily (error 10048). New mappings go in the in-worker `FALLBACK` map and
 need a redeploy. Merge into the map read from the live source; never rebuild it from an old
 copy, or the previously deployed entries are lost.
+
+## Rule 2: never inline wasm into a Worker as base64
+
+Cloudflare Workers refuse to compile wasm from bytes. `WebAssembly.instantiate(bytes)` throws
+"Wasm code generation disallowed by embedder", so a base64 blob in the source fails at runtime
+(2026-12-13: the OG card renderer deployed fine and then answered 500 on every request).
+Upload the `.wasm` as its own module part in the multipart deploy
+(`Content-Type: application/wasm`) and `import wasmModule from "./resvg.wasm"`, then pass that
+module to `initWasm(wasmModule)`. Live example: worker `amirtv-og`, source in /tmp/ogwork,
+deploy script /tmp/ogwork/deploy2.py.
