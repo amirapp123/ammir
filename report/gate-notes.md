@@ -137,3 +137,26 @@ Resolution, in this order:
 3. Otherwise the initials of the name, in gold, on the crest plate. Never an empty frame and
    never a same-named stranger's photo: an id that resolves is the identity, so the search is
    not allowed to fill in a missing photo for a live id (Salah's TMDB entry has none).
+
+### Player names: where the Arabic comes from
+
+There is no player list in the app's assets, in the library (the `players`, `player_names`
+and `players_ar` nodes are all null) or in the fixtures feed. What the app does, in
+`PlayerBioActivity`, is search en.wikipedia for the player, take that page's Arabic
+langlink, fetch ar.wikipedia for the extract and store the Arabic page title as `nameAr`.
+Its last resort is Google Translate (`Tr.t`).
+
+So the authoritative source is the Arabic Wikipedia article title, and `PLAYERS` in the
+worker is built from exactly that: 100 players, each name taken from the en.wikipedia page's
+`lllang=ar` langlink, with a trailing parenthetical (توضيح, "لاعب كرة قدم") stripped. Two
+entries are hand-corrected: Ahmed Sayed Zizo and Mahmoud Hassan (Trezeguet).
+
+Resolution order for a player card:
+
+1. `PLAYERS[norm(name from the link)]`
+2. TMDB's Arabic name for the person (`/person/<id>?language=ar`, then `/translations`)
+3. the `n` parameter, when it is already Arabic
+4. the English name
+
+The badge is always `لاعب`. A player with no photo gets initials on the crest plate; Arabic
+initials are joined with a space so the letters do not connect into one word.
