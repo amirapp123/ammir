@@ -1,0 +1,2025 @@
+{
+ "taken_at": "2026-12-13 08:42 EET",
+ "reason": "channels that did not play on the serial test, kept whole so they can be put back",
+ "count": 148,
+ "channels": [
+  {
+   "folder": "SERVER GOAL",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/on-sports-max-00010.png",
+    "name": "On Sports Max",
+    "servers": [
+     {
+      "name": "SERVER GOAL",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/2af2cc9e63103cdd/on-sports-max-server-goal.m3u8"
+     }
+    ],
+    "tvgId": "",
+    "url": "https://amirtv-gate.odrive695.workers.dev/s/2af2cc9e63103cdd/on-sports-max-server-goal.m3u8"
+   }
+  },
+  {
+   "folder": "ARABIC SPORT",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/arabic-sport-ksa.png",
+    "name": "KSA SPORTS 2 HD",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/adfa6ff1e6af281c/ksa-sport-2.m3u8"
+     }
+    ],
+    "tvgId": "",
+    "url": "https://amirtv-gate.odrive695.workers.dev/s/adfa6ff1e6af281c/ksa-sport-2.m3u8"
+   }
+  },
+  {
+   "folder": "ARABIC SPORT",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/ktv-sport-plus-04030-b.png",
+    "name": "KTV Sport Plus (1080p)",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/90c51e641250c67a/ktv-sport-plus-1080p.m3u8"
+     },
+     {
+      "name": "سيرفر إضافي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/0de4ebb5bfda9a1d/ktv-sport-plus-1080p.m3u8"
+     },
+     {
+      "name": "سيرفر إضافي 2",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/c54f032c22eb8519/ktv-sport-plus-1080p.m3u8"
+     }
+    ],
+    "tvgId": "",
+    "url": "https://amirtv-gate.odrive695.workers.dev/p/KTV_Sport_Plus_(1080p).m3u8"
+   }
+  },
+  {
+   "folder": "ALL SPORTS",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/cbs-sports-golazo-network-06006-b.png",
+    "name": "CBS Sports Golazo Network",
+    "tvgId": "",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/cbs-sports-golazo-network.m3u8"
+   }
+  },
+  {
+   "folder": "ALL SPORTS",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/cbs-sports-hq-06007.png",
+    "name": "CBS Sports HQ",
+    "tvgId": "",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/cbs-sports-hq.m3u8"
+   }
+  },
+  {
+   "folder": "ALL SPORTS",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/dazn-combat-06009-b.png",
+    "name": "DAZN Combat",
+    "tvgId": "",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/dazn-combat.m3u8"
+   }
+  },
+  {
+   "folder": "ALL SPORTS",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/espn-united-states-06012-b.png",
+    "name": "ESPN (United States) HD",
+    "tvgId": "",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/espn-united-states-hd.m3u8"
+   }
+  },
+  {
+   "folder": "ALL SPORTS",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/espn-2-united-states-06013-b.png",
+    "name": "ESPN 2 (United States) HD",
+    "tvgId": "",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/espn-2-united-states-hd.m3u8"
+   }
+  },
+  {
+   "folder": "ALL SPORTS",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/espn-4-brazil-06014-b.png",
+    "name": "ESPN 4 (Brazil)",
+    "tvgId": "",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/espn-4-brazil.m3u8"
+   }
+  },
+  {
+   "folder": "ALL SPORTS",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/as3-sport-tv-06016-b.png",
+    "name": "AS3 Sport TV",
+    "tvgId": "",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/as3-sport-tv.m3u8"
+   }
+  },
+  {
+   "folder": "ALL SPORTS",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/cricket-gold-06021-b.png",
+    "name": "Cricket Gold",
+    "tvgId": "",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/cricket-gold.m3u8"
+   }
+  },
+  {
+   "folder": "ALL SPORTS",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/golf-m3u8-06022-b.png",
+    "name": "golf.m3u8",
+    "tvgId": "",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/golf-m3u8.m3u8"
+   }
+  },
+  {
+   "folder": "STARZPLAY",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/abu-dhabi-sports-1-premium-fhd-08002.png",
+    "name": "ABU DHABI SPORTS 1 PREMIUM FHD",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/abu-dhabi-sports-1-premium-fhd-auto.m3u8"
+     },
+     {
+      "name": "HD",
+      "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/ad-sports-premium-1-fhd.m3u8"
+     }
+    ],
+    "tvgId": "",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/abu-dhabi-sports-1-premium-fhd.m3u8"
+   }
+  },
+  {
+   "folder": "STARZPLAY",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/abu-dhabi-sports-2-premium-fhd-08005.png",
+    "name": "ABU DHABI SPORTS 2 PREMIUM FHD",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/abu-dhabi-sports-2-premium-fhd-auto.m3u8"
+     },
+     {
+      "name": "HD",
+      "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/ad-sports-premium-2-fhd.m3u8"
+     }
+    ],
+    "tvgId": "",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/abu-dhabi-sports-2-premium-fhd.m3u8"
+   }
+  },
+  {
+   "folder": "STARZPLAY",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/abu-dhabi-sports-2-premium-hd-08006.png",
+    "name": "ABU DHABI SPORTS 2 PREMIUM HD",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/abu-dhabi-sports-2-premium-hd-auto.m3u8"
+     },
+     {
+      "name": "HD",
+      "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/ad-sports-premium-2-hd.m3u8"
+     }
+    ],
+    "tvgId": "",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/abu-dhabi-sports-2-premium-hd.m3u8"
+   }
+  },
+  {
+   "folder": "STARZPLAY",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/abu-dhabi-sports-3-08008-b.png",
+    "name": "ABU DHABI SPORTS 3+ FHD",
+    "tvgId": "",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/abu-dhabi-sports-3-fhd.m3u8"
+   }
+  },
+  {
+   "folder": "STARZPLAY",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/abu-dhabi-sports-3-08009-b.png",
+    "name": "ABU DHABI SPORTS 3+ HD",
+    "tvgId": "",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/abu-dhabi-sports-3-hd.m3u8"
+   }
+  },
+  {
+   "folder": "STARZPLAY",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/starzplay-sports-08011-b.png",
+    "name": "STARZPLAY SPORTS FHD",
+    "tvgId": "",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/starzplay-sports-fhd.m3u8"
+   }
+  },
+  {
+   "folder": "STARZPLAY",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/starzplay-sports-08012-b.png",
+    "name": "STARZPLAY SPORTS HD",
+    "tvgId": "",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/starzplay-sports-hd.m3u8"
+   }
+  },
+  {
+   "folder": "TOD",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/tod-once-hd-10010.png",
+    "name": "TOD ONCE HD",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/r/4bc485d7df525acc/tod-once-hd.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/r/4bc485d7df525acc/tod-once-hd.m3u8"
+   }
+  },
+  {
+   "folder": "TOD",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/tod-dieciseis-hd-10015.png",
+    "name": "TOD DIECISÉIS HD",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/p/TOD_DIECISÉIS_HD.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/p/TOD_DIECISÉIS_HD.m3u8"
+   }
+  },
+  {
+   "folder": "BEIN MEDIA",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/bein-media-box-office.png",
+    "name": "BEIN BOX OFFICE 1 FHD",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/bein-box-office-1-fhd.m3u8"
+   }
+  },
+  {
+   "folder": "BEIN MEDIA",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/bein-media-box-office.png",
+    "name": "BEIN BOX OFFICE 2 FHD",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/bein-box-office-2-fhd.m3u8"
+   }
+  },
+  {
+   "folder": "BEIN MEDIA",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/bein-media-od.png",
+    "name": "BEIN OD 1 MOVIES",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/r/52e6f696b4d88faf/bein-od-1-movies.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/r/52e6f696b4d88faf/bein-od-1-movies.m3u8"
+   }
+  },
+  {
+   "folder": "BEIN MEDIA",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/bein-media-od.png",
+    "name": "BEIN OD 2 MOVIES",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/r/6485f589e5db7461/bein-od-2-movies.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/r/6485f589e5db7461/bein-od-2-movies.m3u8"
+   }
+  },
+  {
+   "folder": "BEIN MEDIA",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/bein-media-od.png",
+    "name": "BEIN OD 3 MOVIES",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/r/95da142d12131f71/bein-od-3-movies.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/r/95da142d12131f71/bein-od-3-movies.m3u8"
+   }
+  },
+  {
+   "folder": "BEIN MEDIA",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/bein-media-od.png",
+    "name": "BEIN OD 6 MOVIES",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/r/bd0af05caf8ae0d0/bein-od-6-movies.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/r/bd0af05caf8ae0d0/bein-od-6-movies.m3u8"
+   }
+  },
+  {
+   "folder": "BEIN MEDIA",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/bein-media-od.png",
+    "name": "BEIN OD 7 MOVIES",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/r/d9e31e309412ae1c/bein-od-7-movies.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/r/d9e31e309412ae1c/bein-od-7-movies.m3u8"
+   }
+  },
+  {
+   "folder": "BEIN MEDIA",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/bein-media-od.png",
+    "name": "BEIN OD 8 MOVIES",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/r/2585bd43bb8b01b7/bein-od-8-movies.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/r/2585bd43bb8b01b7/bein-od-8-movies.m3u8"
+   }
+  },
+  {
+   "folder": "MAX VIP",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/mixtv-13002-b.png",
+    "name": "MixTV",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/2b5cfe48c0e6c6ee/mixtv.m3u8"
+     }
+    ],
+    "tvgId": "",
+    "url": "https://amirtv-gate.odrive695.workers.dev/s/2b5cfe48c0e6c6ee/mixtv.m3u8"
+   }
+  },
+  {
+   "folder": "MBC PLUS",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/wanasah-15016-b.png",
+    "name": "WANASAH",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/r/7a6e15206a86c9f3/wanasah.m3u8"
+     }
+    ],
+    "tvgId": "",
+    "url": "https://amirtv-gate.odrive695.workers.dev/r/7a6e15206a86c9f3/wanasah.m3u8"
+   }
+  },
+  {
+   "folder": "MBC PLUS",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/b4u-plus-15026.png",
+    "name": "B4U PLUS",
+    "servers": [
+     {
+      "name": "FHD",
+      "url": "https://amirtv-gate.odrive695.workers.dev/r/4cceffa57b1f0bbd/b4u-plus.m3u8"
+     }
+    ],
+    "tvgId": "",
+    "url": "https://amirtv-gate.odrive695.workers.dev/r/4cceffa57b1f0bbd/b4u-plus.m3u8"
+   }
+  },
+  {
+   "folder": "MBC PLUS",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/mbc-power-15027-b.png",
+    "name": "MBC+ POWER FHD",
+    "tvgId": "",
+    "url": "https://amirtv-gate.odrive695.workers.dev/r/8a69e92558dccd32/mbc-power-fhd.m3u8"
+   }
+  },
+  {
+   "folder": "MBC PLUS",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/mbc-power-sport-15028-b.png",
+    "name": "MBC+ POWER SPORT FHD",
+    "tvgId": "",
+    "url": "https://amirtv-gate.odrive695.workers.dev/r/8ae6530e6cccef47/mbc-power-sport-fhd.m3u8"
+   }
+  },
+  {
+   "folder": "MBC PLUS",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/fox-movies-15031-b.png",
+    "name": "FOX MOVIES FHD",
+    "tvgId": "",
+    "url": "https://amirtv-gate.odrive695.workers.dev/r/b6767a2d42c9d5d2/fox-movies-fhd.m3u8"
+   }
+  },
+  {
+   "folder": "MBC PLUS",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/fox-life-15033-b.png",
+    "name": "FOX LIFE FHD",
+    "tvgId": "",
+    "url": "https://amirtv-gate.odrive695.workers.dev/r/ed63180f7b4ad4bd/fox-life-fhd.m3u8"
+   }
+  },
+  {
+   "folder": "MBC PLUS",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/gulli-bil-arabie-15034-b.png",
+    "name": "GULLI BIL ARABIE FHD",
+    "tvgId": "",
+    "url": "https://amirtv-gate.odrive695.workers.dev/r/057edad50e94d37d/gulli-bil-arabie-fhd.m3u8"
+   }
+  },
+  {
+   "folder": "MBC PLUS",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/tiji-tv-15035-b.png",
+    "name": "TIJI TV FHD",
+    "tvgId": "",
+    "url": "https://amirtv-gate.odrive695.workers.dev/r/54306b9e62dde4f7/tiji-tv-fhd.m3u8"
+   }
+  },
+  {
+   "folder": "MBC PLUS",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/gulli-bil-arabie-15044-b.png",
+    "name": "GULLI BIL ARABIE HD",
+    "tvgId": "",
+    "url": "https://amirtv-gate.odrive695.workers.dev/r/734b63f4797655dd/gulli-bil-arabie-hd.m3u8"
+   }
+  },
+  {
+   "folder": "MBC PLUS",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/tiji-tv-15045-b.png",
+    "name": "TIJI TV HD",
+    "tvgId": "",
+    "url": "https://amirtv-gate.odrive695.workers.dev/r/66730ff49f31547e/tiji-tv-hd.m3u8"
+   }
+  },
+  {
+   "folder": "MBC PLUS",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/reel-px-family-15049-b.png",
+    "name": "REEL PX FAMILY HD",
+    "tvgId": "",
+    "url": "https://amirtv-gate.odrive695.workers.dev/r/86bf668c47f57848/reel-px-family-hd.m3u8"
+   }
+  },
+  {
+   "folder": "MBC PLUS",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/reel-px-comedy-15050-b.png",
+    "name": "REEL PX COMEDY HD",
+    "tvgId": "",
+    "url": "https://amirtv-gate.odrive695.workers.dev/r/ad4f65e31be1fa05/reel-px-comedy-hd.m3u8"
+   }
+  },
+  {
+   "folder": "MBC PLUS",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/reel-px-action-15051-b.png",
+    "name": "REEL PX ACTION HD",
+    "tvgId": "",
+    "url": "https://amirtv-gate.odrive695.workers.dev/r/1445d79f76889ebf/reel-px-action-hd.m3u8"
+   }
+  },
+  {
+   "folder": "NEWS",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/al-jazeera-mubasher-24-16003-b.png",
+    "name": "Al Jazeera Mubasher 24",
+    "tvgId": "",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/al-jazeera-mubasher-24.m3u8"
+   }
+  },
+  {
+   "folder": "NEWS",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/alikhbaria-syria-16016-b.png",
+    "name": "Alikhbaria Syria",
+    "tvgId": "",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/alikhbaria-syria.m3u8"
+   }
+  },
+  {
+   "folder": "NEWS",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/al-masirah-16018-b.png",
+    "name": "Al Masirah",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/r/f57a2fc0592b18ef/x.m3u8"
+     }
+    ],
+    "tvgId": "",
+    "url": "https://amirtv-gate.odrive695.workers.dev/r/f57a2fc0592b18ef/x.m3u8"
+   }
+  },
+  {
+   "folder": "NEWS",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/afghanistan-international-16027-b.png",
+    "name": "Afghanistan International",
+    "tvgId": "",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/afghanistan-international.m3u8"
+   }
+  },
+  {
+   "folder": "NEWS",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/bbc-news-africa-16030-b.png",
+    "name": "BBC News Africa",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/d0a970e1afaf4a47/bbc-news-africa.m3u8"
+     }
+    ],
+    "tvgId": "",
+    "url": "https://amirtv-gate.odrive695.workers.dev/s/d0a970e1afaf4a47/bbc-news-africa.m3u8"
+   }
+  },
+  {
+   "folder": "NEWS",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/cbs-news-24-7-16032-b.png",
+    "name": "CBS News 24/7",
+    "tvgId": "",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/cbs-news-24-7.m3u8"
+   }
+  },
+  {
+   "folder": "NEWS",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/euronews-english-16037-b.png",
+    "name": "Euronews English",
+    "tvgId": "",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/euronews-english.m3u8"
+   }
+  },
+  {
+   "folder": "NEWS",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/rt-arabic-16039.png",
+    "name": "RT Arabic",
+    "servers": [
+     {
+      "name": "سيرفر إضافي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/b13480526947f16d/rt-arabic.m3u8"
+     }
+    ],
+    "tvgId": "",
+    "url": "https://amirtv-gate.odrive695.workers.dev/p/RT_Arabic.m3u8"
+   }
+  },
+  {
+   "folder": "NEWS",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/trt-arabi-16041-b.png",
+    "name": "TRT Arabi",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/f645b609d76e1e5e/trt-arabi.m3u8"
+     }
+    ],
+    "tvgId": "",
+    "url": "https://amirtv-gate.odrive695.workers.dev/p/TRT_Arabi.m3u8"
+   }
+  },
+  {
+   "folder": "NEWS",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/africanews-english-16048-b.png",
+    "name": "Africanews English",
+    "tvgId": "",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/africanews-english.m3u8"
+   }
+  },
+  {
+   "folder": "NEWS",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/24-horas-spain-16054-b.png",
+    "name": "24 Horas (Spain)",
+    "tvgId": "",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/24-horas-spain.m3u8"
+   }
+  },
+  {
+   "folder": "KIDS",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/majid-kids-18005.png",
+    "name": "Majid Kids",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/majid-kids-m.m3u8"
+   }
+  },
+  {
+   "folder": "KIDS",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/taha-kids-hd-18010.png",
+    "name": "TAHA KIDS HD",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/taha-kids-hd-m.m3u8"
+   }
+  },
+  {
+   "folder": "KIDS",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/cartoon-network-fr-hd-18019.png",
+    "name": "Cartoon Network FR HD",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/cartoon-network-fr-hd.m3u8"
+   }
+  },
+  {
+   "folder": "KIDS",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/bein-od-1-kids-18020-b.png",
+    "name": "BEIN OD 1 KIDS",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/r/5bae154a138f1634/bein-od-1-kids.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/r/5bae154a138f1634/bein-od-1-kids.m3u8"
+   }
+  },
+  {
+   "folder": "KIDS",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/bein-od-2-kids-18021-b.png",
+    "name": "BEIN OD 2 KIDS",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/r/65f612075ff89a87/bein-od-2-kids.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/r/65f612075ff89a87/bein-od-2-kids.m3u8"
+   }
+  },
+  {
+   "folder": "KIDS",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/bein-od-3-kids-18022-b.png",
+    "name": "BEIN OD 3 KIDS",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/r/8c82f13987754470/bein-od-3-kids.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/r/8c82f13987754470/bein-od-3-kids.m3u8"
+   }
+  },
+  {
+   "folder": "ROTANA",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/rotana-drama-fhd-2-21001-b.png",
+    "name": "ROTANA DRAMA FHD ²",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/r/dcd041b58debf717/rotana-drama-fhd.m3u8"
+     }
+    ],
+    "tvgId": "",
+    "url": "https://amirtv-gate.odrive695.workers.dev/p/ROTANA_DRAMA_FHD_².m3u8"
+   }
+  },
+  {
+   "folder": "ROTANA",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/rotana-cinema-fhd-21002.png",
+    "name": "ROTANA CINEMA FHD ◉",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/p/ROTANA_CINEMA_FHD_◉.m3u8"
+     }
+    ],
+    "tvgId": "",
+    "url": "https://amirtv-gate.odrive695.workers.dev/p/ROTANA_CINEMA_FHD_◉.m3u8"
+   }
+  },
+  {
+   "folder": "ROTANA",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/rotana-cinema-fhd2-21003-b.png",
+    "name": "ROTANA CINEMA FHD²",
+    "tvgId": "",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/rotana-cinema-fhd-v2.m3u8"
+   }
+  },
+  {
+   "folder": "ROTANA",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/rotana-cinema-ksa-21004-b.png",
+    "name": "ROTANA CINEMA KSA FHD",
+    "tvgId": "",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/rotana-cinema-ksa-fhd.m3u8"
+   }
+  },
+  {
+   "folder": "ROTANA",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/rotana-classic-fhd2-21006-b.png",
+    "name": "ROTANA CLASSIC FHD²",
+    "tvgId": "",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/rotana-classic-fhd-v2.m3u8"
+   }
+  },
+  {
+   "folder": "ROTANA",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/rotana-khalijia-21009-b.png",
+    "name": "ROTANA KHALIJIA FHD",
+    "tvgId": "",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/rotana-khalijia-fhd.m3u8"
+   }
+  },
+  {
+   "folder": "ROTANA",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/b4u-plus-fhd-21014.png",
+    "name": "B4U PLUS FHD",
+    "tvgId": "",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/b4u-plus-fhd.m3u8"
+   }
+  },
+  {
+   "folder": "ROTANA",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/zee-aflam-fhd-21017.png",
+    "name": "ZEE AFLAM FHD",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/r/8ff0c58ed687e4b0/zee-aflam-fhd.m3u8"
+     }
+    ],
+    "tvgId": "",
+    "url": "https://amirtv-gate.odrive695.workers.dev/r/8ff0c58ed687e4b0/zee-aflam-fhd.m3u8"
+   }
+  },
+  {
+   "folder": "Radio",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/al-riyadh-radio-25000-b.png",
+    "name": "Al Riyadh Radio",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/d31e415fdfc46100/al-riyadh-radio.m3u8"
+     },
+     {
+      "name": "سيرفر إضافي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/f6a308bedc7cbe90/al-riyadh-radio.m3u8"
+     }
+    ],
+    "tvgId": "",
+    "url": "https://amirtv-gate.odrive695.workers.dev/s/d31e415fdfc46100/al-riyadh-radio.m3u8"
+   }
+  },
+  {
+   "folder": "SHAHID VIP",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/shahid-movies-thriller-30020-b.png",
+    "name": "SHAHID MOVIES THRILLER 4K",
+    "tvgId": "",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/shahid-movies-thriller-4k.m3u8"
+   }
+  },
+  {
+   "folder": "SHAHID VIP",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/shahid-big-time-30021-b.png",
+    "name": "SHAHID BIG TIME + 4K",
+    "tvgId": "",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/shahid-big-time-4k.m3u8"
+   }
+  },
+  {
+   "folder": "SHAHID VIP",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/shahid-majid-al-mohandis-30022-b.png",
+    "name": "SHAHID MAJID AL MOHANDIS 4K",
+    "tvgId": "",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/shahid-majid-al-mohandis-4k.m3u8"
+   }
+  },
+  {
+   "folder": "SHAHID VIP",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/shahid-aflam-30024-b.png",
+    "name": "SHAHID AFLAM 4K",
+    "tvgId": "",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/shahid-aflam-4k-v2.m3u8"
+   }
+  },
+  {
+   "folder": "SHAHID VIP",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/shahid-tash-30025-b.png",
+    "name": "SHAHID TASH 4K",
+    "tvgId": "",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/shahid-tash-4k.m3u8"
+   }
+  },
+  {
+   "folder": "SHAHID VIP",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/shahid-the-game-30026-b.png",
+    "name": "SHAHID THE GAME 4K",
+    "tvgId": "",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/shahid-the-game-4k.m3u8"
+   }
+  },
+  {
+   "folder": "SHAHID VIP",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/shahid-masrah-masr-30027-b.png",
+    "name": "SHAHID MASRAH MASR 4K",
+    "tvgId": "",
+    "url": "https://amirtv-gate.odrive695.workers.dev/p/SHAHID_MASRAH_MASR_4K.m3u8"
+   }
+  },
+  {
+   "folder": "SHAHID VIP",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/shahid-al-asouf-30028-b.png",
+    "name": "SHAHID AL ASOUF 4K",
+    "tvgId": "",
+    "url": "https://amirtv-gate.odrive695.workers.dev/p/SHAHID_AL_ASOUF_4K.m3u8"
+   }
+  },
+  {
+   "folder": "SHAHID VIP",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/shahid-al-kabeer-awi-30029-b.png",
+    "name": "SHAHID AL KABEER AWI 4K",
+    "tvgId": "",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/shahid-al-kabeer-awi-4k.m3u8"
+   }
+  },
+  {
+   "folder": "SHAHID VIP",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/shahid-bab-al-hara-30030-b.png",
+    "name": "SHAHID BAB AL HARA 4K",
+    "tvgId": "",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/shahid-bab-al-hara-4k.m3u8"
+   }
+  },
+  {
+   "folder": "SHAHID VIP",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/shahid-red-bull-tv-30031-b.png",
+    "name": "SHAHID RED BULL TV 4K",
+    "tvgId": "",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/shahid-red-bull-tv-4k.m3u8"
+   }
+  },
+  {
+   "folder": "SHAHID VIP",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/shahid-naser-al-qassaby-30032-b.png",
+    "name": "SHAHID NASER AL QASSABY 4K",
+    "tvgId": "",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/shahid-naser-al-qassaby-4k.m3u8"
+   }
+  },
+  {
+   "folder": "SHAHID VIP",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/shahid-selfie-30034-b.png",
+    "name": "SHAHID SELFIE 4K",
+    "tvgId": "",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/shahid-selfie-4k.m3u8"
+   }
+  },
+  {
+   "folder": "SHAHID VIP",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/shahid-alsadma-30037-b.png",
+    "name": "SHAHID ALSADMA 4K",
+    "tvgId": "",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/shahid-alsadma-4k.m3u8"
+   }
+  },
+  {
+   "folder": "SHAHID VIP",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/shahid-malek-bel-taweela-30038-b.png",
+    "name": "SHAHID MALEK BEL TAWEELA 4K",
+    "tvgId": "",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/shahid-malek-bel-taweela-4k.m3u8"
+   }
+  },
+  {
+   "folder": "SHAHID VIP",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/shahid-freej-channel-30039-b.png",
+    "name": "SHAHID FREEJ CHANNEL 4K",
+    "tvgId": "",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/shahid-freej-channel-4k.m3u8"
+   }
+  },
+  {
+   "folder": "SHAHID VIP",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/shahid-mawaeed-al-andalus-30040-b.png",
+    "name": "SHAHID MAWAEED AL ANDALUS 4K",
+    "tvgId": "",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/shahid-mawaeed-al-andalus-4k.m3u8"
+   }
+  },
+  {
+   "folder": "SHAHID VIP",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/shahid-sufrat-ramadan-30041-b.png",
+    "name": "SHAHID SUFRAT RAMADAN 4K",
+    "tvgId": "",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/shahid-sufrat-ramadan-4k.m3u8"
+   }
+  },
+  {
+   "folder": "SHAHID VIP",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/shahid-men-in-islam-30042-b.png",
+    "name": "SHAHID MEN IN ISLAM 4K",
+    "tvgId": "",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/shahid-men-in-islam-4k.m3u8"
+   }
+  },
+  {
+   "folder": "SHAHID VIP",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/shahid-stories-from-quran-kids-30043-b.png",
+    "name": "SHAHID STORIES FROM QURAN KIDS 4K",
+    "tvgId": "",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/shahid-stories-from-quran-kids-4k.m3u8"
+   }
+  },
+  {
+   "folder": "SHAHID VIP",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/shahid-the-quran-in-our-live-30044-b.png",
+    "name": "SHAHID THE QURAN IN OUR LIVE 4K",
+    "tvgId": "",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/shahid-the-quran-in-our-live-4k.m3u8"
+   }
+  },
+  {
+   "folder": "SHAHID VIP",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/shahid-islam-values-30045-b.png",
+    "name": "SHAHID ISLAM VALUES 4K",
+    "tvgId": "",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/shahid-islam-values-4k.m3u8"
+   }
+  },
+  {
+   "folder": "SHAHID VIP",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/shahid-the-holy-quran-recited-30046-b.png",
+    "name": "SHAHID THE HOLY QURAN RECITED 4K",
+    "tvgId": "",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/shahid-the-holy-quran-recited-4k.m3u8"
+   }
+  },
+  {
+   "folder": "SHAHID VIP",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/shahid-maraya-30047-b.png",
+    "name": "SHAHID MARAYA 4K",
+    "tvgId": "",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/shahid-maraya-4k-v2.m3u8"
+   }
+  },
+  {
+   "folder": "SHAHID VIP",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/shahid-quran-alkareem-30048-b.png",
+    "name": "SHAHID QURAN ALKAREEM 4K",
+    "tvgId": "",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/shahid-quran-alkareem-4k.m3u8"
+   }
+  },
+  {
+   "folder": "SHAHID VIP",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/shahid-sunna-nabawiyah-30049-b.png",
+    "name": "SHAHID SUNNA NABAWIYAH 4K",
+    "tvgId": "",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/shahid-sunna-nabawiyah-4k.m3u8"
+   }
+  },
+  {
+   "folder": "STC TV",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/stc-tv-cinema-34005-b.png",
+    "name": "STC TV Cinema",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/r/8481c297d3e5a333/stc-tv-cinema.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/r/8481c297d3e5a333/stc-tv-cinema.m3u8"
+   }
+  },
+  {
+   "folder": "SHAHSA",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/shasha-sport-3-fhd-35004.png",
+    "name": "Shasha Sport 3 FHD",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/shasha-sport-3-fhd-auto.m3u8"
+     },
+     {
+      "name": "FHD",
+      "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/shasha-3-fhd-x.m3u8"
+     }
+    ],
+    "tvgId": "",
+    "url": "https://amirtv-gate.odrive695.workers.dev/p/Shasha_Sport_3_HD.m3u8"
+   }
+  },
+  {
+   "folder": "SHAHSA",
+   "channel": {
+    "epgId": "",
+    "epgUpdatedAt": 0,
+    "group": "",
+    "img": "https://amirtv.surge.sh/img/v7/channels/shasha-sport-3-hd-35005.png",
+    "name": "Shasha Sport 3 HD",
+    "tvgId": "",
+    "url": "https://amirtv-gate.odrive695.workers.dev/p/Shasha_Sport_3_HD.m3u8"
+   }
+  },
+  {
+   "folder": "FILM ARABIC",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/zee-aflam-37000.png",
+    "name": "Zee Aflam",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/r/71977ffc78bdbcf3/zee-aflam.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/r/71977ffc78bdbcf3/zee-aflam.m3u8"
+   }
+  },
+  {
+   "folder": "FILM ARABIC",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/cima-37003-b.png",
+    "name": "Cima",
+    "url": "https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/cima.m3u8"
+   }
+  },
+  {
+   "folder": "مصر",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/al-masriyah-38002.png",
+    "name": "Al Masriyah",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/28605a79a3119778/al-masriyah.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/s/28605a79a3119778/al-masriyah.m3u8"
+   }
+  },
+  {
+   "folder": "مصر",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/rotana-cinema-egypt-38020-b.png",
+    "name": "Rotana Cinema Egypt",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/27bd0392eddff0a8/rotana-cinema-egypt.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/s/27bd0392eddff0a8/rotana-cinema-egypt.m3u8"
+   }
+  },
+  {
+   "folder": "السعودية",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/abdulmajeed-abdullah-39000-b.png",
+    "name": "Abdulmajeed Abdullah",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/0a967dee1e96b5a5/abdulmajeed-abdullah.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/s/0a967dee1e96b5a5/abdulmajeed-abdullah.m3u8"
+   }
+  },
+  {
+   "folder": "السعودية",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/al-resalah-39006-b.png",
+    "name": "Al Resalah",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/1366d77e2a5d8dc3/al-resalah.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/s/1366d77e2a5d8dc3/al-resalah.m3u8"
+   }
+  },
+  {
+   "folder": "السعودية",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/al-riyadh-radio-39007-b.png",
+    "name": "Al Riyadh Radio",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/fe50f0e6e0e1b6cc/al-riyadh-radio.m3u8"
+     },
+     {
+      "name": "سيرفر إضافي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/f6a308bedc7cbe90/al-riyadh-radio.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/s/fe50f0e6e0e1b6cc/al-riyadh-radio.m3u8"
+   }
+  },
+  {
+   "folder": "السعودية",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/alwesam-tv-39012-b.png",
+    "name": "Alwesam TV",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/89a55467e8e558f7/alwesam-tv.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/s/89a55467e8e558f7/alwesam-tv.m3u8"
+   }
+  },
+  {
+   "folder": "السعودية",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/asharq-discovery-39013-b.png",
+    "name": "Asharq Discovery",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/1f48ec79ac1edb2b/asharq-discovery.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/p/Asharq_Discovery.m3u8"
+   }
+  },
+  {
+   "folder": "السعودية",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/asharq-documentary-39014.png",
+    "name": "Asharq Documentary",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/eee71ddcf1e8b801/asharq-documentary.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/p/Asharq_Documentary.m3u8"
+   }
+  },
+  {
+   "folder": "السعودية",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/dr-pal-tv-39020-b.png",
+    "name": "Dr Pal TV",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/659e9c9a1bd9ebbe/dr-pal-tv.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/s/659e9c9a1bd9ebbe/dr-pal-tv.m3u8"
+   }
+  },
+  {
+   "folder": "السعودية",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/mbc-loud-39030-b.png",
+    "name": "MBC Loud",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/51e7765bf1545c10/mbc-loud.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/s/51e7765bf1545c10/mbc-loud.m3u8"
+   }
+  },
+  {
+   "folder": "السعودية",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/mohammed-abdo-39032-b.png",
+    "name": "Mohammed Abdo",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/036d85560948657d/mohammed-abdo.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/s/036d85560948657d/mohammed-abdo.m3u8"
+   }
+  },
+  {
+   "folder": "السعودية",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/nidae-alislam-radio-39035-b.png",
+    "name": "Nidae AlIslam Radio",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/3c2770b829f6556c/nidae-alislam-radio.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/s/3c2770b829f6556c/nidae-alislam-radio.m3u8"
+   }
+  },
+  {
+   "folder": "السعودية",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/rashid-almajed-39039-b.png",
+    "name": "Rashid AlMajed",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/db31a3a1a9c8f5a6/rashid-almajed.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/s/db31a3a1a9c8f5a6/rashid-almajed.m3u8"
+   }
+  },
+  {
+   "folder": "السعودية",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/rotana-cinema-ksa-39040-b.png",
+    "name": "Rotana Cinema KSA",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/19ce9d6b86efacdf/rotana-cinema-ksa.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/s/19ce9d6b86efacdf/rotana-cinema-ksa.m3u8"
+   }
+  },
+  {
+   "folder": "السعودية",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/rotana-fm-ksa-39045-b.png",
+    "name": "Rotana FM KSA",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/509b1e5fa7f39d7e/rotana-fm-ksa.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/s/509b1e5fa7f39d7e/rotana-fm-ksa.m3u8"
+   }
+  },
+  {
+   "folder": "السعودية",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/rotana-khalijia-39046-b.png",
+    "name": "Rotana Khalijia",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/f819bcca05ec5bc7/rotana-khalijia.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/s/f819bcca05ec5bc7/rotana-khalijia.m3u8"
+   }
+  },
+  {
+   "folder": "المغرب",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/cna-40006-b.png",
+    "name": "CNA",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/a990407aebe6ff59/cna.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/s/a990407aebe6ff59/cna.m3u8"
+   }
+  },
+  {
+   "folder": "قطر",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/alkass-four-41004-b.png",
+    "name": "Alkass Four",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/c4c12e5f62a3ca78/alkass-four.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/s/c4c12e5f62a3ca78/alkass-four.m3u8"
+   }
+  },
+  {
+   "folder": "قطر",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/alkass-one-41005-b.png",
+    "name": "Alkass One",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/4941964c38b559f6/alkass-one.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/s/4941964c38b559f6/alkass-one.m3u8"
+   }
+  },
+  {
+   "folder": "قطر",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/alkass-shoof-41006-b.png",
+    "name": "Alkass SHOOF",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/06511984f9d8998a/alkass-shoof.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/s/06511984f9d8998a/alkass-shoof.m3u8"
+   }
+  },
+  {
+   "folder": "قطر",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/alkass-shoof-2-41007-b.png",
+    "name": "Alkass SHOOF 2",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/7d67ce3e66b6271f/alkass-shoof-2.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/s/7d67ce3e66b6271f/alkass-shoof-2.m3u8"
+   }
+  },
+  {
+   "folder": "قطر",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/alkass-six-41008-b.png",
+    "name": "Alkass Six",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/b054af86ef387e82/alkass-six.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/s/b054af86ef387e82/alkass-six.m3u8"
+   }
+  },
+  {
+   "folder": "قطر",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/alkass-three-41009-b.png",
+    "name": "Alkass Three",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/c5b2d845a72aa678/alkass-three.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/s/c5b2d845a72aa678/alkass-three.m3u8"
+   }
+  },
+  {
+   "folder": "قطر",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/alkass-two-41010-b.png",
+    "name": "Alkass Two",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/24d33173e848e8d7/alkass-two.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/s/24d33173e848e8d7/alkass-two.m3u8"
+   }
+  },
+  {
+   "folder": "قطر",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/libya-al-ahrar-tv-41011.png",
+    "name": "Libya Al Ahrar TV",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/239f0f325bb0319d/libya-al-ahrar-tv.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/s/239f0f325bb0319d/libya-al-ahrar-tv.m3u8"
+   }
+  },
+  {
+   "folder": "قطر",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/qbc-41015-b.png",
+    "name": "QBC",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/fbd49e3fec4f2381/qbc.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/s/fbd49e3fec4f2381/qbc.m3u8"
+   }
+  },
+  {
+   "folder": "الإمارات",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/dubai-tv-international-42006-b.png",
+    "name": "Dubai TV International",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/f5c4cbbb04a24b10/dubai-tv-international.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/s/f5c4cbbb04a24b10/dubai-tv-international.m3u8"
+   }
+  },
+  {
+   "folder": "الإمارات",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/fujairah-tv-42007-b.png",
+    "name": "Fujairah TV",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/f8e7d30a8ac8a284/fujairah-tv.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/s/f8e7d30a8ac8a284/fujairah-tv.m3u8"
+   }
+  },
+  {
+   "folder": "الكويت",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/ritmu-tv-44010-b.png",
+    "name": "Ritmu TV",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/e9242ebf9c63843a/ritmu-tv.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/s/e9242ebf9c63843a/ritmu-tv.m3u8"
+   }
+  },
+  {
+   "folder": "الأردن",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/alerth-alnabawi-channel-45000-b.png",
+    "name": "Alerth Alnabawi Channel",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/b0840fdabc48fd74/alerth-alnabawi-channel.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/s/b0840fdabc48fd74/alerth-alnabawi-channel.m3u8"
+   }
+  },
+  {
+   "folder": "الأردن",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/kaifa-tv-45012-b.png",
+    "name": "Kaifa TV",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/5629f751ec8bc575/kaifa-tv.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/s/5629f751ec8bc575/kaifa-tv.m3u8"
+   }
+  },
+  {
+   "folder": "تونس",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/jawhara-tv-46002-b.png",
+    "name": "Jawhara TV",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/p/Jawhara_TV.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/p/Jawhara_TV.m3u8"
+   }
+  },
+  {
+   "folder": "تونس",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/mosaique-fm-46003-b.png",
+    "name": "Mosaique FM",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/08a294120320f614/mosaique-fm.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/p/Mosaique_FM.m3u8"
+   }
+  },
+  {
+   "folder": "ليبيا",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/libya-al-ahrar-tv-47001.png",
+    "name": "Libya Al Ahrar TV",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/b9ac1c3d96c2918d/libya-al-ahrar-tv.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/s/b9ac1c3d96c2918d/libya-al-ahrar-tv.m3u8"
+   }
+  },
+  {
+   "folder": "ليبيا",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/wasat-tv-47005-b.png",
+    "name": "Wasat TV",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/6bd26b4f171101c4/wasat-tv.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/s/6bd26b4f171101c4/wasat-tv.m3u8"
+   }
+  },
+  {
+   "folder": "الجزائر",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/cna-48002-b.png",
+    "name": "CNA",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/c79fff5cd222ac25/cna.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/s/c79fff5cd222ac25/cna.m3u8"
+   }
+  },
+  {
+   "folder": "الجزائر",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/elwatania-tv-48004-b.png",
+    "name": "Elwatania TV",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/e48f2cf88dd1eac5/elwatania-tv.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/s/e48f2cf88dd1eac5/elwatania-tv.m3u8"
+   }
+  },
+  {
+   "folder": "الجزائر",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/alg-el-fadjr-tv-48007-b.png",
+    "name": "ALG| EL FADJR TV",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/3dadf52bdff57112/alg-el-fadjr-tv.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/s/3dadf52bdff57112/alg-el-fadjr-tv.m3u8"
+   }
+  },
+  {
+   "folder": "العراق",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/afaq-tv-49001-b.png",
+    "name": "Afaq TV",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/r/5030dcc38dd43dc8/x.m3u8"
+     },
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/b46ab29fbbc4573a/afaq-tv.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/r/5030dcc38dd43dc8/x.m3u8"
+   }
+  },
+  {
+   "folder": "العراق",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/al-janoub-tv-49008-b.png",
+    "name": "Al Janoub TV",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/0fa9b10a2074db50/al-janoub-tv.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/s/0fa9b10a2074db50/al-janoub-tv.m3u8"
+   }
+  },
+  {
+   "folder": "العراق",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/alhurra-49018.png",
+    "name": "Alhurra",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/670abbb993de92ff/alhurra.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/s/670abbb993de92ff/alhurra.m3u8"
+   }
+  },
+  {
+   "folder": "العراق",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/alhurra-iraq-49019-b.png",
+    "name": "Alhurra Iraq",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/cd7841c08b99efeb/alhurra-iraq.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/s/cd7841c08b99efeb/alhurra-iraq.m3u8"
+   }
+  },
+  {
+   "folder": "العراق",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/anwar-tv2-49022-b.png",
+    "name": "Anwar TV2",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/1ed9cb860fdb02b3/anwar-tv2.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/s/1ed9cb860fdb02b3/anwar-tv2.m3u8"
+   }
+  },
+  {
+   "folder": "العراق",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/emantv-49028-b.png",
+    "name": "EmanTv",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/aad4b2b3c70a2844/emantv.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/s/aad4b2b3c70a2844/emantv.m3u8"
+   }
+  },
+  {
+   "folder": "العراق",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/mixkurdy-49050-b.png",
+    "name": "Mixkurdy",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/10f8c4503b9dd52c/mixkurdy.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/p/Mixkurdy.m3u8"
+   }
+  },
+  {
+   "folder": "العراق",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/samarra-tv-49054-b.png",
+    "name": "Samarra TV",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/464427b929b53f1a/samarra-tv.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/s/464427b929b53f1a/samarra-tv.m3u8"
+   }
+  },
+  {
+   "folder": "السودان",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/al-alamiya-2-50000-b.png",
+    "name": "Al Alamiya 2",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/62fcff8d744c51a9/al-alamiya-2.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/s/62fcff8d744c51a9/al-alamiya-2.m3u8"
+   }
+  },
+  {
+   "folder": "لبنان",
+   "channel": {
+    "img": "https://amirtv.surge.sh/img/v7/channels/lana-tv-51011-b.png",
+    "name": "Lana TV",
+    "servers": [
+     {
+      "name": "تلقائي",
+      "url": "https://amirtv-gate.odrive695.workers.dev/s/a760927105c45867/lana-tv.m3u8"
+     }
+    ],
+    "url": "https://amirtv-gate.odrive695.workers.dev/p/Lana_TV.m3u8"
+   }
+  }
+ ]
+}
