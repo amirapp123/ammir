@@ -57,3 +57,12 @@ Upload the `.wasm` as its own module part in the multipart deploy
 (`Content-Type: application/wasm`) and `import wasmModule from "./resvg.wasm"`, then pass that
 module to `initWasm(wasmModule)`. Live example: worker `amirtv-og`, source in /tmp/ogwork,
 deploy script /tmp/ogwork/deploy2.py.
+
+## Known dependency: channel logos still come from surge.sh
+
+The three static share pages resolve all their artwork through the gate (film poster via /i/x/,
+channel logo via /og/, match card from the amirtv-og worker). The dynamic per-channel page
+`/w/channel/<name>` still takes its logo from the library entry's `img` field, and most of those
+point at amirtv.surge.sh/img/v7/channels/*.png. Not a live risk while the site stays put; if the
+site ever moves or its public dir is rebuilt without those files, channel previews lose their
+picture. The fix is to mirror the logos into the repo and serve them from /og/.
