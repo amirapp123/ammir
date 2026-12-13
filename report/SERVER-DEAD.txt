@@ -1,0 +1,138 @@
+Channels whose source is dead (136)
+
+ARABIC SPORT | Al Ahly TV | provider 404
+ARABIC SPORT | KSA SPORTS 2 HD | provider 404
+ARABIC SPORT | Oman Sport | not video: application/vnd.apple.mp
+ARABIC SPORT | Zamalek TV | provider 404
+BEIN MEDIA | BEIN OD 1 MOVIES | provider 503
+BEIN MEDIA | BEIN OD 2 MOVIES | provider 503
+BEIN MEDIA | BEIN OD 3 MOVIES | provider 503
+BEIN MEDIA | BEIN OD 6 MOVIES | provider 503
+BEIN MEDIA | BEIN OD 7 MOVIES | provider 503
+BEIN MEDIA | BEIN OD 8 MOVIES | provider 503
+FILM ARABIC | Zee Aflam | provider 407
+KIDS | BEIN OD 1 KIDS | provider 503
+KIDS | BEIN OD 2 KIDS | provider 503
+KIDS | BEIN OD 3 KIDS | provider 503
+MAX VIP | MixTV | provider 404
+MBC | MBC MAX | not video: application/dash+xml
+MBC PLUS | B4U PLUS | provider 503
+MBC PLUS | FOX ACTION MOVIES FHD | provider 401
+MBC PLUS | FOX ACTION MOVIES HD | provider 401
+MBC PLUS | FOX LIFE FHD | ConnectionResetError
+MBC PLUS | FOX MOVIES FHD | provider 401
+MBC PLUS | GULLI BIL ARABIE FHD | provider 401
+MBC PLUS | GULLI BIL ARABIE HD | provider 401
+MBC PLUS | MBC+ POWER FHD | ConnectionResetError
+MBC PLUS | MBC+ POWER SPORT FHD | ConnectionResetError
+MBC PLUS | REEL PX ACTION HD | provider 401
+MBC PLUS | REEL PX COMEDY HD | provider 401
+MBC PLUS | REEL PX FAMILY HD | provider 401
+MBC PLUS | TIJI TV FHD | provider 401
+MBC PLUS | TIJI TV HD | provider 401
+MBC PLUS | WANASAH | provider 503
+NEWS | Al Masirah | provider 407
+NEWS | BBC Arabic | not video: application/dash+xml
+NEWS | BBC News Africa | not video: application/dash+xml
+NEWS | BBC Persian | not video: application/dash+xml
+OSN MEDIA | OSN Movies FAMILY | provider 503
+OSN MEDIA | OSN TFC | provider 407
+ROTANA | ZEE AFLAM FHD | provider 407
+Radio | Al Riyadh Radio | provider 404
+SERVER GOAL | Kuwait Sports 2 | not video: application/vnd.apple.mp
+SERVER GOAL | Oman Sport | not video: application/vnd.apple.mp
+SERVER GOAL | On Sports Live | TimeoutError
+SERVER GOAL | On Sports Max | TimeoutError
+SHAHID VIP | SHAHID TURKI 1 | not video: text/html; charset=UTF-8
+SHAHID VIP | SHAHID TURKI 2 | not video: text/html; charset=UTF-8
+SHAHID VIP | SHAHID TURKI 3 | not video: text/html; charset=UTF-8
+SHAHID VIP | SHAHID TURKI 4 | not video: text/html; charset=UTF-8
+SHAHID VIP | SHAHID TURKI 5 | not video: text/html; charset=UTF-8
+SHAHID VIP | SHAHID TURKI 6 | not video: text/html; charset=UTF-8
+SHAHID VIP | SHAHID TURKI 7 | not video: text/html; charset=UTF-8
+SHAHID VIP | SHAHID TURKI 8 | not video: text/html; charset=UTF-8
+STC TV | STC TV Cinema | provider 503
+Shahid Sports | SHAHID SPORT 1 | not video: application/dash+xml
+Shahid Sports | SHAHID SPORT 2 | not video: application/dash+xml
+Shahid Sports | SHAHID SPORT 3 | not video: application/dash+xml
+Shahid Sports | SHAHID SPORT 4 | not video: application/dash+xml
+Shahid Sports | SHAHID SPORT 5 | not video: application/dash+xml
+TOD | TOD ONCE HD | provider 503
+الأردن | Alerth Alnabawi Channel | provider 404
+الأردن | Kaifa TV | provider 404
+الأردن | Melody FM Jordan | provider 404
+الإمارات | Dubai TV International | provider 404
+الإمارات | Fujairah TV | provider 403
+الإمارات | Peace TV Chinese | provider 404
+الإمارات | Sharjah Radio | IncompleteRead
+الإمارات | Sharjah Sports | provider 403
+الجزائر | ALG| EL FADJR TV | provider 404
+الجزائر | CNA | provider 403
+الجزائر | El-Heddaf TV | provider 404
+الجزائر | Elwatania TV | URLError
+السعودية | Abdulmajeed Abdullah | provider 404
+السعودية | Al Resalah | provider 403
+السعودية | Al Riyadh Radio | provider 404
+السعودية | Alkhuzama Radio | IncompleteRead
+السعودية | Alwesam TV | provider 404
+السعودية | Dr Pal TV | URLError
+السعودية | Jeddah Radio | IncompleteRead
+السعودية | LBC | provider 403
+السعودية | MBC Loud | provider 403
+السعودية | Mohammed Abdo | provider 404
+السعودية | Nidae AlIslam Radio | provider 404
+السعودية | Rashid AlMajed | provider 404
+السعودية | Rotana Cinema KSA | provider 403
+السعودية | Rotana Khalijia | provider 403
+السودان | Al Alamiya 2 | provider 404
+العراق | Afaq TV | provider 407
+العراق | Afarin Baxcha | URLError
+العراق | Al Iraqia | provider 404
+العراق | Al Iraqia Sport | provider 404
+العراق | Al Janoub TV | URLError
+العراق | Al-Sharqiya News | URLError
+العراق | Alhurra | URLError
+العراق | Alhurra Iraq | URLError
+العراق | Anwar TV2 | provider 403
+العراق | Avar TV | provider 404
+العراق | EmanTv | provider 404
+العراق | FarmodaTV | provider 404
+العراق | Kurdistan TV | provider 404
+العراق | NRT TV | provider 404
+العراق | Samarra TV | provider 500
+العراق | UTV | RemoteDisconnected
+الكويت | Marina TV | URLError
+الكويت | Ritmu TV | URLError
+المغرب | 2M Monde | provider 403
+المغرب | Al Maghribia | provider 404
+المغرب | CNA | provider 403
+تونس | Jawhara TV | not video: text/html
+سوريا | Alikhbaria Syria | provider 404
+سوريا | Damascus Radio | TimeoutError
+سوريا | Prime | RemoteDisconnected
+فلسطين | Kolalnas TV | provider 403
+فلسطين | Nablus TV | provider 404
+قطر | Alkass Four | provider 403
+قطر | Alkass One | provider 403
+قطر | Alkass SHOOF | provider 403
+قطر | Alkass SHOOF 2 | provider 403
+قطر | Alkass Six | provider 403
+قطر | Alkass Three | provider 403
+قطر | Alkass Two | provider 403
+قطر | Libya Al Ahrar TV | provider 404
+قطر | QBC | provider 403
+قطر | Qatar Television | IncompleteRead
+قطر | Qatar Television 2 | IncompleteRead
+لبنان | Al Mayadeen | not video: application/vnd.apple.mp
+لبنان | LBC HD | provider 429
+لبنان | LBC International | provider 429
+لبنان | Nabaa TV | URLError
+لبنان | Nour El Shabeb | not video: application/x-mpegURL
+لبنان | Nour Mariam | not video: application/x-mpegURL
+لبنان | Tele Liban | provider 401
+ليبيا | Libya Al Ahrar TV | provider 404
+ليبيا | Wasat TV | provider 403
+مصر | Al Masriyah | provider 404
+مصر | CBC | provider 404
+مصر | CBC Drama | provider 407
+مصر | Rotana Cinema Egypt | provider 403
