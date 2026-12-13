@@ -1,0 +1,39 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="KTV Sport (1080p)" tvg-logo="https://amirtv.surge.sh/img/v7/channels/ktv-sport-04029-b.png" group-title="ARABIC SPORT",KTV Sport (1080p)
+https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="KTV Sport Plus (1080p)" tvg-logo="https://amirtv.surge.sh/img/v7/channels/ktv-sport-plus-04030-b.png" group-title="ARABIC SPORT",KTV Sport Plus (1080p)
+https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="MBC 4" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-4-14004.png" group-title="MBC",MBC 4
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8
+#EXTINF:-1 tvg-name="MBC 5" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-5-14005.png" group-title="MBC",MBC 5
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8
+#EXTINF:-1 tvg-name="MBC MASR" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-masr-14008.png" group-title="MBC",MBC MASR
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d47245db6cdbb1575/index.m3u8
+#EXTINF:-1 tvg-name="MBC MASR 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-masr-2-14009.png" group-title="MBC",MBC MASR 2
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8
+#EXTINF:-1 tvg-name="MBC MASR DRAMA" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-masr-drama-14010.png" group-title="MBC",MBC MASR DRAMA
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8
+#EXTINF:-1 tvg-name="MBC DRAMA" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-drama-14011.png" group-title="MBC",MBC DRAMA
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8?aws.manifestfilter=video_height:144-1080;video_codec:H264&video_height=144-1080&video_codec=H264
+#EXTINF:-1 tvg-name="MBC 4" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-4-15003.png" group-title="MBC PLUS",MBC 4
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8
+#EXTINF:-1 tvg-name="MBC 5" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-5-15004.png" group-title="MBC PLUS",MBC 5
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8
+#EXTINF:-1 tvg-name="MBC DRAMA" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-drama-15008.png" group-title="MBC PLUS",MBC DRAMA
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8?aws.manifestfilter=video_height:144-1080;video_codec:H264&video_height=144-1080&video_codec=H264
+#EXTINF:-1 tvg-name="MBC MASR" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-masr-15010.png" group-title="MBC PLUS",MBC MASR
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d47245db6cdbb1575/index.m3u8
+#EXTINF:-1 tvg-name="MBC MASR 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-masr-2-15011.png" group-title="MBC PLUS",MBC MASR 2
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8
+#EXTINF:-1 tvg-name="France 24 Arabic" tvg-logo="https://amirtv.surge.sh/img/v7/channels/france-24-arabic-16026-b.png" group-title="NEWS",France 24 Arabic
+https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_900.m3u8
+#EXTINF:-1 tvg-name="France 24 English" tvg-logo="https://amirtv.surge.sh/img/v7/channels/france-24-english-16035-b.png" group-title="NEWS",France 24 English
+https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_500.m3u8
+#EXTINF:-1 tvg-name="MBC 5" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-5-40007.png" group-title="المغرب",MBC 5
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8
+#EXTINF:-1 tvg-name="AL24 News" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al24-news-48000-b.png" group-title="الجزائر",AL24 News
+https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_240p/chunks.m3u8
+#EXTINF:-1 tvg-name="Alawla TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/alawla-tv-49016-b.png" group-title="العراق",Alawla TV
+https://live.alawla.tv/hls/0/stream.m3u8
+#EXTINF:-1 tvg-name="Ajyal TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/ajyal-tv-52000-b.png" group-title="فلسطين",Ajyal TV
+http://htvmada.mada.ps:8888/ajyal/index.m3u8

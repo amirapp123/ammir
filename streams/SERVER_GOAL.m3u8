@@ -1,0 +1,53 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="beIN Sports 1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-sports-hd1.png" group-title="SERVER GOAL",beIN Sports 1
+https://live01.beinconnect.us/live/wegoal/wegoal/1.m3u8
+#EXTINF:-1 tvg-name="beIN Sports 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-sports-hd2.png" group-title="SERVER GOAL",beIN Sports 2
+https://live01.beinconnect.us/live/wegoal/wegoal/2.m3u8
+#EXTINF:-1 tvg-name="beIN Sports 3" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-sports-hd3.png" group-title="SERVER GOAL",beIN Sports 3
+https://live01.beinconnect.us/live/wegoal/wegoal/13.m3u8
+#EXTINF:-1 tvg-name="beIN Sports 4" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-sports-hd4.png" group-title="SERVER GOAL",beIN Sports 4
+https://live01.beinconnect.us/live/wegoal/wegoal/14.m3u8
+#EXTINF:-1 tvg-name="beIN Sports 5" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-sports-5-00004.png" group-title="SERVER GOAL",beIN Sports 5
+https://live01.beinconnect.us/live/wegoal/wegoal/15.m3u8
+#EXTINF:-1 tvg-name="beIN Sports 6" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-sports-6-00005.png" group-title="SERVER GOAL",beIN Sports 6
+https://live01.beinconnect.us/live/wegoal/wegoal/16.m3u8
+#EXTINF:-1 tvg-name="beIN Sports 7" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-sports-7-00006.png" group-title="SERVER GOAL",beIN Sports 7
+https://live01.beinconnect.us/live/wegoal/wegoal/17.m3u8
+#EXTINF:-1 tvg-name="beIN Sports 8" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-sports-8-00007.png" group-title="SERVER GOAL",beIN Sports 8
+https://live01.beinconnect.us/live/wegoal/wegoal/18.m3u8
+#EXTINF:-1 tvg-name="beIN Sports 9" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-sports-9-00008.png" group-title="SERVER GOAL",beIN Sports 9
+https://live01.beinconnect.us/live/wegoal/wegoal/19.m3u8
+#EXTINF:-1 tvg-name="On Sports Live" tvg-logo="https://amirtv.surge.sh/img/v7/channels/on-sports-live-00009.png" group-title="SERVER GOAL",On Sports Live
+https://live01.beinconnect.us/live/wegoal/wegoal/3.m3u8
+#EXTINF:-1 tvg-name="On Sports Max" tvg-logo="https://amirtv.surge.sh/img/v7/channels/on-sports-max-00010.png" group-title="SERVER GOAL",On Sports Max
+https://live01.beinconnect.us/live/wegoal/wegoal/4.m3u8
+#EXTINF:-1 tvg-name="Kuwait Sports 1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/kuwait-sports-1-00011-b.png" group-title="SERVER GOAL",Kuwait Sports 1
+https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="Kuwait Sports 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/kuwait-sports-2-00012-b.png" group-title="SERVER GOAL",Kuwait Sports 2
+https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="Bahrein Sport 1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bahrein-sport-1-00013-b.png" group-title="SERVER GOAL",Bahrein Sport 1
+https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
+#EXTINF:-1 tvg-name="Bahrein Sport 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bahrein-sport-2-00014-b.png" group-title="SERVER GOAL",Bahrein Sport 2
+https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8
+#EXTINF:-1 tvg-name="Oman Sport" tvg-logo="https://amirtv.surge.sh/img/v7/channels/oman-sport-00015-b.png" group-title="SERVER GOAL",Oman Sport
+https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="Iraq Sport" tvg-logo="https://amirtv.surge.sh/img/v7/channels/iraq-sport-00016-b.png" group-title="SERVER GOAL",Iraq Sport
+https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8
+#EXTINF:-1 tvg-name="BEIN SPORTS 1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-sports-hd1.png" group-title="beIN SPORTS",BEIN SPORTS 1
+https://live01.beinconnect.us/live/wegoal/wegoal/1.m3u8
+#EXTINF:-1 tvg-name="BEIN SPORTS 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-sports-hd2.png" group-title="beIN SPORTS",BEIN SPORTS 2
+https://live01.beinconnect.us/live/wegoal/wegoal/2.m3u8
+#EXTINF:-1 tvg-name="BEIN SPORTS 3" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-sports-hd3.png" group-title="beIN SPORTS",BEIN SPORTS 3
+https://live01.beinconnect.us/live/wegoal/wegoal/13.m3u8
+#EXTINF:-1 tvg-name="BEIN SPORTS 4" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-sports-hd4.png" group-title="beIN SPORTS",BEIN SPORTS 4
+https://live01.beinconnect.us/live/wegoal/wegoal/14.m3u8
+#EXTINF:-1 tvg-name="BEIN SPORTS 5" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-sports-hd5.png" group-title="beIN SPORTS",BEIN SPORTS 5
+https://live01.beinconnect.us/live/wegoal/wegoal/15.m3u8
+#EXTINF:-1 tvg-name="BEIN SPORTS 6" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-sports-hd6.png" group-title="beIN SPORTS",BEIN SPORTS 6
+https://live01.beinconnect.us/live/wegoal/wegoal/16.m3u8
+#EXTINF:-1 tvg-name="BEIN SPORTS 7" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-sports-hd7.png" group-title="beIN SPORTS",BEIN SPORTS 7
+https://live01.beinconnect.us/live/wegoal/wegoal/17.m3u8
+#EXTINF:-1 tvg-name="BEIN SPORTS 8" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-sports-hd8.png" group-title="beIN SPORTS",BEIN SPORTS 8
+https://live01.beinconnect.us/live/wegoal/wegoal/18.m3u8
+#EXTINF:-1 tvg-name="BEIN SPORTS 9" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-sports-hd9.png" group-title="beIN SPORTS",BEIN SPORTS 9
+https://live01.beinconnect.us/live/wegoal/wegoal/19.m3u8

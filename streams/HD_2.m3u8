@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Al Kass 8" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-kass-sport.png" group-title="AL-KASS SPORT",Al Kass 8
+https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/al-kass-8-fhd.m3u8
+#EXTINF:-1 tvg-name="Al Kass Shoof 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-kass-sport.png" group-title="AL-KASS SPORT",Al Kass Shoof 2
+https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/al-kass-shoof-2-fhd.m3u8

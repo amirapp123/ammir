@@ -1,0 +1,35 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Alwan Sport 1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/alwan-sport.png" group-title="ALWAN SPORTS",Alwan Sport 1
+https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/alwan-sport-1-4k.m3u8
+#EXTINF:-1 tvg-name="Alwan Sport 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/alwan-sport.png" group-title="ALWAN SPORTS",Alwan Sport 2
+https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/alwan-sport-2-4k.m3u8
+#EXTINF:-1 tvg-name="Alwan Sport 3" tvg-logo="https://amirtv.surge.sh/img/v7/channels/alwan-sport.png" group-title="ALWAN SPORTS",Alwan Sport 3
+https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/alwan-sport-3-4k.m3u8
+#EXTINF:-1 tvg-name="Alwan Sport 4" tvg-logo="https://amirtv.surge.sh/img/v7/channels/alwan-sport.png" group-title="ALWAN SPORTS",Alwan Sport 4
+https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/alwan-sport-4-4k.m3u8
+#EXTINF:-1 tvg-name="Alwan Sport 5" tvg-logo="https://amirtv.surge.sh/img/v7/channels/alwan-sport.png" group-title="ALWAN SPORTS",Alwan Sport 5
+https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/alwan-sport-5-4k.m3u8
+#EXTINF:-1 tvg-name="Alwan Sport 6" tvg-logo="https://amirtv.surge.sh/img/v7/channels/alwan-sport.png" group-title="ALWAN SPORTS",Alwan Sport 6
+https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/alwan-sport-6-4k.m3u8
+#EXTINF:-1 tvg-name="Alwan Sport 7" tvg-logo="https://amirtv.surge.sh/img/v7/channels/alwan-sport.png" group-title="ALWAN SPORTS",Alwan Sport 7
+https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/alwan-sport-7-4k.m3u8
+#EXTINF:-1 tvg-name="Alwan Sport 8" tvg-logo="https://amirtv.surge.sh/img/v7/channels/alwan-sport.png" group-title="ALWAN SPORTS",Alwan Sport 8
+https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/alwan-sport-8-4k.m3u8
+#EXTINF:-1 tvg-name="Alwan Sport 9" tvg-logo="https://amirtv.surge.sh/img/v7/channels/alwan-sport.png" group-title="ALWAN SPORTS",Alwan Sport 9
+https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/alwan-sport-9-4k.m3u8
+#EXTINF:-1 tvg-name="Alwan Sport 10" tvg-logo="https://amirtv.surge.sh/img/v7/channels/alwan-sport.png" group-title="ALWAN SPORTS",Alwan Sport 10
+https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/alwan-sport-10-4k.m3u8
+#EXTINF:-1 tvg-name="ROTANA DRAMA FHD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/rotana-drama-fhd-15029.png" group-title="MBC PLUS",ROTANA DRAMA FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=368917&extension=m3u8
+#EXTINF:-1 tvg-name="ROTANA DRAMA HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/rotana-drama-hd-15039.png" group-title="MBC PLUS",ROTANA DRAMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=368917&extension=m3u8
+#EXTINF:-1 tvg-name="Rotana Classic" tvg-logo="https://amirtv.surge.sh/img/v7/channels/rotana-classic-39041.png" group-title="السعودية",Rotana Classic
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=368912&extension=m3u8
+#EXTINF:-1 tvg-name="Rotana Clip" tvg-logo="https://amirtv.surge.sh/img/v7/channels/rotana-clip-39042.png" group-title="السعودية",Rotana Clip
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=368905&extension=m3u8
+#EXTINF:-1 tvg-name="Rotana Comedy" tvg-logo="https://amirtv.surge.sh/img/v7/channels/rotana-comedy-39043.png" group-title="السعودية",Rotana Comedy
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=368910&extension=m3u8
+#EXTINF:-1 tvg-name="Rotana Drama" tvg-logo="https://amirtv.surge.sh/img/v7/channels/rotana-drama-39044.png" group-title="السعودية",Rotana Drama
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=368917&extension=m3u8
+#EXTINF:-1 tvg-name="Rotana Music" tvg-logo="https://amirtv.surge.sh/img/v7/channels/rotana-music-39047.png" group-title="السعودية",Rotana Music
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=368906&extension=m3u8

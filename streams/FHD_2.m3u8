@@ -1,0 +1,11 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Al Kass 6" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-kass-sport.png" group-title="AL-KASS SPORT",Al Kass 6
+https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/al-kass-6-fhd-x.m3u8
+#EXTINF:-1 tvg-name="Al Kass 7" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-kass-sport.png" group-title="AL-KASS SPORT",Al Kass 7
+https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/al-kass-7-fhd-x.m3u8
+#EXTINF:-1 tvg-name="Al Kass Shoof 1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-kass-sport.png" group-title="AL-KASS SPORT",Al Kass Shoof 1
+https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/al-kass-shoof-1-fhd-x.m3u8
+#EXTINF:-1 tvg-name="F1 Channel" tvg-logo="https://amirtv.surge.sh/img/v7/channels/f1-channel-06015.png" group-title="ALL SPORTS",F1 Channel
+http://1.sharkpro.ink:80/live/7561512170/5952254616/847604.m3u8
+#EXTINF:-1 tvg-name="WWE" tvg-logo="https://amirtv.surge.sh/img/v7/channels/wwe-07000.png" group-title="WWE",WWE
+http://1.sharkpro.ink:80/live/7561512170/5952254616/847612.m3u8

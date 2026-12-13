@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="BEIN SPORTS 1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-sports-hd1.png" group-title="beIN SPORTS",BEIN SPORTS 1
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=798772&extension=m3u8
+#EXTINF:-1 tvg-name="BEIN SPORTS 3" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-sports-hd3.png" group-title="beIN SPORTS",BEIN SPORTS 3
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=798788&extension=m3u8

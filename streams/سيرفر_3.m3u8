@@ -1,0 +1,23 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="BEIN SPORTS 1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-sports-hd1.png" group-title="beIN SPORTS",BEIN SPORTS 1
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=894995&extension=m3u8
+#EXTINF:-1 tvg-name="BEIN SPORTS 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-sports-hd2.png" group-title="beIN SPORTS",BEIN SPORTS 2
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=798773&extension=m3u8
+#EXTINF:-1 tvg-name="BEIN SPORTS 3" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-sports-hd3.png" group-title="beIN SPORTS",BEIN SPORTS 3
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=894997&extension=m3u8
+#EXTINF:-1 tvg-name="BEIN SPORTS 4" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-sports-hd4.png" group-title="beIN SPORTS",BEIN SPORTS 4
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=242280&extension=m3u8
+#EXTINF:-1 tvg-name="BEIN SPORTS 5" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-sports-hd5.png" group-title="beIN SPORTS",BEIN SPORTS 5
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=242279&extension=m3u8
+#EXTINF:-1 tvg-name="BEIN SPORTS 6" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-sports-hd6.png" group-title="beIN SPORTS",BEIN SPORTS 6
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=242278&extension=m3u8
+#EXTINF:-1 tvg-name="BEIN SPORTS 7" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-sports-hd7.png" group-title="beIN SPORTS",BEIN SPORTS 7
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=242277&extension=m3u8
+#EXTINF:-1 tvg-name="BEIN SPORTS 8" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-sports-hd8.png" group-title="beIN SPORTS",BEIN SPORTS 8
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=242276&extension=m3u8
+#EXTINF:-1 tvg-name="BEIN SPORTS 9" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-sports-hd9.png" group-title="beIN SPORTS",BEIN SPORTS 9
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=242275&extension=m3u8
+#EXTINF:-1 tvg-name="BEIN SPORTS GLOBAL" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-sports-global.png" group-title="beIN SPORTS",BEIN SPORTS GLOBAL
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=985043&extension=m3u8
+#EXTINF:-1 tvg-name="BEIN SPORTS NEWS" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-sports-news.png" group-title="beIN SPORTS",BEIN SPORTS NEWS
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=985044&extension=m3u8

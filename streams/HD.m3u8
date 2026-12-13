@@ -1,0 +1,45 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Alwan Sport 1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/alwan-sport.png" group-title="ALWAN SPORTS",Alwan Sport 1
+https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/alwan-sport-1-hd.m3u8
+#EXTINF:-1 tvg-name="Alwan Sport 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/alwan-sport.png" group-title="ALWAN SPORTS",Alwan Sport 2
+https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/alwan-sport-2-hd.m3u8
+#EXTINF:-1 tvg-name="Alwan Sport 3" tvg-logo="https://amirtv.surge.sh/img/v7/channels/alwan-sport.png" group-title="ALWAN SPORTS",Alwan Sport 3
+https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/alwan-sport-3-hd.m3u8
+#EXTINF:-1 tvg-name="Alwan Sport 4" tvg-logo="https://amirtv.surge.sh/img/v7/channels/alwan-sport.png" group-title="ALWAN SPORTS",Alwan Sport 4
+https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/alwan-sport-4-hd.m3u8
+#EXTINF:-1 tvg-name="Alwan Sport 5" tvg-logo="https://amirtv.surge.sh/img/v7/channels/alwan-sport.png" group-title="ALWAN SPORTS",Alwan Sport 5
+https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/alwan-sport-5-hd.m3u8
+#EXTINF:-1 tvg-name="Alwan Sport 6" tvg-logo="https://amirtv.surge.sh/img/v7/channels/alwan-sport.png" group-title="ALWAN SPORTS",Alwan Sport 6
+https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/alwan-sport-6-hd.m3u8
+#EXTINF:-1 tvg-name="Al Kass 8" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-kass-sport.png" group-title="AL-KASS SPORT",Al Kass 8
+https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/al-kass-8-fhd-x.m3u8
+#EXTINF:-1 tvg-name="Al Kass Shoof 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-kass-sport.png" group-title="AL-KASS SPORT",Al Kass Shoof 2
+https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/al-kass-shoof-2-fhd-x.m3u8
+#EXTINF:-1 tvg-name="F1 Channel" tvg-logo="https://amirtv.surge.sh/img/v7/channels/f1-channel-06015.png" group-title="ALL SPORTS",F1 Channel
+http://1.sharkpro.ink:80/live/7561512170/5952254616/847603.m3u8
+#EXTINF:-1 tvg-name="WWE" tvg-logo="https://amirtv.surge.sh/img/v7/channels/wwe-07000.png" group-title="WWE",WWE
+http://1.sharkpro.ink:80/live/7561512170/5952254616/847610.m3u8
+#EXTINF:-1 tvg-name="ABU DHABI SPORTS 1 PREMIUM FHD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/abu-dhabi-sports-1-premium-fhd-08002.png" group-title="STARZPLAY",ABU DHABI SPORTS 1 PREMIUM FHD
+https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/ad-sports-premium-1-fhd.m3u8
+#EXTINF:-1 tvg-name="ABU DHABI SPORTS 2 PREMIUM FHD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/abu-dhabi-sports-2-premium-fhd-08005.png" group-title="STARZPLAY",ABU DHABI SPORTS 2 PREMIUM FHD
+https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/ad-sports-premium-2-fhd.m3u8
+#EXTINF:-1 tvg-name="ABU DHABI SPORTS 2 PREMIUM HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/abu-dhabi-sports-2-premium-hd-08006.png" group-title="STARZPLAY",ABU DHABI SPORTS 2 PREMIUM HD
+https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/ad-sports-premium-2-hd.m3u8
+#EXTINF:-1 tvg-name="Thmanyah 3" tvg-logo="https://amirtv.surge.sh/img/v7/channels/thmanyah-3-09002.png" group-title="THAMANIA SPORT",Thmanyah 3
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=1303871&extension=m3u8
+#EXTINF:-1 tvg-name="REEL PX UNLIMITED" tvg-logo="https://amirtv.surge.sh/img/v7/channels/reel-px-unlimited-15017.png" group-title="MBC PLUS",REEL PX UNLIMITED
+http://1.sharkpro.ink:80/live/7561512170/5952254616/323667.m3u8
+#EXTINF:-1 tvg-name="ROTANA DRAMA FHD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/rotana-drama-fhd-15029.png" group-title="MBC PLUS",ROTANA DRAMA FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=368916&extension=m3u8
+#EXTINF:-1 tvg-name="ROTANA DRAMA HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/rotana-drama-hd-15039.png" group-title="MBC PLUS",ROTANA DRAMA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=368916&extension=m3u8
+#EXTINF:-1 tvg-name="Rotana Classic" tvg-logo="https://amirtv.surge.sh/img/v7/channels/rotana-classic-39041.png" group-title="السعودية",Rotana Classic
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=368911&extension=m3u8
+#EXTINF:-1 tvg-name="Rotana Clip" tvg-logo="https://amirtv.surge.sh/img/v7/channels/rotana-clip-39042.png" group-title="السعودية",Rotana Clip
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=368904&extension=m3u8
+#EXTINF:-1 tvg-name="Rotana Comedy" tvg-logo="https://amirtv.surge.sh/img/v7/channels/rotana-comedy-39043.png" group-title="السعودية",Rotana Comedy
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=368909&extension=m3u8
+#EXTINF:-1 tvg-name="Rotana Drama" tvg-logo="https://amirtv.surge.sh/img/v7/channels/rotana-drama-39044.png" group-title="السعودية",Rotana Drama
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=368916&extension=m3u8
+#EXTINF:-1 tvg-name="Rotana Music" tvg-logo="https://amirtv.surge.sh/img/v7/channels/rotana-music-39047.png" group-title="السعودية",Rotana Music
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=368930&extension=m3u8

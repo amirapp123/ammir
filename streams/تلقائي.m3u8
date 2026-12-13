@@ -1,0 +1,1681 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="BEIN SPORTS 1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-sports-hd1.png" group-title="beIN SPORTS",BEIN SPORTS 1
+https://moh-12344.github.io/bein/bein1.m3u8
+#EXTINF:-1 tvg-name="BEIN SPORTS 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-sports-hd2.png" group-title="beIN SPORTS",BEIN SPORTS 2
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=798773&extension=m3u8
+#EXTINF:-1 tvg-name="BEIN SPORTS 3" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-sports-hd3.png" group-title="beIN SPORTS",BEIN SPORTS 3
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=798788&extension=m3u8
+#EXTINF:-1 tvg-name="BEIN SPORTS 4" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-sports-hd4.png" group-title="beIN SPORTS",BEIN SPORTS 4
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=798789&extension=m3u8
+#EXTINF:-1 tvg-name="BEIN SPORTS 5" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-sports-hd5.png" group-title="beIN SPORTS",BEIN SPORTS 5
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=798790&extension=m3u8
+#EXTINF:-1 tvg-name="BEIN SPORTS 6" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-sports-hd6.png" group-title="beIN SPORTS",BEIN SPORTS 6
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=798791&extension=m3u8
+#EXTINF:-1 tvg-name="BEIN SPORTS 7" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-sports-hd7.png" group-title="beIN SPORTS",BEIN SPORTS 7
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=798792&extension=m3u8
+#EXTINF:-1 tvg-name="BEIN SPORTS 8" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-sports-hd8.png" group-title="beIN SPORTS",BEIN SPORTS 8
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=798793&extension=m3u8
+#EXTINF:-1 tvg-name="BEIN SPORTS 9" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-sports-hd9.png" group-title="beIN SPORTS",BEIN SPORTS 9
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=798794&extension=m3u8
+#EXTINF:-1 tvg-name="BEIN SPORTS GLOBAL" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-sports-global.png" group-title="beIN SPORTS",BEIN SPORTS GLOBAL
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=985186&extension=m3u8
+#EXTINF:-1 tvg-name="BEIN SPORTS NEWS" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-sports-news.png" group-title="beIN SPORTS",BEIN SPORTS NEWS
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=985187&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID SPORT 1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-sport-1-02000-b.png" group-title="Shahid Sports",SHAHID SPORT 1
+https://shahid-sports-1-enc.edgenextcdn.net/out/v1/0169cfa282614ebe97ef0201da87bb04/index.mpd
+#EXTINF:-1 tvg-name="SHAHID SPORT 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-sport-2-02001-b.png" group-title="Shahid Sports",SHAHID SPORT 2
+https://shahid-sports-2-enc.edgenextcdn.net/out/v1/589aa6b16ce942388695b5b214f4ae93/index.mpd
+#EXTINF:-1 tvg-name="SHAHID SPORT 3" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-sport-3-02002-b.png" group-title="Shahid Sports",SHAHID SPORT 3
+https://shahid-sports-3-enc.edgenextcdn.net/out/v1/2658c96bbfa54f339e357fe36361587e/index.mpd
+#EXTINF:-1 tvg-name="SHAHID SPORT 4" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-sport-4-02003-b.png" group-title="Shahid Sports",SHAHID SPORT 4
+https://shahid-sports-4-enc.edgenextcdn.net/out/v1/f813ab47644d4c41a99285513f6c7409/index.mpd
+#EXTINF:-1 tvg-name="SHAHID SPORT 5" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-sport-5-02004-b.png" group-title="Shahid Sports",SHAHID SPORT 5
+https://shahid-sports-5-enc.edgenextcdn.net/out/v1/ae00715d1c2c4432852b44a254c04a3d/index.mpd
+#EXTINF:-1 tvg-name="Alwan Sport 1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/alwan-sport.png" group-title="ALWAN SPORTS",Alwan Sport 1
+https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/alwan-sport-1-auto.m3u8
+#EXTINF:-1 tvg-name="Alwan Sport 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/alwan-sport.png" group-title="ALWAN SPORTS",Alwan Sport 2
+https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/alwan-sport-2-auto.m3u8
+#EXTINF:-1 tvg-name="Alwan Sport 3" tvg-logo="https://amirtv.surge.sh/img/v7/channels/alwan-sport.png" group-title="ALWAN SPORTS",Alwan Sport 3
+https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/alwan-sport-3-auto.m3u8
+#EXTINF:-1 tvg-name="Alwan Sport 4" tvg-logo="https://amirtv.surge.sh/img/v7/channels/alwan-sport.png" group-title="ALWAN SPORTS",Alwan Sport 4
+https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/alwan-sport-4-auto.m3u8
+#EXTINF:-1 tvg-name="Alwan Sport 5" tvg-logo="https://amirtv.surge.sh/img/v7/channels/alwan-sport.png" group-title="ALWAN SPORTS",Alwan Sport 5
+https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/alwan-sport-5-auto.m3u8
+#EXTINF:-1 tvg-name="Alwan Sport 6" tvg-logo="https://amirtv.surge.sh/img/v7/channels/alwan-sport.png" group-title="ALWAN SPORTS",Alwan Sport 6
+https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/alwan-sport-6-auto.m3u8
+#EXTINF:-1 tvg-name="KSA SPORTS 1 HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/arabic-sport-ksa.png" group-title="ARABIC SPORT",KSA SPORTS 1 HD
+https://ksasports1.houdatv.workers.dev/live.m3u8?key=12345
+#EXTINF:-1 tvg-name="KSA SPORTS 2 HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/arabic-sport-ksa.png" group-title="ARABIC SPORT",KSA SPORTS 2 HD
+https://ksasports2.houdatv.workers.dev/live.m3u8?key=12345
+#EXTINF:-1 tvg-name="KSA SPORTS 4 HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/arabic-sport-ksa.png" group-title="ARABIC SPORT",KSA SPORTS 4 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=660687&extension=m3u8
+#EXTINF:-1 tvg-name="Al Iraqia Sport" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-iraqia-sport-04003-b.png" group-title="ARABIC SPORT",Al Iraqia Sport
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=660405&extension=m3u8
+#EXTINF:-1 tvg-name="Bahrain Sports 1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/arabic-sport-bahrain.png" group-title="ARABIC SPORT",Bahrain Sports 1
+https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
+#EXTINF:-1 tvg-name="Bahrain Sports 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/arabic-sport-bahrain.png" group-title="ARABIC SPORT",Bahrain Sports 2
+https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8
+#EXTINF:-1 tvg-name="FTF Sports" tvg-logo="https://amirtv.surge.sh/img/v7/channels/ftf-sports-04007-b.png" group-title="ARABIC SPORT",FTF Sports
+https://1593604785.rsc.cdn77.org/FTF/FTF_SCTE.m3u8
+#EXTINF:-1 tvg-name="Jordan Sport" tvg-logo="https://amirtv.surge.sh/img/v7/channels/jordan-sport-04008-b.png" group-title="ARABIC SPORT",Jordan Sport
+https://jrtv-live.ercdn.net/jordansporthd/jordansporthd.m3u8
+#EXTINF:-1 tvg-name="Kuwait Sport" tvg-logo="https://amirtv.surge.sh/img/v7/channels/arabic-sport-kuwait.png" group-title="ARABIC SPORT",Kuwait Sport
+https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="Oman Sport" tvg-logo="https://amirtv.surge.sh/img/v7/channels/oman-sport-04010-b.png" group-title="ARABIC SPORT",Oman Sport
+https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="Prime Syria" tvg-logo="https://amirtv.surge.sh/img/v7/channels/prime-syria-04011-b.png" group-title="ARABIC SPORT",Prime Syria
+https://amirtv-gate.odrive695.workers.dev/r/320280f521a09b28/prime-syria.m3u8
+#EXTINF:-1 tvg-name="Sharjah Sport" tvg-logo="https://amirtv.surge.sh/img/v7/channels/arabic-sport-sharjah.png" group-title="ARABIC SPORT",Sharjah Sport
+https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/sharjah-sport-auto.m3u8
+#EXTINF:-1 tvg-name="Sharjah Sport 1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/sharjah-sport-1-04013-b.png" group-title="ARABIC SPORT",Sharjah Sport 1
+https://smc4sports1.houdatv.workers.dev/live.m3u8?key=68452
+#EXTINF:-1 tvg-name="Sharjah Sport 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/sharjah-sport-2-04014-b.png" group-title="ARABIC SPORT",Sharjah Sport 2
+https://smc4sports2.houdatv.workers.dev/live.m3u8?key=68452
+#EXTINF:-1 tvg-name="Zamalek TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/arabic-sport-zamalek.png" group-title="ARABIC SPORT",Zamalek TV
+https://od.lk/s/MTRfNDU5MjE3MzJfNDFNWm4/AR_ZAMALIK%20TV.m3u8
+#EXTINF:-1 tvg-name="Al Ahly TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/arabic-sport-alahly.png" group-title="ARABIC SPORT",Al Ahly TV
+https://od.lk/s/MTRfNDU5MjE3MzNfN3dRd2Q/AL_Al%20AHLY%20TV.m3u8
+#EXTINF:-1 tvg-name="Dubai Sport 1 HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/arabic-sport-dubai.png" group-title="ARABIC SPORT",Dubai Sport 1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=660661&extension=m3u8
+#EXTINF:-1 tvg-name="ON SPORT PLUS HEVC" tvg-logo="https://amirtv.surge.sh/img/v7/channels/on-sport-plus-hevc-04026.png" group-title="ARABIC SPORT",ON SPORT PLUS HEVC
+https://fastly.live.brightcove.com/6386027187112/us-east-1/6416013238001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoieWN3Ymx1LmVncmVzcy5zenkzeHgiLCJhY2NvdW50X2lkIjoiNjQxNjAxMzIzODAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2NDE2MDEzMjM4MDAxIl0sImp0aSI6IjYzODYwMjcxODcxMTIifQ.o9bQYbACQ386kDSKbOPBVYlIhCz3WFgEHI3A8Pcw3qg/playlist-hls.m3u8
+#EXTINF:-1 tvg-name="Al Rabiaa Sport" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-rabiaa-sport-04027-b.png" group-title="ARABIC SPORT",Al Rabiaa Sport
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=660414&extension=m3u8
+#EXTINF:-1 tvg-name="KTV Sport (1080p)" tvg-logo="https://amirtv.surge.sh/img/v7/channels/ktv-sport-04029-b.png" group-title="ARABIC SPORT",KTV Sport (1080p)
+https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="KTV Sport Plus (1080p)" tvg-logo="https://amirtv.surge.sh/img/v7/channels/ktv-sport-plus-04030-b.png" group-title="ARABIC SPORT",KTV Sport Plus (1080p)
+https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="Al Kass 1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-kass-sport.png" group-title="AL-KASS SPORT",Al Kass 1
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=242232&extension=m3u8
+#EXTINF:-1 tvg-name="Al Kass 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-kass-sport.png" group-title="AL-KASS SPORT",Al Kass 2
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=242231&extension=m3u8
+#EXTINF:-1 tvg-name="Al Kass 3" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-kass-sport.png" group-title="AL-KASS SPORT",Al Kass 3
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=242229&extension=m3u8
+#EXTINF:-1 tvg-name="Al Kass 4" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-kass-sport.png" group-title="AL-KASS SPORT",Al Kass 4
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=242230&extension=m3u8
+#EXTINF:-1 tvg-name="Al Kass 5" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-kass-sport.png" group-title="AL-KASS SPORT",Al Kass 5
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=242228&extension=m3u8
+#EXTINF:-1 tvg-name="Al Kass 6" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-kass-sport.png" group-title="AL-KASS SPORT",Al Kass 6
+https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/al-kass-6-auto.m3u8
+#EXTINF:-1 tvg-name="Al Kass 7" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-kass-sport.png" group-title="AL-KASS SPORT",Al Kass 7
+https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/al-kass-7-auto.m3u8
+#EXTINF:-1 tvg-name="Al Kass 8" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-kass-sport.png" group-title="AL-KASS SPORT",Al Kass 8
+https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/al-kass-8-auto.m3u8
+#EXTINF:-1 tvg-name="Al Kass Shoof 1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-kass-sport.png" group-title="AL-KASS SPORT",Al Kass Shoof 1
+https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/al-kass-shoof-1-auto.m3u8
+#EXTINF:-1 tvg-name="Al Kass Shoof 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-kass-sport.png" group-title="AL-KASS SPORT",Al Kass Shoof 2
+https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/al-kass-shoof-2-auto.m3u8
+#EXTINF:-1 tvg-name="Al Iraqia Sport" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-iraqia-sport-06000-b.png" group-title="ALL SPORTS",Al Iraqia Sport
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=660405&extension=m3u8
+#EXTINF:-1 tvg-name="Arryadia" tvg-logo="https://amirtv.surge.sh/img/v7/channels/arryadia-06001.png" group-title="ALL SPORTS",Arryadia
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=368694&extension=m3u8
+#EXTINF:-1 tvg-name="Bahrain Sports 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/arabic-sport-bahrain.png" group-title="ALL SPORTS",Bahrain Sports 2
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=2074230&extension=m3u8
+#EXTINF:-1 tvg-name="A Spor SD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/all-sports-aspor.png" group-title="ALL SPORTS",A Spor SD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=702&extension=m3u8
+#EXTINF:-1 tvg-name="Claro Sports" tvg-logo="https://amirtv.surge.sh/img/v7/channels/claro-sports-06008.png" group-title="ALL SPORTS",Claro Sports
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=1091867&extension=m3u8
+#EXTINF:-1 tvg-name="DD Sports" tvg-logo="https://amirtv.surge.sh/img/v7/channels/dd-sports-06010-b.png" group-title="ALL SPORTS",DD Sports
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=373043&extension=m3u8
+#EXTINF:-1 tvg-name="FIFA+" tvg-logo="https://amirtv.surge.sh/img/v7/channels/fifa-06011-b.png" group-title="ALL SPORTS",FIFA+
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=2455381&extension=m3u8
+#EXTINF:-1 tvg-name="F1 Channel" tvg-logo="https://amirtv.surge.sh/img/v7/channels/f1-channel-06015.png" group-title="ALL SPORTS",F1 Channel
+https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/f1-channel-auto.m3u8
+#EXTINF:-1 tvg-name="Eleven Sports 1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/eleven-sports-1-06017-b.png" group-title="ALL SPORTS",Eleven Sports 1
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=1729221&extension=m3u8
+#EXTINF:-1 tvg-name="Eleven Sports 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/eleven-sports-2-06018-b.png" group-title="ALL SPORTS",Eleven Sports 2
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=1729224&extension=m3u8
+#EXTINF:-1 tvg-name="Eleven Sports 3" tvg-logo="https://amirtv.surge.sh/img/v7/channels/eleven-sports-3-06019-b.png" group-title="ALL SPORTS",Eleven Sports 3
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=1729227&extension=m3u8
+#EXTINF:-1 tvg-name="Eleven Sports 4" tvg-logo="https://amirtv.surge.sh/img/v7/channels/eleven-sports-4-06020-b.png" group-title="ALL SPORTS",Eleven Sports 4
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=1729230&extension=m3u8
+#EXTINF:-1 tvg-name="WWE" tvg-logo="https://amirtv.surge.sh/img/v7/channels/wwe-07000.png" group-title="WWE",WWE
+https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/wwe-auto.m3u8
+#EXTINF:-1 tvg-name="UFC" tvg-logo="https://amirtv.surge.sh/img/v7/channels/ufc-07001.png" group-title="WWE",UFC
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=1312807&extension=m3u8
+#EXTINF:-1 tvg-name="ABU DHABI SPORTS 1 FHD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/abu-dhabi-sports-1-fhd-08000.png" group-title="STARZPLAY",ABU DHABI SPORTS 1 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=660653&extension=m3u8
+#EXTINF:-1 tvg-name="ABU DHABI SPORTS 1 HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/abu-dhabi-sports-1-hd-08001.png" group-title="STARZPLAY",ABU DHABI SPORTS 1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=660653&extension=m3u8
+#EXTINF:-1 tvg-name="ABU DHABI SPORTS 1 PREMIUM FHD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/abu-dhabi-sports-1-premium-fhd-08002.png" group-title="STARZPLAY",ABU DHABI SPORTS 1 PREMIUM FHD
+https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/abu-dhabi-sports-1-premium-fhd-auto.m3u8
+#EXTINF:-1 tvg-name="ABU DHABI SPORTS 2 FHD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/abu-dhabi-sports-2-fhd-08003.png" group-title="STARZPLAY",ABU DHABI SPORTS 2 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=660654&extension=m3u8
+#EXTINF:-1 tvg-name="ABU DHABI SPORTS 2 HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/abu-dhabi-sports-2-hd-08004.png" group-title="STARZPLAY",ABU DHABI SPORTS 2 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=660654&extension=m3u8
+#EXTINF:-1 tvg-name="ABU DHABI SPORTS 2 PREMIUM FHD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/abu-dhabi-sports-2-premium-fhd-08005.png" group-title="STARZPLAY",ABU DHABI SPORTS 2 PREMIUM FHD
+https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/abu-dhabi-sports-2-premium-fhd-auto.m3u8
+#EXTINF:-1 tvg-name="ABU DHABI SPORTS 2 PREMIUM HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/abu-dhabi-sports-2-premium-hd-08006.png" group-title="STARZPLAY",ABU DHABI SPORTS 2 PREMIUM HD
+https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/abu-dhabi-sports-2-premium-hd-auto.m3u8
+#EXTINF:-1 tvg-name="ABU DHABI SPORTS 2+" tvg-logo="https://amirtv.surge.sh/img/v7/channels/abu-dhabi-sports-2-08007-b.png" group-title="STARZPLAY",ABU DHABI SPORTS 2+
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=660654&extension=m3u8
+#EXTINF:-1 tvg-name="AD Sports Asia 1 FHD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/ad-sports-asia-1-fhd-08013.png" group-title="STARZPLAY",AD Sports Asia 1 FHD
+http://1.sharkpro.ink:80/live/7561512170/5952254616/842701.m3u8
+#EXTINF:-1 tvg-name="AD Sports Asia 1 HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/ad-sports-asia-1-hd-08014.png" group-title="STARZPLAY",AD Sports Asia 1 HD
+http://1.sharkpro.ink:80/live/7561512170/5952254616/842701.m3u8
+#EXTINF:-1 tvg-name="AD Sports Asia 2 FHD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/ad-sports-asia-2-fhd-08015.png" group-title="STARZPLAY",AD Sports Asia 2 FHD
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=712425&extension=m3u8
+#EXTINF:-1 tvg-name="AD Sports Asia 2 HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/ad-sports-asia-2-hd-08016.png" group-title="STARZPLAY",AD Sports Asia 2 HD
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=712425&extension=m3u8
+#EXTINF:-1 tvg-name="AD SPORTS Premium 1 HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/ad-sports-premium-1-hd-08017.png" group-title="STARZPLAY",AD SPORTS Premium 1 HD
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660656&extension=m3u8
+#EXTINF:-1 tvg-name="Thmanyah 1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/thmanyah-1-09000.png" group-title="THAMANIA SPORT",Thmanyah 1
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=1264554&extension=m3u8
+#EXTINF:-1 tvg-name="Thmanyah 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/thmanyah-2-09001.png" group-title="THAMANIA SPORT",Thmanyah 2
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=1264555&extension=m3u8
+#EXTINF:-1 tvg-name="Thmanyah Minasa 1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/thmanyah-minasa-1-09003.png" group-title="THAMANIA SPORT",Thmanyah Minasa 1
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=1264556&extension=m3u8
+#EXTINF:-1 tvg-name="Thmanyah Minasa 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/thmanyah-minasa-2-09004.png" group-title="THAMANIA SPORT",Thmanyah Minasa 2
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=1264557&extension=m3u8
+#EXTINF:-1 tvg-name="Thmanyah Minasa 3" tvg-logo="https://amirtv.surge.sh/img/v7/channels/thmanyah-minasa-3-09005.png" group-title="THAMANIA SPORT",Thmanyah Minasa 3
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=1303871&extension=m3u8
+#EXTINF:-1 tvg-name="TOD UNA HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/tod-una-hd-10000.png" group-title="TOD",TOD UNA HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=672285&extension=m3u8
+#EXTINF:-1 tvg-name="TOD DOS HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/tod-dos-hd-10001.png" group-title="TOD",TOD DOS HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=672284&extension=m3u8
+#EXTINF:-1 tvg-name="TOD TRES HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/tod-tres-hd-10002.png" group-title="TOD",TOD TRES HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=672283&extension=m3u8
+#EXTINF:-1 tvg-name="TOD CUATRO HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/tod-cuatro-hd-10003.png" group-title="TOD",TOD CUATRO HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=672282&extension=m3u8
+#EXTINF:-1 tvg-name="TOD CINCO HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/tod-cinco-hd-10004.png" group-title="TOD",TOD CINCO HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=672281&extension=m3u8
+#EXTINF:-1 tvg-name="TOD SEIS HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/tod-seis-hd-10005.png" group-title="TOD",TOD SEIS HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=672280&extension=m3u8
+#EXTINF:-1 tvg-name="TOD SIETE HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/tod-siete-hd-10006.png" group-title="TOD",TOD SIETE HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=672279&extension=m3u8
+#EXTINF:-1 tvg-name="TOD OCHO HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/tod-ocho-hd-10007.png" group-title="TOD",TOD OCHO HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=672278&extension=m3u8
+#EXTINF:-1 tvg-name="TOD NUEVE HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/tod-nueve-hd-10008.png" group-title="TOD",TOD NUEVE HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=672277&extension=m3u8
+#EXTINF:-1 tvg-name="TOD DIEZ HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/tod-diez-hd-10009.png" group-title="TOD",TOD DIEZ HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=672276&extension=m3u8
+#EXTINF:-1 tvg-name="TOD ONCE HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/tod-once-hd-10010.png" group-title="TOD",TOD ONCE HD
+http://1.sharkpro.ink:80/live/7561512170/5952254616/654533.m3u8
+#EXTINF:-1 tvg-name="TOD DOCE HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/tod-doce-hd-10011.png" group-title="TOD",TOD DOCE HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=672274&extension=m3u8
+#EXTINF:-1 tvg-name="TOD TRECE HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/tod-trece-hd-10012.png" group-title="TOD",TOD TRECE HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=672273&extension=m3u8
+#EXTINF:-1 tvg-name="TOD CATORCE HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/tod-catorce-hd-10013.png" group-title="TOD",TOD CATORCE HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=672272&extension=m3u8
+#EXTINF:-1 tvg-name="TOD QUINCE HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/tod-quince-hd-10014.png" group-title="TOD",TOD QUINCE HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=672271&extension=m3u8
+#EXTINF:-1 tvg-name="TOD DIECISÉIS HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/tod-dieciseis-hd-10015.png" group-title="TOD",TOD DIECISÉIS HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=672270&extension=m3u8
+#EXTINF:-1 tvg-name="TOD DIECISIETE HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/tod-diecisiete-hd-10016.png" group-title="TOD",TOD DIECISIETE HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=672269&extension=m3u8
+#EXTINF:-1 tvg-name="TOD DIECIOCHO HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/tod-dieciocho-hd-10017.png" group-title="TOD",TOD DIECIOCHO HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=672268&extension=m3u8
+#EXTINF:-1 tvg-name="BeIN Movies HD1 (Premiere)" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-media-movies.png" group-title="BEIN MEDIA",BeIN Movies HD1 (Premiere)
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=369003&extension=m3u8
+#EXTINF:-1 tvg-name="BeIN Movies HD2 (Action)" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-media-movies.png" group-title="BEIN MEDIA",BeIN Movies HD2 (Action)
+http://1.sharkpro.ink:80/live/7561512170/5952254616/35030.m3u8
+#EXTINF:-1 tvg-name="BeIN Movies HD3 (Drama)" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-media-movies.png" group-title="BEIN MEDIA",BeIN Movies HD3 (Drama)
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=369001&extension=m3u8
+#EXTINF:-1 tvg-name="BeIN Movies HD4 (Family)" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-media-movies.png" group-title="BEIN MEDIA",BeIN Movies HD4 (Family)
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=369000&extension=m3u8
+#EXTINF:-1 tvg-name="BeIN Drama HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-media-drama.png" group-title="BEIN MEDIA",BeIN Drama HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=368997&extension=m3u8
+#EXTINF:-1 tvg-name="BeIN Series HD 1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-media-series-1.png" group-title="BEIN MEDIA",BeIN Series HD 1
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=368999&extension=m3u8
+#EXTINF:-1 tvg-name="BeIN Series HD 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-media-series-2.png" group-title="BEIN MEDIA",BeIN Series HD 2
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=368998&extension=m3u8
+#EXTINF:-1 tvg-name="BeIN AD Nat Geo HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-media-ad-nat-geo.png" group-title="BEIN MEDIA",BeIN AD Nat Geo HD
+http://1.sharkpro.ink:80/live/7561512170/5952254616/595709.m3u8
+#EXTINF:-1 tvg-name="BeIN Nat Geographic HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-media-nat-geographic.png" group-title="BEIN MEDIA",BeIN Nat Geographic HD
+http://1.sharkpro.ink:80/live/7561512170/5952254616/595705.m3u8
+#EXTINF:-1 tvg-name="BeIN Nat Geo Wild HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-media-nat-geo-wild.png" group-title="BEIN MEDIA",BeIN Nat Geo Wild HD
+http://1.sharkpro.ink:80/live/7561512170/5952254616/595706.m3u8
+#EXTINF:-1 tvg-name="BeIN Discovery Family HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-media-discovery-family.png" group-title="BEIN MEDIA",BeIN Discovery Family HD
+http://1.sharkpro.ink:80/live/7561512170/5952254616/56201.m3u8
+#EXTINF:-1 tvg-name="BeIN BBC EARTH HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-media-bbc-earth.png" group-title="BEIN MEDIA",BeIN BBC EARTH HD
+http://1.sharkpro.ink:80/live/7561512170/5952254616/196053.m3u8
+#EXTINF:-1 tvg-name="BeIN Fatafeat HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-media-fatafeat.png" group-title="BEIN MEDIA",BeIN Fatafeat HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=368995&extension=m3u8
+#EXTINF:-1 tvg-name="BeIN FOOD NETWORK HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-media-food-network.png" group-title="BEIN MEDIA",BeIN FOOD NETWORK HD
+http://1.sharkpro.ink:80/live/7561512170/5952254616/84845.m3u8
+#EXTINF:-1 tvg-name="BeIN FOX MOVIES ACTION HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-media-fox-action-movies.png" group-title="BEIN MEDIA",BeIN FOX MOVIES ACTION HD
+http://1.sharkpro.ink:80/live/7561512170/5952254616/196050.m3u8
+#EXTINF:-1 tvg-name="BeIN Gourmet HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-media-gourmet.png" group-title="BEIN MEDIA",BeIN Gourmet HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=368996&extension=m3u8
+#EXTINF:-1 tvg-name="BeiN HGTV (HD)" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-media-hgtv.png" group-title="BEIN MEDIA",BeiN HGTV (HD)
+http://1.sharkpro.ink:80/live/7561512170/5952254616/91888.m3u8
+#EXTINF:-1 tvg-name="BeIN JEEM HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-media-jeem.png" group-title="BEIN MEDIA",BeIN JEEM HD
+http://1.sharkpro.ink:80/live/7561512170/5952254616/35023.m3u8
+#EXTINF:-1 tvg-name="BeIN Baraem HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-media-baraem.png" group-title="BEIN MEDIA",BeIN Baraem HD
+http://1.sharkpro.ink:80/live/7561512170/5952254616/35025.m3u8
+#EXTINF:-1 tvg-name="BEIN OD 1 MOVIES" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-media-od.png" group-title="BEIN MEDIA",BEIN OD 1 MOVIES
+http://1.sharkpro.ink:80/live/7561512170/5952254616/785556.m3u8
+#EXTINF:-1 tvg-name="BEIN OD 2 MOVIES" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-media-od.png" group-title="BEIN MEDIA",BEIN OD 2 MOVIES
+http://1.sharkpro.ink:80/live/7561512170/5952254616/785555.m3u8
+#EXTINF:-1 tvg-name="BEIN OD 3 MOVIES" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-media-od.png" group-title="BEIN MEDIA",BEIN OD 3 MOVIES
+http://1.sharkpro.ink:80/live/7561512170/5952254616/785554.m3u8
+#EXTINF:-1 tvg-name="BEIN OD 6 MOVIES" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-media-od.png" group-title="BEIN MEDIA",BEIN OD 6 MOVIES
+http://1.sharkpro.ink:80/live/7561512170/5952254616/785551.m3u8
+#EXTINF:-1 tvg-name="BEIN OD 7 MOVIES" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-media-od.png" group-title="BEIN MEDIA",BEIN OD 7 MOVIES
+http://1.sharkpro.ink:80/live/7561512170/5952254616/785550.m3u8
+#EXTINF:-1 tvg-name="BEIN OD 8 MOVIES" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-media-od.png" group-title="BEIN MEDIA",BEIN OD 8 MOVIES
+http://1.sharkpro.ink:80/live/7561512170/5952254616/785549.m3u8
+#EXTINF:-1 tvg-name="MixONE" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mixone-13000-b.png" group-title="MAX VIP",MixONE
+https://ml-pull-hwc.myco.io/MixONE/hls/index.m3u8
+#EXTINF:-1 tvg-name="MixBelAraby" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mixbelaraby-13001-b.png" group-title="MAX VIP",MixBelAraby
+https://ml-pull-hwc.myco.io/MixBelAraby/hls/index.m3u8
+#EXTINF:-1 tvg-name="MixTV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mixtv-13002-b.png" group-title="MAX VIP",MixTV
+https://ml-pull-hwc.myco.io/MixTV/hls/index.m3u8
+#EXTINF:-1 tvg-name="MBC 1 EGYPT" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-1-egypt-14000-b.png" group-title="MBC",MBC 1 EGYPT
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-na/eec141533c90dd34722c503a296dd0d8/index.m3u8
+#EXTINF:-1 tvg-name="MBC 1 USA" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-1-usa-14001-b.png" group-title="MBC",MBC 1 USA
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-usa/fdac3a4fc0473f1f56e07ec1d63a4b7b/index.m3u8
+#EXTINF:-1 tvg-name="MBC 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-2-14002.png" group-title="MBC",MBC 2
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=368888&extension=m3u8
+#EXTINF:-1 tvg-name="MBC 3" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-3-14003.png" group-title="MBC",MBC 3
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8
+#EXTINF:-1 tvg-name="MBC 4" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-4-14004.png" group-title="MBC",MBC 4
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8?aws.manifestfilter=video_height:144-720;video_codec:H264&video_height=144-720&video_codec=H264
+#EXTINF:-1 tvg-name="MBC 5" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-5-14005.png" group-title="MBC",MBC 5
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8
+#EXTINF:-1 tvg-name="MBC MAX" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-max-14006.png" group-title="MBC",MBC MAX
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-max/b628d2bbaee0431a17859963edf2975f/index.mpd
+#EXTINF:-1 tvg-name="MBC ACTION" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-action-14007.png" group-title="MBC",MBC ACTION
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=368893&extension=m3u8
+#EXTINF:-1 tvg-name="MBC MASR" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-masr-14008.png" group-title="MBC",MBC MASR
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d47245db6cdbb1575/index.m3u8
+#EXTINF:-1 tvg-name="MBC MASR 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-masr-2-14009.png" group-title="MBC",MBC MASR 2
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8
+#EXTINF:-1 tvg-name="MBC MASR DRAMA" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-masr-drama-14010.png" group-title="MBC",MBC MASR DRAMA
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8
+#EXTINF:-1 tvg-name="MBC DRAMA" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-drama-14011.png" group-title="MBC",MBC DRAMA
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama/2c28a458e2f3253e678b07ac7d13fe71/index.m3u8?aws.manifestfilter=video_height:144-720;video_codec:H264&video_height=144-720&video_codec=H264
+#EXTINF:-1 tvg-name="MBC+ DRAMA" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-drama-14012-b.png" group-title="MBC",MBC+ DRAMA
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama-usa/ea2f5db904aff224b7066e59c7f585a2/index.m3u8
+#EXTINF:-1 tvg-name="MBC+ VARIETY" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-variety-14013.png" group-title="MBC",MBC+ VARIETY
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=368890&extension=m3u8
+#EXTINF:-1 tvg-name="MBC BOLLYWOOD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-bollywood-14014.png" group-title="MBC",MBC BOLLYWOOD
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8
+#EXTINF:-1 tvg-name="MBC IRAQ" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-iraq-14015-b.png" group-title="MBC",MBC IRAQ
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-iraq/e38c44b1b43474e1c39cb5b90203691e/index.m3u8
+#EXTINF:-1 tvg-name="MBC PERSIA" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-persia-14016-b.png" group-title="MBC",MBC PERSIA
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8
+#EXTINF:-1 tvg-name="MBC 1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-1-15000.png" group-title="MBC PLUS",MBC 1
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=368901&extension=m3u8
+#EXTINF:-1 tvg-name="MBC 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-2-15001.png" group-title="MBC PLUS",MBC 2
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=368900&extension=m3u8
+#EXTINF:-1 tvg-name="MBC 3" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-3-15002.png" group-title="MBC PLUS",MBC 3
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=368899&extension=m3u8
+#EXTINF:-1 tvg-name="MBC 4" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-4-15003.png" group-title="MBC PLUS",MBC 4
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=368898&extension=m3u8
+#EXTINF:-1 tvg-name="MBC 5" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-5-15004.png" group-title="MBC PLUS",MBC 5
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=368897&extension=m3u8
+#EXTINF:-1 tvg-name="MBC MAX" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-max-15005.png" group-title="MBC PLUS",MBC MAX
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=368894&extension=m3u8
+#EXTINF:-1 tvg-name="MBC ACTION" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-action-15006.png" group-title="MBC PLUS",MBC ACTION
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=368893&extension=m3u8
+#EXTINF:-1 tvg-name="MBC BOLLYWOOD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-bollywood-15007.png" group-title="MBC PLUS",MBC BOLLYWOOD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=368892&extension=m3u8
+#EXTINF:-1 tvg-name="MBC DRAMA" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-drama-15008.png" group-title="MBC PLUS",MBC DRAMA
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=368896&extension=m3u8
+#EXTINF:-1 tvg-name="MBC DRAMA PLUS" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-drama-plus-15009.png" group-title="MBC PLUS",MBC DRAMA PLUS
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=368896&extension=m3u8
+#EXTINF:-1 tvg-name="MBC MASR" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-masr-15010.png" group-title="MBC PLUS",MBC MASR
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=368882&extension=m3u8
+#EXTINF:-1 tvg-name="MBC MASR 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-masr-2-15011.png" group-title="MBC PLUS",MBC MASR 2
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=368881&extension=m3u8
+#EXTINF:-1 tvg-name="MBC IRAQ" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-iraq-15012-b.png" group-title="MBC PLUS",MBC IRAQ
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=794737&extension=m3u8
+#EXTINF:-1 tvg-name="MBC VARIETY+" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-variety-15013-b.png" group-title="MBC PLUS",MBC VARIETY+
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=368890&extension=m3u8
+#EXTINF:-1 tvg-name="MBC FM" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-fm-15014.png" group-title="MBC PLUS",MBC FM
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=794729&extension=m3u8
+#EXTINF:-1 tvg-name="MBC PERSIA" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-persia-15015-b.png" group-title="MBC PLUS",MBC PERSIA
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=794730&extension=m3u8
+#EXTINF:-1 tvg-name="WANASAH" tvg-logo="https://amirtv.surge.sh/img/v7/channels/wanasah-15016-b.png" group-title="MBC PLUS",WANASAH
+http://1.sharkpro.ink:80/live/7561512170/5952254616/655320.m3u8
+#EXTINF:-1 tvg-name="MBC ELIFE" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-elife-15018.png" group-title="MBC PLUS",MBC ELIFE
+http://1.sharkpro.ink:80/live/7561512170/5952254616/655323.m3u8
+#EXTINF:-1 tvg-name="ASHARQ DOCUMENTARY" tvg-logo="https://amirtv.surge.sh/img/v7/channels/asharq-documentary-15019.png" group-title="MBC PLUS",ASHARQ DOCUMENTARY
+http://1.sharkpro.ink:80/live/7561512170/5952254616/655315.m3u8
+#EXTINF:-1 tvg-name="HORSE" tvg-logo="https://amirtv.surge.sh/img/v7/channels/horse-15020.png" group-title="MBC PLUS",HORSE
+http://1.sharkpro.ink:80/live/7561512170/5952254616/323684.m3u8
+#EXTINF:-1 tvg-name="INSIGHT TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/insight-tv-15021.png" group-title="MBC PLUS",INSIGHT TV
+http://1.sharkpro.ink:80/live/7561512170/5952254616/323685.m3u8
+#EXTINF:-1 tvg-name="STEREO" tvg-logo="https://amirtv.surge.sh/img/v7/channels/stereo-15023-b.png" group-title="MBC PLUS",STEREO
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=1098600&extension=m3u8
+#EXTINF:-1 tvg-name="STEREO 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/stereo-2-15024-b.png" group-title="MBC PLUS",STEREO 2
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=1098600&extension=m3u8
+#EXTINF:-1 tvg-name="ZOOMOO" tvg-logo="https://amirtv.surge.sh/img/v7/channels/zoomoo-15025-b.png" group-title="MBC PLUS",ZOOMOO
+http://1.sharkpro.ink:80/live/7561512170/5952254616/323681.m3u8
+#EXTINF:-1 tvg-name="ROTANA KIDS FHD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/rotana-kids-fhd-15030.png" group-title="MBC PLUS",ROTANA KIDS FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=368929&extension=m3u8
+#EXTINF:-1 tvg-name="FIGHT BOX FHD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/fight-box-15036-b.png" group-title="MBC PLUS",FIGHT BOX FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=1082&extension=m3u8
+#EXTINF:-1 tvg-name="LBC INTERNATIONAL FHD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/lbc-international-15037-b.png" group-title="MBC PLUS",LBC INTERNATIONAL FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=660515&extension=m3u8
+#EXTINF:-1 tvg-name="ROTANA KIDS HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/rotana-kids-hd-15040.png" group-title="MBC PLUS",ROTANA KIDS HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=368929&extension=m3u8
+#EXTINF:-1 tvg-name="CARTOON NETWORK ARB HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/cartoon-network-arb-15042-b.png" group-title="MBC PLUS",CARTOON NETWORK ARB HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=661055&extension=m3u8
+#EXTINF:-1 tvg-name="SPACETOON HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/spacetoon-hd-15043.png" group-title="MBC PLUS",SPACETOON HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=661058&extension=m3u8
+#EXTINF:-1 tvg-name="FIGHT BOX HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/fight-box-15046-b.png" group-title="MBC PLUS",FIGHT BOX HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=1082&extension=m3u8
+#EXTINF:-1 tvg-name="LBC INTERNATIONAL HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/lbc-international-15047-b.png" group-title="MBC PLUS",LBC INTERNATIONAL HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=660515&extension=m3u8
+#EXTINF:-1 tvg-name="Al Jazeera" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-jazeera-16000-b.png" group-title="NEWS",Al Jazeera
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=369178&extension=m3u8
+#EXTINF:-1 tvg-name="Al Jazeera English" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-jazeera-english-16001-b.png" group-title="NEWS",Al Jazeera English
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=369173&extension=m3u8
+#EXTINF:-1 tvg-name="Al Jazeera Mubasher" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-jazeera-mubasher-16002-b.png" group-title="NEWS",Al Jazeera Mubasher
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=369175&extension=m3u8
+#EXTINF:-1 tvg-name="Sky News Arabia" tvg-logo="https://amirtv.surge.sh/img/v7/channels/sky-news-arabia-16006-b.png" group-title="NEWS",Sky News Arabia
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=369154&extension=m3u8
+#EXTINF:-1 tvg-name="Asharq News" tvg-logo="https://amirtv.surge.sh/img/v7/channels/asharq-news-16007-b.png" group-title="NEWS",Asharq News
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=660691&extension=m3u8
+#EXTINF:-1 tvg-name="Al Mashhad" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-mashhad-16010-b.png" group-title="NEWS",Al Mashhad
+http://1.sharkpro.ink:80/live/7561512170/5952254616/678366.m3u8
+#EXTINF:-1 tvg-name="Al Ghad TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-ghad-tv-16011-b.png" group-title="NEWS",Al Ghad TV
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=660251&extension=m3u8
+#EXTINF:-1 tvg-name="Al-Manar" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-manar-16017.png" group-title="NEWS",Al-Manar
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=660505&extension=m3u8
+#EXTINF:-1 tvg-name="Al Masirah" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-masirah-16018-b.png" group-title="NEWS",Al Masirah
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=660789&extension=m3u8
+#EXTINF:-1 tvg-name="Kurdistan 24" tvg-logo="https://amirtv.surge.sh/img/v7/channels/kurdistan-24-16021-b.png" group-title="NEWS",Kurdistan 24
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=638672&extension=m3u8
+#EXTINF:-1 tvg-name="Rudaw TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/rudaw-tv-16022-b.png" group-title="NEWS",Rudaw TV
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=638739&extension=m3u8
+#EXTINF:-1 tvg-name="BBC Arabic" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bbc-arabic-16023.png" group-title="NEWS",BBC Arabic
+https://vs-cmaf-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/pc_hd_abr_v2.mpd
+#EXTINF:-1 tvg-name="BBC Persian" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bbc-persian-16024-b.png" group-title="NEWS",BBC Persian
+https://vs-cmaf-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_persian_tv/hevc_iptv_mse_v0.mpd
+#EXTINF:-1 tvg-name="DW Arabic" tvg-logo="https://amirtv.surge.sh/img/v7/channels/dw-arabic-16025.png" group-title="NEWS",DW Arabic
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=369145&extension=m3u8
+#EXTINF:-1 tvg-name="France 24 Arabic" tvg-logo="https://amirtv.surge.sh/img/v7/channels/france-24-arabic-16026-b.png" group-title="NEWS",France 24 Arabic
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=369139&extension=m3u8
+#EXTINF:-1 tvg-name="BBC News Africa" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bbc-news-africa-16030-b.png" group-title="NEWS",BBC News Africa
+https://vs-cmaf-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/hevc_iptv_mse_v0.mpd
+#EXTINF:-1 tvg-name="ABC News" tvg-logo="https://amirtv.surge.sh/img/v7/channels/abc-news-16031-b.png" group-title="NEWS",ABC News
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=662922&extension=m3u8
+#EXTINF:-1 tvg-name="NBC News NOW" tvg-logo="https://amirtv.surge.sh/img/v7/channels/nbc-news-now-16033-b.png" group-title="NEWS",NBC News NOW
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=823733&extension=m3u8
+#EXTINF:-1 tvg-name="Fox News Channel" tvg-logo="https://amirtv.surge.sh/img/v7/channels/fox-news-channel-16034.png" group-title="NEWS",Fox News Channel
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=987162&extension=m3u8
+#EXTINF:-1 tvg-name="France 24 English" tvg-logo="https://amirtv.surge.sh/img/v7/channels/france-24-english-16035-b.png" group-title="NEWS",France 24 English
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=369135&extension=m3u8
+#EXTINF:-1 tvg-name="DW English" tvg-logo="https://amirtv.surge.sh/img/v7/channels/dw-english-16036-b.png" group-title="NEWS",DW English
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=369143&extension=m3u8
+#EXTINF:-1 tvg-name="DW English" tvg-logo="https://amirtv.surge.sh/img/v7/channels/dw-english-16036-b.png" group-title="NEWS",DW English
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=2484564&extension=m3u8
+#EXTINF:-1 tvg-name="RT" tvg-logo="https://amirtv.surge.sh/img/v7/channels/rt-16038-b.png" group-title="NEWS",RT
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=1031882&extension=m3u8
+#EXTINF:-1 tvg-name="TRT World" tvg-logo="https://amirtv.surge.sh/img/v7/channels/trt-world-16040-b.png" group-title="NEWS",TRT World
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=941858&extension=m3u8
+#EXTINF:-1 tvg-name="TRT Arabi" tvg-logo="https://amirtv.surge.sh/img/v7/channels/trt-arabi-16041-b.png" group-title="NEWS",TRT Arabi
+https://tv-trtarabi.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-name="CGTN" tvg-logo="https://amirtv.surge.sh/img/v7/channels/cgtn-16042-b.png" group-title="NEWS",CGTN
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=941933&extension=m3u8
+#EXTINF:-1 tvg-name="NHK World-Japan" tvg-logo="https://amirtv.surge.sh/img/v7/channels/nhk-world-japan-16043-b.png" group-title="NEWS",NHK World-Japan
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=959314&extension=m3u8
+#EXTINF:-1 tvg-name="India Today" tvg-logo="https://amirtv.surge.sh/img/v7/channels/india-today-16045-b.png" group-title="NEWS",India Today
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=372934&extension=m3u8
+#EXTINF:-1 tvg-name="Aaj Tak HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/aaj-tak-hd-16046.png" group-title="NEWS",Aaj Tak HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=373063&extension=m3u8
+#EXTINF:-1 tvg-name="Africa 24" tvg-logo="https://amirtv.surge.sh/img/v7/channels/africa-24-16047-b.png" group-title="NEWS",Africa 24
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=459933&extension=m3u8
+#EXTINF:-1 tvg-name="CNN" tvg-logo="https://amirtv.surge.sh/img/v7/channels/cnn-16049-b.png" group-title="NEWS",CNN
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=959299&extension=m3u8
+#EXTINF:-1 tvg-name="Newsmax TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/newsmax-tv-16050.png" group-title="NEWS",Newsmax TV
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=855333&extension=m3u8
+#EXTINF:-1 tvg-name="ABC News Live" tvg-logo="https://amirtv.surge.sh/img/v7/channels/abc-news-live-16052-b.png" group-title="NEWS",ABC News Live
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=986485&extension=m3u8
+#EXTINF:-1 tvg-name="A Haber" tvg-logo="https://amirtv.surge.sh/img/v7/channels/a-haber-16053-b.png" group-title="NEWS",A Haber
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=197252&extension=m3u8
+#EXTINF:-1 tvg-name="MBC 3 FHD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-3-fhd-18000.png" group-title="KIDS",MBC 3 FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=368899&extension=m3u8
+#EXTINF:-1 tvg-name="Baraem HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/baraem-hd-18001.png" group-title="KIDS",Baraem HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=661062&extension=m3u8
+#EXTINF:-1 tvg-name="JEEM HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/jeem-hd-18002.png" group-title="KIDS",JEEM HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=661063&extension=m3u8
+#EXTINF:-1 tvg-name="Toyor AlJanah Kids" tvg-logo="https://amirtv.surge.sh/img/v7/channels/toyor-aljanah-kids-18003.png" group-title="KIDS",Toyor AlJanah Kids
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=661057&extension=m3u8
+#EXTINF:-1 tvg-name="SpaceToon HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/spacetoon-hd-18004.png" group-title="KIDS",SpaceToon HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=661058&extension=m3u8
+#EXTINF:-1 tvg-name="Cartoon Network Arabia" tvg-logo="https://amirtv.surge.sh/img/v7/channels/cartoon-network-arabia-18008.png" group-title="KIDS",Cartoon Network Arabia
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=661055&extension=m3u8
+#EXTINF:-1 tvg-name="BEIN OD 1 KIDS" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-od-1-kids-18020-b.png" group-title="KIDS",BEIN OD 1 KIDS
+http://1.sharkpro.ink:80/live/7561512170/5952254616/785561.m3u8
+#EXTINF:-1 tvg-name="BEIN OD 2 KIDS" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-od-2-kids-18021-b.png" group-title="KIDS",BEIN OD 2 KIDS
+http://1.sharkpro.ink:80/live/7561512170/5952254616/785560.m3u8
+#EXTINF:-1 tvg-name="BEIN OD 3 KIDS" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bein-od-3-kids-18022-b.png" group-title="KIDS",BEIN OD 3 KIDS
+http://1.sharkpro.ink:80/live/7561512170/5952254616/785559.m3u8
+#EXTINF:-1 tvg-name="SOLO KIDS" tvg-logo="https://amirtv.surge.sh/img/v7/channels/solo-kids-18023.png" group-title="KIDS",SOLO KIDS
+http://1.sharkpro.ink:80/live/7561512170/5952254616/834411.m3u8
+#EXTINF:-1 tvg-name="SOLO DISNEY" tvg-logo="https://amirtv.surge.sh/img/v7/channels/solo-disney-18024.png" group-title="KIDS",SOLO DISNEY
+http://1.sharkpro.ink:80/live/7561512170/5952254616/834410.m3u8
+#EXTINF:-1 tvg-name="SOLO TMNT" tvg-logo="https://amirtv.surge.sh/img/v7/channels/solo-tmnt-18025.png" group-title="KIDS",SOLO TMNT
+http://1.sharkpro.ink:80/live/7561512170/5952254616/834409.m3u8
+#EXTINF:-1 tvg-name="OSN yahala" tvg-logo="https://amirtv.surge.sh/img/v7/channels/osn-yahala-20000-b.png" group-title="OSN MEDIA",OSN yahala
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=368962&extension=m3u8
+#EXTINF:-1 tvg-name="OSN yahala Bil Arabi" tvg-logo="https://amirtv.surge.sh/img/v7/channels/osn-yahala-bil-arabi-20001.png" group-title="OSN MEDIA",OSN yahala Bil Arabi
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=368938&extension=m3u8
+#EXTINF:-1 tvg-name="OSN Musalsalat 1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/osn-musalsalat-1-20002.png" group-title="OSN MEDIA",OSN Musalsalat 1
+http://1.sharkpro.ink:80/live/7561512170/5952254616/725869.m3u8
+#EXTINF:-1 tvg-name="OSN Musalsalat 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/osn-musalsalat-2-20003.png" group-title="OSN MEDIA",OSN Musalsalat 2
+http://1.sharkpro.ink:80/live/7561512170/5952254616/725868.m3u8
+#EXTINF:-1 tvg-name="OSN Art" tvg-logo="https://amirtv.surge.sh/img/v7/channels/osn-art-20004.png" group-title="OSN MEDIA",OSN Art
+http://1.sharkpro.ink:80/live/7561512170/5952254616/586567.m3u8
+#EXTINF:-1 tvg-name="OSN ART AFLAM 1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/osn-art-aflam-1-20005.png" group-title="OSN MEDIA",OSN ART AFLAM 1
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=368926&extension=m3u8
+#EXTINF:-1 tvg-name="OSN ART AFLAM2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/osn-art-aflam2-20006.png" group-title="OSN MEDIA",OSN ART AFLAM2
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=368925&extension=m3u8
+#EXTINF:-1 tvg-name="OSN ART Hekayat1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/osn-art-hekayat1-20007.png" group-title="OSN MEDIA",OSN ART Hekayat1
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=368924&extension=m3u8
+#EXTINF:-1 tvg-name="OSN ART Hekayat2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/osn-art-hekayat2-20008.png" group-title="OSN MEDIA",OSN ART Hekayat2
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=368923&extension=m3u8
+#EXTINF:-1 tvg-name="OSN ART CINEMA" tvg-logo="https://amirtv.surge.sh/img/v7/channels/osn-art-cinema-20009.png" group-title="OSN MEDIA",OSN ART CINEMA
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=368922&extension=m3u8
+#EXTINF:-1 tvg-name="OSN cinema 1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/osn-cinema-1-20010.png" group-title="OSN MEDIA",OSN cinema 1
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=368953&extension=m3u8
+#EXTINF:-1 tvg-name="OSN cinema 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/osn-cinema-2-20011.png" group-title="OSN MEDIA",OSN cinema 2
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=368952&extension=m3u8
+#EXTINF:-1 tvg-name="OSN Alyawm" tvg-logo="https://amirtv.surge.sh/img/v7/channels/osn-alyawm-20012.png" group-title="OSN MEDIA",OSN Alyawm
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=660314&extension=m3u8
+#EXTINF:-1 tvg-name="OSN C1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/osn-c1-20013.png" group-title="OSN MEDIA",OSN C1
+http://1.sharkpro.ink:80/live/7561512170/5952254616/725860.m3u8
+#EXTINF:-1 tvg-name="OSN MOVIES Premiere" tvg-logo="https://amirtv.surge.sh/img/v7/channels/osn-movies-premiere-20014.png" group-title="OSN MEDIA",OSN MOVIES Premiere
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=368966&extension=m3u8
+#EXTINF:-1 tvg-name="OSN MOVIES Hollywood" tvg-logo="https://amirtv.surge.sh/img/v7/channels/osn-movies-hollywood-20015.png" group-title="OSN MEDIA",OSN MOVIES Hollywood
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=368954&extension=m3u8
+#EXTINF:-1 tvg-name="OSN MOVIES ACTION" tvg-logo="https://amirtv.surge.sh/img/v7/channels/osn-movies-action-20016.png" group-title="OSN MEDIA",OSN MOVIES ACTION
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=368965&extension=m3u8
+#EXTINF:-1 tvg-name="OSN Movies Comedy" tvg-logo="https://amirtv.surge.sh/img/v7/channels/osn-movies-comedy-20017-b.png" group-title="OSN MEDIA",OSN Movies Comedy
+http://1.sharkpro.ink:80/live/7561512170/5952254616/725887.m3u8
+#EXTINF:-1 tvg-name="OSN Movies FAMILY" tvg-logo="https://amirtv.surge.sh/img/v7/channels/osn-movies-family-20018.png" group-title="OSN MEDIA",OSN Movies FAMILY
+http://1.sharkpro.ink:80/live/7561512170/5952254616/725893.m3u8
+#EXTINF:-1 tvg-name="OSN eCLUTCH Arabic" tvg-logo="https://amirtv.surge.sh/img/v7/channels/osn-eclutch-arabic-20019.png" group-title="OSN MEDIA",OSN eCLUTCH Arabic
+http://1.sharkpro.ink:80/live/7561512170/5952254616/725888.m3u8
+#EXTINF:-1 tvg-name="OSN MTV 00S" tvg-logo="https://amirtv.surge.sh/img/v7/channels/osn-mtv-00s-20020.png" group-title="OSN MEDIA",OSN MTV 00S
+http://1.sharkpro.ink:80/live/7561512170/5952254616/725859.m3u8
+#EXTINF:-1 tvg-name="OSN Bloomberg" tvg-logo="https://amirtv.surge.sh/img/v7/channels/osn-bloomberg-20021.png" group-title="OSN MEDIA",OSN Bloomberg
+http://1.sharkpro.ink:80/live/7561512170/5952254616/725861.m3u8
+#EXTINF:-1 tvg-name="OSN Cartoon Network" tvg-logo="https://amirtv.surge.sh/img/v7/channels/osn-cartoon-network-20022.png" group-title="OSN MEDIA",OSN Cartoon Network
+http://1.sharkpro.ink:80/live/7561512170/5952254616/725877.m3u8
+#EXTINF:-1 tvg-name="OSN TCM" tvg-logo="https://amirtv.surge.sh/img/v7/channels/osn-tcm-20023.png" group-title="OSN MEDIA",OSN TCM
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=895867&extension=m3u8
+#EXTINF:-1 tvg-name="OSN Crime" tvg-logo="https://amirtv.surge.sh/img/v7/channels/osn-crime-20024.png" group-title="OSN MEDIA",OSN Crime
+http://1.sharkpro.ink:80/live/7561512170/5952254616/725891.m3u8
+#EXTINF:-1 tvg-name="OSN Discovery HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/osn-discovery-hd-20025.png" group-title="OSN MEDIA",OSN Discovery HD
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=368946&extension=m3u8
+#EXTINF:-1 tvg-name="OSN Discovery ID" tvg-logo="https://amirtv.surge.sh/img/v7/channels/osn-discovery-id-20026.png" group-title="OSN MEDIA",OSN Discovery ID
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=3222&extension=m3u8
+#EXTINF:-1 tvg-name="OSN Travel" tvg-logo="https://amirtv.surge.sh/img/v7/channels/osn-travel-20027.png" group-title="OSN MEDIA",OSN Travel
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=1031947&extension=m3u8
+#EXTINF:-1 tvg-name="OSN Motorvision+" tvg-logo="https://amirtv.surge.sh/img/v7/channels/osn-motorvision-20028.png" group-title="OSN MEDIA",OSN Motorvision+
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=959452&extension=m3u8
+#EXTINF:-1 tvg-name="OSN FAN" tvg-logo="https://amirtv.surge.sh/img/v7/channels/osn-fan-20029.png" group-title="OSN MEDIA",OSN FAN
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=368959&extension=m3u8
+#EXTINF:-1 tvg-name="OSN FATAFEAT" tvg-logo="https://amirtv.surge.sh/img/v7/channels/osn-fatafeat-20030.png" group-title="OSN MEDIA",OSN FATAFEAT
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=368995&extension=m3u8
+#EXTINF:-1 tvg-name="OSN FOX NEWS" tvg-logo="https://amirtv.surge.sh/img/v7/channels/osn-fox-news-20031.png" group-title="OSN MEDIA",OSN FOX NEWS
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=907398&extension=m3u8
+#EXTINF:-1 tvg-name="OSN Ginx eSports" tvg-logo="https://amirtv.surge.sh/img/v7/channels/osn-ginx-esports-20032.png" group-title="OSN MEDIA",OSN Ginx eSports
+http://1.sharkpro.ink:80/live/7561512170/5952254616/725862.m3u8
+#EXTINF:-1 tvg-name="OSN Animal Planet HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/osn-animal-planet-hd-20033.png" group-title="OSN MEDIA",OSN Animal Planet HD
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=228644&extension=m3u8
+#EXTINF:-1 tvg-name="OSN HG" tvg-logo="https://amirtv.surge.sh/img/v7/channels/osn-hg-20034.png" group-title="OSN MEDIA",OSN HG
+http://1.sharkpro.ink:80/live/7561512170/5952254616/725874.m3u8
+#EXTINF:-1 tvg-name="OSN Cartoonito" tvg-logo="https://amirtv.surge.sh/img/v7/channels/osn-cartoonito-20035.png" group-title="OSN MEDIA",OSN Cartoonito
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=960048&extension=m3u8
+#EXTINF:-1 tvg-name="OSN Discovery Family HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/osn-discovery-family-hd-20036.png" group-title="OSN MEDIA",OSN Discovery Family HD
+http://1.sharkpro.ink:80/live/7561512170/5952254616/725892.m3u8
+#EXTINF:-1 tvg-name="OSN Mezze" tvg-logo="https://amirtv.surge.sh/img/v7/channels/osn-mezze-20037.png" group-title="OSN MEDIA",OSN Mezze
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=368941&extension=m3u8
+#EXTINF:-1 tvg-name="OSN Moonbug Kids" tvg-logo="https://amirtv.surge.sh/img/v7/channels/osn-moonbug-kids-20038.png" group-title="OSN MEDIA",OSN Moonbug Kids
+http://1.sharkpro.ink:80/live/7561512170/5952254616/725880.m3u8
+#EXTINF:-1 tvg-name="OSN TURCODRAMA" tvg-logo="https://amirtv.surge.sh/img/v7/channels/osn-turcodrama-20039.png" group-title="OSN MEDIA",OSN TURCODRAMA
+http://1.sharkpro.ink:80/live/7561512170/5952254616/725858.m3u8
+#EXTINF:-1 tvg-name="OSN Nickelodeon" tvg-logo="https://amirtv.surge.sh/img/v7/channels/osn-nickelodeon-20040.png" group-title="OSN MEDIA",OSN Nickelodeon
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=368968&extension=m3u8
+#EXTINF:-1 tvg-name="OSN Nick Jr." tvg-logo="https://amirtv.surge.sh/img/v7/channels/osn-nick-jr-20041.png" group-title="OSN MEDIA",OSN Nick Jr.
+http://1.sharkpro.ink:80/live/7561512170/5952254616/725884.m3u8
+#EXTINF:-1 tvg-name="OSN Nicktoons" tvg-logo="https://amirtv.surge.sh/img/v7/channels/osn-nicktoons-20042.png" group-title="OSN MEDIA",OSN Nicktoons
+http://1.sharkpro.ink:80/live/7561512170/5952254616/725883.m3u8
+#EXTINF:-1 tvg-name="OSN Food Network HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/osn-food-network-hd-20043.png" group-title="OSN MEDIA",OSN Food Network HD
+http://1.sharkpro.ink:80/live/7561512170/5952254616/725886.m3u8
+#EXTINF:-1 tvg-name="OSN Safwah" tvg-logo="https://amirtv.surge.sh/img/v7/channels/osn-safwah-20044.png" group-title="OSN MEDIA",OSN Safwah
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=368958&extension=m3u8
+#EXTINF:-1 tvg-name="OSN Showcase" tvg-logo="https://amirtv.surge.sh/img/v7/channels/osn-showcase-20045.png" group-title="OSN MEDIA",OSN Showcase
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=368961&extension=m3u8
+#EXTINF:-1 tvg-name="OSN Showcase Classics" tvg-logo="https://amirtv.surge.sh/img/v7/channels/osn-showcase-classics-20046.png" group-title="OSN MEDIA",OSN Showcase Classics
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=368961&extension=m3u8
+#EXTINF:-1 tvg-name="OSN TFC" tvg-logo="https://amirtv.surge.sh/img/v7/channels/osn-tfc-20047.png" group-title="OSN MEDIA",OSN TFC
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=901280&extension=m3u8
+#EXTINF:-1 tvg-name="OSN TLC" tvg-logo="https://amirtv.surge.sh/img/v7/channels/osn-tlc-20048.png" group-title="OSN MEDIA",OSN TLC
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=368955&extension=m3u8
+#EXTINF:-1 tvg-name="ROTANA DRAMA FHD ²" tvg-logo="https://amirtv.surge.sh/img/v7/channels/rotana-drama-fhd-2-21001-b.png" group-title="ROTANA",ROTANA DRAMA FHD ²
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=368917&extension=m3u8
+#EXTINF:-1 tvg-name="ROTANA CINEMA FHD ◉" tvg-logo="https://amirtv.surge.sh/img/v7/channels/rotana-cinema-fhd-21002.png" group-title="ROTANA",ROTANA CINEMA FHD ◉
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=368915&extension=m3u8
+#EXTINF:-1 tvg-name="ROTANA CLASSIC FHD ◉" tvg-logo="https://amirtv.surge.sh/img/v7/channels/rotana-classic-fhd-21005.png" group-title="ROTANA",ROTANA CLASSIC FHD ◉
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=368912&extension=m3u8
+#EXTINF:-1 tvg-name="ROTANA COMEDY FHD ◉" tvg-logo="https://amirtv.surge.sh/img/v7/channels/rotana-comedy-fhd-21007.png" group-title="ROTANA",ROTANA COMEDY FHD ◉
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=368910&extension=m3u8
+#EXTINF:-1 tvg-name="ROTANA AFLAM FHD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/rotana-aflam-21008-b.png" group-title="ROTANA",ROTANA AFLAM FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=368918&extension=m3u8
+#EXTINF:-1 tvg-name="ROTANA MUSIC FHD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/rotana-music-fhd-21010.png" group-title="ROTANA",ROTANA MUSIC FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=368906&extension=m3u8
+#EXTINF:-1 tvg-name="ROTANA KIDS FHD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/rotana-kids-fhd-21011.png" group-title="ROTANA",ROTANA KIDS FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=368929&extension=m3u8
+#EXTINF:-1 tvg-name="ROTANA KHALIJIAH FHD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/rotana-khalijiah-21012-b.png" group-title="ROTANA",ROTANA KHALIJIAH FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=661078&extension=m3u8
+#EXTINF:-1 tvg-name="ROTANA CLIP FHD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/rotana-clip-fhd-21013.png" group-title="ROTANA",ROTANA CLIP FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=368905&extension=m3u8
+#EXTINF:-1 tvg-name="B4U AFLAM FHD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/b4u-aflam-fhd-21015.png" group-title="ROTANA",B4U AFLAM FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=368854&extension=m3u8
+#EXTINF:-1 tvg-name="ZEE ALWAN FHD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/zee-alwan-fhd-21016.png" group-title="ROTANA",ZEE ALWAN FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=368852&extension=m3u8
+#EXTINF:-1 tvg-name="ZEE AFLAM FHD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/zee-aflam-fhd-21017.png" group-title="ROTANA",ZEE AFLAM FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=368851&extension=m3u8
+#EXTINF:-1 tvg-name="Majestic Action" tvg-logo="https://amirtv.surge.sh/img/v7/channels/majestic-action-22000-b.png" group-title="MAJESTIC",Majestic Action
+https://blc2cr.linkip.org/live/90120_.m3u8?play=
+#EXTINF:-1 tvg-name="Majestic Aflam 1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/majestic-aflam-1-22001-b.png" group-title="MAJESTIC",Majestic Aflam 1
+https://blc2cr.linkip.org/live/90109_.m3u8?play=
+#EXTINF:-1 tvg-name="Majestic Aflam 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/majestic-aflam-2-22002-b.png" group-title="MAJESTIC",Majestic Aflam 2
+https://blc2cr.linkip.org/live/90110_.m3u8?play=
+#EXTINF:-1 tvg-name="Majestic Cinema" tvg-logo="https://amirtv.surge.sh/img/v7/channels/majestic-cinema-22003-b.png" group-title="MAJESTIC",Majestic Cinema
+https://blc2cr.linkip.org/live/90108_.m3u8?play=
+#EXTINF:-1 tvg-name="Majestic Classic" tvg-logo="https://amirtv.surge.sh/img/v7/channels/majestic-classic-22004-b.png" group-title="MAJESTIC",Majestic Classic
+https://blc2cr.linkip.org/live/90111_.m3u8?play=
+#EXTINF:-1 tvg-name="Majestic Crime" tvg-logo="https://amirtv.surge.sh/img/v7/channels/majestic-crime-22005-b.png" group-title="MAJESTIC",Majestic Crime
+https://blc2cr.linkip.org/live/90122_.m3u8?play=
+#EXTINF:-1 tvg-name="Majestic Fantasy" tvg-logo="https://amirtv.surge.sh/img/v7/channels/majestic-fantasy-22006-b.png" group-title="MAJESTIC",Majestic Fantasy
+https://blc2cr.linkip.org/live/90121_.m3u8?play=
+#EXTINF:-1 tvg-name="Majestic Hindi" tvg-logo="https://amirtv.surge.sh/img/v7/channels/majestic-hindi-22007-b.png" group-title="MAJESTIC",Majestic Hindi
+https://blc2cr.linkip.org/live/90114_.m3u8?play=
+#EXTINF:-1 tvg-name="Majestic Masrah" tvg-logo="https://amirtv.surge.sh/img/v7/channels/majestic-masrah-22008-b.png" group-title="MAJESTIC",Majestic Masrah
+https://blc2cr.linkip.org/live/90113_.m3u8?play=
+#EXTINF:-1 tvg-name="Majestic Zaman" tvg-logo="https://amirtv.surge.sh/img/v7/channels/majestic-zaman-22009-b.png" group-title="MAJESTIC",Majestic Zaman
+https://blc2cr.linkip.org/live/90112_.m3u8?play=
+#EXTINF:-1 tvg-name="Netflix Action" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-action-23000.png" group-title="NETFLIX",Netflix Action
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=1653148&extension=m3u8
+#EXTINF:-1 tvg-name="Netflix Action +" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-action-23001.png" group-title="NETFLIX",Netflix Action +
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=1653148&extension=m3u8
+#EXTINF:-1 tvg-name="Netflix Action 1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-action-1-23002.png" group-title="NETFLIX",Netflix Action 1
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=1653129&extension=m3u8
+#EXTINF:-1 tvg-name="NETFLIX ACTION 10" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-action-10-23003.png" group-title="NETFLIX",NETFLIX ACTION 10
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=1653148&extension=m3u8
+#EXTINF:-1 tvg-name="NETFLIX ACTION 11" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-action-11-23004.png" group-title="NETFLIX",NETFLIX ACTION 11
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=1653148&extension=m3u8
+#EXTINF:-1 tvg-name="NETFLIX ACTION 12" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-action-12-23005.png" group-title="NETFLIX",NETFLIX ACTION 12
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=1653148&extension=m3u8
+#EXTINF:-1 tvg-name="NETFLIX ACTION 13" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-action-13-23006.png" group-title="NETFLIX",NETFLIX ACTION 13
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=1653148&extension=m3u8
+#EXTINF:-1 tvg-name="NETFLIX ACTION 14" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-action-14-23007.png" group-title="NETFLIX",NETFLIX ACTION 14
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=1653148&extension=m3u8
+#EXTINF:-1 tvg-name="Netflix Action 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-action-2-23008.png" group-title="NETFLIX",Netflix Action 2
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=1653130&extension=m3u8
+#EXTINF:-1 tvg-name="Netflix Action 3" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-action-3-23009.png" group-title="NETFLIX",Netflix Action 3
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=1653148&extension=m3u8
+#EXTINF:-1 tvg-name="Netflix Action 4" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-action-4-23010.png" group-title="NETFLIX",Netflix Action 4
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=1653148&extension=m3u8
+#EXTINF:-1 tvg-name="Netflix Action 5" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-action-5-23011.png" group-title="NETFLIX",Netflix Action 5
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=1653148&extension=m3u8
+#EXTINF:-1 tvg-name="Netflix Action 6" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-action-6-23012.png" group-title="NETFLIX",Netflix Action 6
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=1653148&extension=m3u8
+#EXTINF:-1 tvg-name="NETFLIX ACTION 7" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-action-7-23013.png" group-title="NETFLIX",NETFLIX ACTION 7
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=1653148&extension=m3u8
+#EXTINF:-1 tvg-name="NETFLIX ACTION 8" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-action-8-23014.png" group-title="NETFLIX",NETFLIX ACTION 8
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=1653148&extension=m3u8
+#EXTINF:-1 tvg-name="NETFLIX ACTION 9" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-action-9-23015.png" group-title="NETFLIX",NETFLIX ACTION 9
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=1653148&extension=m3u8
+#EXTINF:-1 tvg-name="Netflix Action Top" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-action-top-23016.png" group-title="NETFLIX",Netflix Action Top
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=672112&extension=m3u8
+#EXTINF:-1 tvg-name="NETFLIX ANIME 1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-anime-1-23017.png" group-title="NETFLIX",NETFLIX ANIME 1
+http://1.sharkpro.ink:80/live/7561512170/5952254616/488002.m3u8
+#EXTINF:-1 tvg-name="NETFLIX ANIME 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-anime-2-23018.png" group-title="NETFLIX",NETFLIX ANIME 2
+http://1.sharkpro.ink:80/live/7561512170/5952254616/488001.m3u8
+#EXTINF:-1 tvg-name="NETFLIX ANIME 3" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-anime-3-23019.png" group-title="NETFLIX",NETFLIX ANIME 3
+http://1.sharkpro.ink:80/live/7561512170/5952254616/488000.m3u8
+#EXTINF:-1 tvg-name="NETFLIX ANIME 4" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-anime-4-23020.png" group-title="NETFLIX",NETFLIX ANIME 4
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487999.m3u8
+#EXTINF:-1 tvg-name="NETFLIX ANIME 5" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-anime-5-23021.png" group-title="NETFLIX",NETFLIX ANIME 5
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487998.m3u8
+#EXTINF:-1 tvg-name="NETFLIX ANIME 6" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-anime-6-23022.png" group-title="NETFLIX",NETFLIX ANIME 6
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487997.m3u8
+#EXTINF:-1 tvg-name="Netflix Comedy" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-comedy-23023.png" group-title="NETFLIX",Netflix Comedy
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=1653149&extension=m3u8
+#EXTINF:-1 tvg-name="Netflix Comedy 1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-comedy-1-23024.png" group-title="NETFLIX",Netflix Comedy 1
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=1653134&extension=m3u8
+#EXTINF:-1 tvg-name="Netflix Comedy 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-comedy-2-23025.png" group-title="NETFLIX",Netflix Comedy 2
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=1653135&extension=m3u8
+#EXTINF:-1 tvg-name="Netflix Comedy 3" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-comedy-3-23026.png" group-title="NETFLIX",Netflix Comedy 3
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=1653149&extension=m3u8
+#EXTINF:-1 tvg-name="Netflix Comedy 4" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-comedy-4-23027.png" group-title="NETFLIX",Netflix Comedy 4
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=1653149&extension=m3u8
+#EXTINF:-1 tvg-name="Netflix Comedy 5" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-comedy-5-23028.png" group-title="NETFLIX",Netflix Comedy 5
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=1653149&extension=m3u8
+#EXTINF:-1 tvg-name="Netflix Comedy 6" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-comedy-6-23029.png" group-title="NETFLIX",Netflix Comedy 6
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=1653149&extension=m3u8
+#EXTINF:-1 tvg-name="Netflix Drama" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-drama-23030.png" group-title="NETFLIX",Netflix Drama
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=1653151&extension=m3u8
+#EXTINF:-1 tvg-name="NETFLIX DRAMA 1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-drama-1-23031.png" group-title="NETFLIX",NETFLIX DRAMA 1
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=1653132&extension=m3u8
+#EXTINF:-1 tvg-name="NETFLIX DRAMA 3" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-drama-3-23033.png" group-title="NETFLIX",NETFLIX DRAMA 3
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=1653151&extension=m3u8
+#EXTINF:-1 tvg-name="NETFLIX DRAMA 4" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-drama-4-23034.png" group-title="NETFLIX",NETFLIX DRAMA 4
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=689871&extension=m3u8
+#EXTINF:-1 tvg-name="NETFLIX DRAMA 5" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-drama-5-23035.png" group-title="NETFLIX",NETFLIX DRAMA 5
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=1653151&extension=m3u8
+#EXTINF:-1 tvg-name="Netflix Drama+" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-drama-23036.png" group-title="NETFLIX",Netflix Drama+
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=1653151&extension=m3u8
+#EXTINF:-1 tvg-name="NETFLIX FICTION 1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-fiction-1-23037.png" group-title="NETFLIX",NETFLIX FICTION 1
+http://1.sharkpro.ink:80/live/7561512170/5952254616/488011.m3u8
+#EXTINF:-1 tvg-name="NETFLIX FICTION 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-fiction-2-23038.png" group-title="NETFLIX",NETFLIX FICTION 2
+http://1.sharkpro.ink:80/live/7561512170/5952254616/488010.m3u8
+#EXTINF:-1 tvg-name="Netflix Horror" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-horror-23039.png" group-title="NETFLIX",Netflix Horror
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=689844&extension=m3u8
+#EXTINF:-1 tvg-name="Netflix Horror 1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-horror-1-23040.png" group-title="NETFLIX",Netflix Horror 1
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=1653138&extension=m3u8
+#EXTINF:-1 tvg-name="Netflix Horror 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-horror-2-23041.png" group-title="NETFLIX",Netflix Horror 2
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=1653139&extension=m3u8
+#EXTINF:-1 tvg-name="Netflix Horror 3" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-horror-3-23042.png" group-title="NETFLIX",Netflix Horror 3
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=689844&extension=m3u8
+#EXTINF:-1 tvg-name="Netflix Horror 4" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-horror-4-23043.png" group-title="NETFLIX",Netflix Horror 4
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=689844&extension=m3u8
+#EXTINF:-1 tvg-name="Netflix Horror 5" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-horror-5-23044.png" group-title="NETFLIX",Netflix Horror 5
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=689844&extension=m3u8
+#EXTINF:-1 tvg-name="Netflix Horror 6" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-horror-6-23045.png" group-title="NETFLIX",Netflix Horror 6
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=689844&extension=m3u8
+#EXTINF:-1 tvg-name="NETFLIX HORROR 7" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-horror-7-23046.png" group-title="NETFLIX",NETFLIX HORROR 7
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=689844&extension=m3u8
+#EXTINF:-1 tvg-name="NETFLIX HORROR 8" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-horror-8-23047.png" group-title="NETFLIX",NETFLIX HORROR 8
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=689844&extension=m3u8
+#EXTINF:-1 tvg-name="Netflix Kids" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-kids-23048.png" group-title="NETFLIX",Netflix Kids
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=689836&extension=m3u8
+#EXTINF:-1 tvg-name="Netflix Kids 1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-kids-1-23049.png" group-title="NETFLIX",Netflix Kids 1
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=689836&extension=m3u8
+#EXTINF:-1 tvg-name="Netflix Kids 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-kids-2-23050.png" group-title="NETFLIX",Netflix Kids 2
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=689836&extension=m3u8
+#EXTINF:-1 tvg-name="Netflix Kids 3" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-kids-3-23051.png" group-title="NETFLIX",Netflix Kids 3
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=689836&extension=m3u8
+#EXTINF:-1 tvg-name="Netflix Kids 4" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-kids-4-23052.png" group-title="NETFLIX",Netflix Kids 4
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=689836&extension=m3u8
+#EXTINF:-1 tvg-name="Netflix Kids 5" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-kids-5-23053.png" group-title="NETFLIX",Netflix Kids 5
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=689836&extension=m3u8
+#EXTINF:-1 tvg-name="Netflix Kids 6" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-kids-6-23054.png" group-title="NETFLIX",Netflix Kids 6
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=689836&extension=m3u8
+#EXTINF:-1 tvg-name="NETFLIX S-FICTION 1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-s-fiction-1-23055.png" group-title="NETFLIX",NETFLIX S-FICTION 1
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487996.m3u8
+#EXTINF:-1 tvg-name="NETFLIX S-FICTION 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/netflix-s-fiction-2-23056.png" group-title="NETFLIX",NETFLIX S-FICTION 2
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487995.m3u8
+#EXTINF:-1 tvg-name="Al Riyadh Radio" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-riyadh-radio-25000-b.png" group-title="Radio",Al Riyadh Radio
+https://live.kwikmotion.com/sbrksariyadhradiolive/srpksariyadhradio/playlist.m3u8
+#EXTINF:-1 tvg-name="Alkhuzama Radio" tvg-logo="https://amirtv.surge.sh/img/v7/channels/alkhuzama-radio-25001-b.png" group-title="Radio",Alkhuzama Radio
+https://live.kwikmotion.com/sbrksakhuzamaradiolive/srpkhuzama/playlist.m3u8
+#EXTINF:-1 tvg-name="Asharq Radio" tvg-logo="https://amirtv.surge.sh/img/v7/channels/asharq-radio-25002-b.png" group-title="Radio",Asharq Radio
+https://svs.itworkscdn.net/asharqradiovlive/asharqradiov/playlist.m3u8
+#EXTINF:-1 tvg-name="El Radio 9090 FM" tvg-logo="https://amirtv.surge.sh/img/v7/channels/el-radio-9090-fm-25003-b.png" group-title="Radio",El Radio 9090 FM
+https://9090video.mobtada.com/hls/stream.m3u8
+#EXTINF:-1 tvg-name="ALMAJD TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/almajd-tv-28000-b.png" group-title="Al Majd",ALMAJD TV
+http://1.sharkpro.ink:80/live/7561512170/5952254616/74776.m3u8
+#EXTINF:-1 tvg-name="ALMAJD AL AJAWEED" tvg-logo="https://amirtv.surge.sh/img/v7/channels/almajd-al-ajaweed-28001-b.png" group-title="Al Majd",ALMAJD AL AJAWEED
+http://1.sharkpro.ink:80/live/7561512170/5952254616/577450.m3u8
+#EXTINF:-1 tvg-name="ALMAJD AL TABIEIA" tvg-logo="https://amirtv.surge.sh/img/v7/channels/almajd-al-tabieia-28002-b.png" group-title="Al Majd",ALMAJD AL TABIEIA
+http://1.sharkpro.ink:80/live/7561512170/5952254616/74770.m3u8
+#EXTINF:-1 tvg-name="ALMAJD AL WATHAYIQIA" tvg-logo="https://amirtv.surge.sh/img/v7/channels/almajd-al-wathayiqia-28003-b.png" group-title="Al Majd",ALMAJD AL WATHAYIQIA
+http://1.sharkpro.ink:80/live/7561512170/5952254616/74771.m3u8
+#EXTINF:-1 tvg-name="ALMAJD BASMA KIDS" tvg-logo="https://amirtv.surge.sh/img/v7/channels/almajd-basma-kids-28004-b.png" group-title="Al Majd",ALMAJD BASMA KIDS
+http://1.sharkpro.ink:80/live/7561512170/5952254616/74767.m3u8
+#EXTINF:-1 tvg-name="ALMAJD DAL" tvg-logo="https://amirtv.surge.sh/img/v7/channels/almajd-dal-28005-b.png" group-title="Al Majd",ALMAJD DAL
+http://1.sharkpro.ink:80/live/7561512170/5952254616/409702.m3u8
+#EXTINF:-1 tvg-name="ALMAJD EKHBARIE" tvg-logo="https://amirtv.surge.sh/img/v7/channels/almajd-ekhbarie-28006-b.png" group-title="Al Majd",ALMAJD EKHBARIE
+http://1.sharkpro.ink:80/live/7561512170/5952254616/74774.m3u8
+#EXTINF:-1 tvg-name="ALMAJD HADEETH" tvg-logo="https://amirtv.surge.sh/img/v7/channels/almajd-hadeeth-28007-b.png" group-title="Al Majd",ALMAJD HADEETH
+http://1.sharkpro.ink:80/live/7561512170/5952254616/128953.m3u8
+#EXTINF:-1 tvg-name="ALMAJD KIDS" tvg-logo="https://amirtv.surge.sh/img/v7/channels/almajd-kids-28008-b.png" group-title="Al Majd",ALMAJD KIDS
+http://1.sharkpro.ink:80/live/7561512170/5952254616/398873.m3u8
+#EXTINF:-1 tvg-name="ALMAJD MASAH" tvg-logo="https://amirtv.surge.sh/img/v7/channels/almajd-masah-28009-b.png" group-title="Al Majd",ALMAJD MASAH
+http://1.sharkpro.ink:80/live/7561512170/5952254616/96171.m3u8
+#EXTINF:-1 tvg-name="ALMAJD QURAN" tvg-logo="https://amirtv.surge.sh/img/v7/channels/almajd-quran-28010.png" group-title="Al Majd",ALMAJD QURAN
+http://1.sharkpro.ink:80/live/7561512170/5952254616/74775.m3u8
+#EXTINF:-1 tvg-name="ALMAJD RUWDA KIDS" tvg-logo="https://amirtv.surge.sh/img/v7/channels/almajd-ruwda-kids-28011-b.png" group-title="Al Majd",ALMAJD RUWDA KIDS
+http://1.sharkpro.ink:80/live/7561512170/5952254616/74766.m3u8
+#EXTINF:-1 tvg-name="ALMAJD SCIENTIFIC" tvg-logo="https://amirtv.surge.sh/img/v7/channels/almajd-scientific-28012-b.png" group-title="Al Majd",ALMAJD SCIENTIFIC
+http://1.sharkpro.ink:80/live/7561512170/5952254616/74772.m3u8
+#EXTINF:-1 tvg-name="ALMAJD TAGAREED" tvg-logo="https://amirtv.surge.sh/img/v7/channels/almajd-tagareed-28013-b.png" group-title="Al Majd",ALMAJD TAGAREED
+http://1.sharkpro.ink:80/live/7561512170/5952254616/96172.m3u8
+#EXTINF:-1 tvg-name="BoxOffice 10" tvg-logo="https://amirtv.surge.sh/img/v7/channels/boxoffice-10-29009-b.png" group-title="BoxOffice",BoxOffice 10
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=942011&extension=m3u8
+#EXTINF:-1 tvg-name="BoxOffice 11" tvg-logo="https://amirtv.surge.sh/img/v7/channels/boxoffice-11-29010-b.png" group-title="BoxOffice",BoxOffice 11
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=942010&extension=m3u8
+#EXTINF:-1 tvg-name="BoxOffice 12" tvg-logo="https://amirtv.surge.sh/img/v7/channels/boxoffice-12-29011-b.png" group-title="BoxOffice",BoxOffice 12
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=942009&extension=m3u8
+#EXTINF:-1 tvg-name="BoxOffice 13" tvg-logo="https://amirtv.surge.sh/img/v7/channels/boxoffice-13-29012-b.png" group-title="BoxOffice",BoxOffice 13
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=942008&extension=m3u8
+#EXTINF:-1 tvg-name="BoxOffice 14" tvg-logo="https://amirtv.surge.sh/img/v7/channels/boxoffice-14-29013-b.png" group-title="BoxOffice",BoxOffice 14
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=942007&extension=m3u8
+#EXTINF:-1 tvg-name="BoxOffice 15" tvg-logo="https://amirtv.surge.sh/img/v7/channels/boxoffice-15-29014-b.png" group-title="BoxOffice",BoxOffice 15
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=942006&extension=m3u8
+#EXTINF:-1 tvg-name="BoxOffice 16" tvg-logo="https://amirtv.surge.sh/img/v7/channels/boxoffice-16-29015-b.png" group-title="BoxOffice",BoxOffice 16
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=942005&extension=m3u8
+#EXTINF:-1 tvg-name="BoxOffice 17" tvg-logo="https://amirtv.surge.sh/img/v7/channels/boxoffice-17-29016-b.png" group-title="BoxOffice",BoxOffice 17
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=942004&extension=m3u8
+#EXTINF:-1 tvg-name="BoxOffice 18" tvg-logo="https://amirtv.surge.sh/img/v7/channels/boxoffice-18-29017-b.png" group-title="BoxOffice",BoxOffice 18
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=942003&extension=m3u8
+#EXTINF:-1 tvg-name="BoxOffice 19" tvg-logo="https://amirtv.surge.sh/img/v7/channels/boxoffice-19-29018-b.png" group-title="BoxOffice",BoxOffice 19
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=942002&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID CINEMA 1 4K" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-cinema-1-30002-b.png" group-title="SHAHID VIP",SHAHID CINEMA 1 4K
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=661013&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID CINEMA 2 4K" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-cinema-2-30003-b.png" group-title="SHAHID VIP",SHAHID CINEMA 2 4K
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=661012&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID CINEMA 3 4K" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-cinema-3-30004-b.png" group-title="SHAHID VIP",SHAHID CINEMA 3 4K
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=661011&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID CINEMA 4 4K" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-cinema-4-30005-b.png" group-title="SHAHID VIP",SHAHID CINEMA 4 4K
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=661010&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID CINEMA 5 4K" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-cinema-5-30006-b.png" group-title="SHAHID VIP",SHAHID CINEMA 5 4K
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=661009&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID CINEMA 6 4K" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-cinema-6-30007-b.png" group-title="SHAHID VIP",SHAHID CINEMA 6 4K
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=661008&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID CINEMA 7 4K" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-cinema-7-30008-b.png" group-title="SHAHID VIP",SHAHID CINEMA 7 4K
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=661007&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID CINEMA 8 4K" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-cinema-8-30009-b.png" group-title="SHAHID VIP",SHAHID CINEMA 8 4K
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=661006&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID CINEMA 9 4K" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-cinema-9-30010-b.png" group-title="SHAHID VIP",SHAHID CINEMA 9 4K
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=661005&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID CINEMA 10 4K" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-cinema-10-30011-b.png" group-title="SHAHID VIP",SHAHID CINEMA 10 4K
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=661004&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID CINEMA 11 4K" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-cinema-11-30012-b.png" group-title="SHAHID VIP",SHAHID CINEMA 11 4K
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=661003&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID CINEMA 12 4K" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-cinema-12-30013-b.png" group-title="SHAHID VIP",SHAHID CINEMA 12 4K
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=661002&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID CINEMA 13 4K" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-cinema-13-30014-b.png" group-title="SHAHID VIP",SHAHID CINEMA 13 4K
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=661001&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID CINEMA 14 4K" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-cinema-14-30015-b.png" group-title="SHAHID VIP",SHAHID CINEMA 14 4K
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=661000&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID CINEMA 15 4K" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-cinema-15-30016-b.png" group-title="SHAHID VIP",SHAHID CINEMA 15 4K
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=660999&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID CINEMA 16 4K" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-cinema-16-30017-b.png" group-title="SHAHID VIP",SHAHID CINEMA 16 4K
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=660998&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID MOVIES ACTION 4K" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-movies-action-30023-b.png" group-title="SHAHID VIP",SHAHID MOVIES ACTION 4K
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=672376&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID RASHED ALMAJED 4K" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-rashed-almajed-30035-b.png" group-title="SHAHID VIP",SHAHID RASHED ALMAJED 4K
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=672329&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID RAMEZ 4K" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-ramez-30036-b.png" group-title="SHAHID VIP",SHAHID RAMEZ 4K
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=672343&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID TURKI 1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-turki-1-30050-b.png" group-title="SHAHID VIP",SHAHID TURKI 1
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=672392&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID TURKI 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-turki-2-30051-b.png" group-title="SHAHID VIP",SHAHID TURKI 2
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=672392&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID TURKI 3" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-turki-3-30052-b.png" group-title="SHAHID VIP",SHAHID TURKI 3
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=672392&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID TURKI 4" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-turki-4-30053-b.png" group-title="SHAHID VIP",SHAHID TURKI 4
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=672392&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID TURKI 5" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-turki-5-30054-b.png" group-title="SHAHID VIP",SHAHID TURKI 5
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=672392&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID TURKI 6" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-turki-6-30055-b.png" group-title="SHAHID VIP",SHAHID TURKI 6
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=672392&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID TURKI 7" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-turki-7-30056-b.png" group-title="SHAHID VIP",SHAHID TURKI 7
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=672392&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID TURKI 8" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-turki-8-30057-b.png" group-title="SHAHID VIP",SHAHID TURKI 8
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=672392&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID TURKI 9" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-turki-9-30058-b.png" group-title="SHAHID VIP",SHAHID TURKI 9
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487903.m3u8
+#EXTINF:-1 tvg-name="SHAHID ACTION 1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-action-1-30059.png" group-title="SHAHID VIP",SHAHID ACTION 1
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=672396&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID ACTION 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-action-2-30060.png" group-title="SHAHID VIP",SHAHID ACTION 2
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=672396&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID ACTION 3" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-action-3-30061.png" group-title="SHAHID VIP",SHAHID ACTION 3
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=672396&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID ACTION 4" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-action-4-30062.png" group-title="SHAHID VIP",SHAHID ACTION 4
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487944.m3u8
+#EXTINF:-1 tvg-name="SHAHID ACTION 5" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-action-5-30063.png" group-title="SHAHID VIP",SHAHID ACTION 5
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=672396&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID ACTION 6" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-action-6-30064.png" group-title="SHAHID VIP",SHAHID ACTION 6
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=672396&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID ACTION 7" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-action-7-30065.png" group-title="SHAHID VIP",SHAHID ACTION 7
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=672396&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID ACTION 8" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-action-8-30066.png" group-title="SHAHID VIP",SHAHID ACTION 8
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=672396&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID ACTION 9" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-action-9-30067.png" group-title="SHAHID VIP",SHAHID ACTION 9
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=672396&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID ARABIC 1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-arabic-1-30068.png" group-title="SHAHID VIP",SHAHID ARABIC 1
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487920.m3u8
+#EXTINF:-1 tvg-name="SHAHID ARABIC 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-arabic-2-30069.png" group-title="SHAHID VIP",SHAHID ARABIC 2
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487919.m3u8
+#EXTINF:-1 tvg-name="SHAHID ARABIC 3" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-arabic-3-30070.png" group-title="SHAHID VIP",SHAHID ARABIC 3
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487918.m3u8
+#EXTINF:-1 tvg-name="SHAHID ARABIC 4" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-arabic-4-30071.png" group-title="SHAHID VIP",SHAHID ARABIC 4
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487917.m3u8
+#EXTINF:-1 tvg-name="SHAHID ARABIC 5" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-arabic-5-30072.png" group-title="SHAHID VIP",SHAHID ARABIC 5
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487916.m3u8
+#EXTINF:-1 tvg-name="SHAHID ARABIC 6" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-arabic-6-30073.png" group-title="SHAHID VIP",SHAHID ARABIC 6
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487915.m3u8
+#EXTINF:-1 tvg-name="SHAHID ARABIC 7" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-arabic-7-30074.png" group-title="SHAHID VIP",SHAHID ARABIC 7
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487914.m3u8
+#EXTINF:-1 tvg-name="SHAHID ARABIC 8" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-arabic-8-30075.png" group-title="SHAHID VIP",SHAHID ARABIC 8
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487913.m3u8
+#EXTINF:-1 tvg-name="SHAHID ARABIC 9" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-arabic-9-30076.png" group-title="SHAHID VIP",SHAHID ARABIC 9
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487912.m3u8
+#EXTINF:-1 tvg-name="SHAHID BOLLYWOOD 1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-bollywood-1-30077.png" group-title="SHAHID VIP",SHAHID BOLLYWOOD 1
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=672390&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID BOLLYWOOD 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-bollywood-2-30078.png" group-title="SHAHID VIP",SHAHID BOLLYWOOD 2
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=672390&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID BOLLYWOOD 3" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-bollywood-3-30079.png" group-title="SHAHID VIP",SHAHID BOLLYWOOD 3
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=672390&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID BOLLYWOOD 4" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-bollywood-4-30080.png" group-title="SHAHID VIP",SHAHID BOLLYWOOD 4
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=672390&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID BOLLYWOOD 5" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-bollywood-5-30081.png" group-title="SHAHID VIP",SHAHID BOLLYWOOD 5
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=672390&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID BOLLYWOOD 6" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-bollywood-6-30082.png" group-title="SHAHID VIP",SHAHID BOLLYWOOD 6
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=672390&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID BOLLYWOOD 7" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-bollywood-7-30083.png" group-title="SHAHID VIP",SHAHID BOLLYWOOD 7
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=672390&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID BOLLYWOOD 8" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-bollywood-8-30084.png" group-title="SHAHID VIP",SHAHID BOLLYWOOD 8
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=672390&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID BOLLYWOOD 9" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-bollywood-9-30085.png" group-title="SHAHID VIP",SHAHID BOLLYWOOD 9
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=672390&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID COMEDY 1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-comedy-1-30086.png" group-title="SHAHID VIP",SHAHID COMEDY 1
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=672394&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID COMEDY 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-comedy-2-30087.png" group-title="SHAHID VIP",SHAHID COMEDY 2
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=672394&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID COMEDY 3" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-comedy-3-30088.png" group-title="SHAHID VIP",SHAHID COMEDY 3
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=672394&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID COMEDY 4" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-comedy-4-30089.png" group-title="SHAHID VIP",SHAHID COMEDY 4
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=672394&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID COMEDY 5" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-comedy-5-30090.png" group-title="SHAHID VIP",SHAHID COMEDY 5
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=672394&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID COMEDY 6" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-comedy-6-30091.png" group-title="SHAHID VIP",SHAHID COMEDY 6
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=672394&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID COMEDY 7" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-comedy-7-30092.png" group-title="SHAHID VIP",SHAHID COMEDY 7
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=672394&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID COMEDY 8" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-comedy-8-30093.png" group-title="SHAHID VIP",SHAHID COMEDY 8
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=672394&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID DRAMA" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-drama-30094.png" group-title="SHAHID VIP",SHAHID DRAMA
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487875.m3u8
+#EXTINF:-1 tvg-name="SHAHID DRAMA 1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-drama-1-30095.png" group-title="SHAHID VIP",SHAHID DRAMA 1
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487893.m3u8
+#EXTINF:-1 tvg-name="SHAHID DRAMA 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-drama-2-30096.png" group-title="SHAHID VIP",SHAHID DRAMA 2
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487892.m3u8
+#EXTINF:-1 tvg-name="SHAHID DRAMA 3" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-drama-3-30097.png" group-title="SHAHID VIP",SHAHID DRAMA 3
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487891.m3u8
+#EXTINF:-1 tvg-name="SHAHID DRAMA 4" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-drama-4-30098.png" group-title="SHAHID VIP",SHAHID DRAMA 4
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487890.m3u8
+#EXTINF:-1 tvg-name="SHAHID DRAMA 5" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-drama-5-30099.png" group-title="SHAHID VIP",SHAHID DRAMA 5
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487889.m3u8
+#EXTINF:-1 tvg-name="SHAHID DRAMA 6" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-drama-6-30100.png" group-title="SHAHID VIP",SHAHID DRAMA 6
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487888.m3u8
+#EXTINF:-1 tvg-name="SHAHID DRAMA 7" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-drama-7-30101.png" group-title="SHAHID VIP",SHAHID DRAMA 7
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487887.m3u8
+#EXTINF:-1 tvg-name="SHAHID DRAMA 8" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-drama-8-30102.png" group-title="SHAHID VIP",SHAHID DRAMA 8
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487886.m3u8
+#EXTINF:-1 tvg-name="SHAHID DRAMA 9" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-drama-9-30103.png" group-title="SHAHID VIP",SHAHID DRAMA 9
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487885.m3u8
+#EXTINF:-1 tvg-name="SHAHID HORROR 1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-horror-1-30104.png" group-title="SHAHID VIP",SHAHID HORROR 1
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487938.m3u8
+#EXTINF:-1 tvg-name="SHAHID HORROR 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-horror-2-30105.png" group-title="SHAHID VIP",SHAHID HORROR 2
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487937.m3u8
+#EXTINF:-1 tvg-name="SHAHID HORROR 3" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-horror-3-30106.png" group-title="SHAHID VIP",SHAHID HORROR 3
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487936.m3u8
+#EXTINF:-1 tvg-name="SHAHID HORROR 4" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-horror-4-30107.png" group-title="SHAHID VIP",SHAHID HORROR 4
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487935.m3u8
+#EXTINF:-1 tvg-name="SHAHID HORROR 5" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-horror-5-30108.png" group-title="SHAHID VIP",SHAHID HORROR 5
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487934.m3u8
+#EXTINF:-1 tvg-name="SHAHID HORROR 6" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-horror-6-30109.png" group-title="SHAHID VIP",SHAHID HORROR 6
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487933.m3u8
+#EXTINF:-1 tvg-name="SHAHID HORROR 7" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-horror-7-30110.png" group-title="SHAHID VIP",SHAHID HORROR 7
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487932.m3u8
+#EXTINF:-1 tvg-name="SHAHID HORROR 8" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-horror-8-30111.png" group-title="SHAHID VIP",SHAHID HORROR 8
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487931.m3u8
+#EXTINF:-1 tvg-name="SHAHID HORROR 9" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-horror-9-30112.png" group-title="SHAHID VIP",SHAHID HORROR 9
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487930.m3u8
+#EXTINF:-1 tvg-name="SHAHID MOVIES 1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-movies-1-30113.png" group-title="SHAHID VIP",SHAHID MOVIES 1
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487929.m3u8
+#EXTINF:-1 tvg-name="SHAHID MOVIES 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-movies-2-30114.png" group-title="SHAHID VIP",SHAHID MOVIES 2
+http://restream.oled-ott.net/play/live.php?mac=00:1A:79:C4:1C:65&stream=672377&extension=m3u8
+#EXTINF:-1 tvg-name="SHAHID MOVIES 3" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-movies-3-30115.png" group-title="SHAHID VIP",SHAHID MOVIES 3
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487927.m3u8
+#EXTINF:-1 tvg-name="SHAHID MOVIES 4" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-movies-4-30116.png" group-title="SHAHID VIP",SHAHID MOVIES 4
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487926.m3u8
+#EXTINF:-1 tvg-name="SHAHID MOVIES 5" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-movies-5-30117.png" group-title="SHAHID VIP",SHAHID MOVIES 5
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487925.m3u8
+#EXTINF:-1 tvg-name="SHAHID MOVIES 6" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-movies-6-30118.png" group-title="SHAHID VIP",SHAHID MOVIES 6
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487924.m3u8
+#EXTINF:-1 tvg-name="SHAHID MOVIES 7" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-movies-7-30119.png" group-title="SHAHID VIP",SHAHID MOVIES 7
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487923.m3u8
+#EXTINF:-1 tvg-name="SHAHID MOVIES 8" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-movies-8-30120.png" group-title="SHAHID VIP",SHAHID MOVIES 8
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487922.m3u8
+#EXTINF:-1 tvg-name="SHAHID MOVIES 9" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-movies-9-30121.png" group-title="SHAHID VIP",SHAHID MOVIES 9
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487921.m3u8
+#EXTINF:-1 tvg-name="SHAHID ROMANCE" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-romance-30122.png" group-title="SHAHID VIP",SHAHID ROMANCE
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487874.m3u8
+#EXTINF:-1 tvg-name="SHAHID TV 1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-tv-1-30123.png" group-title="SHAHID VIP",SHAHID TV 1
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487873.m3u8
+#EXTINF:-1 tvg-name="SHAHID TV 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-tv-2-30124.png" group-title="SHAHID VIP",SHAHID TV 2
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487872.m3u8
+#EXTINF:-1 tvg-name="SHAHID TV 3" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-tv-3-30125.png" group-title="SHAHID VIP",SHAHID TV 3
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487871.m3u8
+#EXTINF:-1 tvg-name="SHAHID TV 4" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-tv-4-30126.png" group-title="SHAHID VIP",SHAHID TV 4
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487870.m3u8
+#EXTINF:-1 tvg-name="SHAHID TV 5" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-tv-5-30127.png" group-title="SHAHID VIP",SHAHID TV 5
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487869.m3u8
+#EXTINF:-1 tvg-name="SHAHID TV 6" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-tv-6-30128.png" group-title="SHAHID VIP",SHAHID TV 6
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487868.m3u8
+#EXTINF:-1 tvg-name="SHAHID TV 7" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-tv-7-30129.png" group-title="SHAHID VIP",SHAHID TV 7
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487867.m3u8
+#EXTINF:-1 tvg-name="SHAHID TV 8" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-tv-8-30130.png" group-title="SHAHID VIP",SHAHID TV 8
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487866.m3u8
+#EXTINF:-1 tvg-name="SHAHID TV 9" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shahid-tv-9-30131.png" group-title="SHAHID VIP",SHAHID TV 9
+http://1.sharkpro.ink:80/live/7561512170/5952254616/487865.m3u8
+#EXTINF:-1 tvg-name="HOME CINEMA 1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/home-cinema-1-31000-b.png" group-title="HOME CINEMA",HOME CINEMA 1
+https://blc2cr.linkip.org/live/90003_.m3u8?play=
+#EXTINF:-1 tvg-name="HOME CINEMA 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/home-cinema-2-31001-b.png" group-title="HOME CINEMA",HOME CINEMA 2
+https://blc2cr.linkip.org/live/90004_.m3u8?play=
+#EXTINF:-1 tvg-name="HOME CINEMA 3" tvg-logo="https://amirtv.surge.sh/img/v7/channels/home-cinema-3-31002-b.png" group-title="HOME CINEMA",HOME CINEMA 3
+https://blc2cr.linkip.org/live/90005_.m3u8?play=
+#EXTINF:-1 tvg-name="HOME CINEMA 4" tvg-logo="https://amirtv.surge.sh/img/v7/channels/home-cinema-4-31003-b.png" group-title="HOME CINEMA",HOME CINEMA 4
+https://blc2cr.linkip.org/live/90006_.m3u8?play=
+#EXTINF:-1 tvg-name="HOME CINEMA 5" tvg-logo="https://amirtv.surge.sh/img/v7/channels/home-cinema-5-31004-b.png" group-title="HOME CINEMA",HOME CINEMA 5
+https://blc2cr.linkip.org/live/90007_.m3u8?play=
+#EXTINF:-1 tvg-name="HOME CINEMA 6" tvg-logo="https://amirtv.surge.sh/img/v7/channels/home-cinema-6-31005-b.png" group-title="HOME CINEMA",HOME CINEMA 6
+https://blc2cr.linkip.org/live/90008_.m3u8?play=
+#EXTINF:-1 tvg-name="HOME CINEMA 7" tvg-logo="https://amirtv.surge.sh/img/v7/channels/home-cinema-7-31006-b.png" group-title="HOME CINEMA",HOME CINEMA 7
+https://blc2cr.linkip.org/live/90009_.m3u8?play=
+#EXTINF:-1 tvg-name="HOME CINEMA 8" tvg-logo="https://amirtv.surge.sh/img/v7/channels/home-cinema-8-31007-b.png" group-title="HOME CINEMA",HOME CINEMA 8
+https://blc2cr.linkip.org/live/90010_.m3u8?play=
+#EXTINF:-1 tvg-name="HOME CINEMA 9" tvg-logo="https://amirtv.surge.sh/img/v7/channels/home-cinema-9-31008-b.png" group-title="HOME CINEMA",HOME CINEMA 9
+https://blc2cr.linkip.org/live/90011_.m3u8?play=
+#EXTINF:-1 tvg-name="HOME CINEMA 10" tvg-logo="https://amirtv.surge.sh/img/v7/channels/home-cinema-10-31009-b.png" group-title="HOME CINEMA",HOME CINEMA 10
+https://blc2cr.linkip.org/live/90012_.m3u8?play=
+#EXTINF:-1 tvg-name="HOME CINEMA 11" tvg-logo="https://amirtv.surge.sh/img/v7/channels/home-cinema-11-31010-b.png" group-title="HOME CINEMA",HOME CINEMA 11
+https://blc2cr.linkip.org/live/90035_.m3u8?play=
+#EXTINF:-1 tvg-name="HOME CINEMA PREMIUM" tvg-logo="https://amirtv.surge.sh/img/v7/channels/home-cinema-premium-31011-b.png" group-title="HOME CINEMA",HOME CINEMA PREMIUM
+https://blc2cr.linkip.org/live/90034_.m3u8?play=
+#EXTINF:-1 tvg-name="EL KBEER AWY 1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/el-kbeer-awy-1-32000-b.png" group-title="MOVIES CHANNEL",EL KBEER AWY 1
+https://blc2cr.linkip.org/live/90041_.m3u8?play=
+#EXTINF:-1 tvg-name="EL KBEER AWY 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/el-kbeer-awy-2-32001-b.png" group-title="MOVIES CHANNEL",EL KBEER AWY 2
+https://blc2cr.linkip.org/live/90042_.m3u8?play=
+#EXTINF:-1 tvg-name="AFLAM 1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/aflam-1-32002-b.png" group-title="MOVIES CHANNEL",AFLAM 1
+https://blc2cr.linkip.org/live/90043_.m3u8?play=
+#EXTINF:-1 tvg-name="AFLAM 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/aflam-2-32003-b.png" group-title="MOVIES CHANNEL",AFLAM 2
+https://blc2cr.linkip.org/live/90044_.m3u8?play=
+#EXTINF:-1 tvg-name="AFLAM 3" tvg-logo="https://amirtv.surge.sh/img/v7/channels/aflam-3-32004-b.png" group-title="MOVIES CHANNEL",AFLAM 3
+https://blc2cr.linkip.org/live/90045_.m3u8?play=
+#EXTINF:-1 tvg-name="CLASSIC" tvg-logo="https://amirtv.surge.sh/img/v7/channels/classic-32005-b.png" group-title="MOVIES CHANNEL",CLASSIC
+https://blc2cr.linkip.org/live/90046_.m3u8?play=
+#EXTINF:-1 tvg-name="CINEMA" tvg-logo="https://amirtv.surge.sh/img/v7/channels/cinema-32006-b.png" group-title="MOVIES CHANNEL",CINEMA
+https://blc2cr.linkip.org/live/90047_.m3u8?play=
+#EXTINF:-1 tvg-name="COMEDY" tvg-logo="https://amirtv.surge.sh/img/v7/channels/comedy-32007-b.png" group-title="MOVIES CHANNEL",COMEDY
+https://blc2cr.linkip.org/live/90048_.m3u8?play=
+#EXTINF:-1 tvg-name="MASRAH" tvg-logo="https://amirtv.surge.sh/img/v7/channels/masrah-32008-b.png" group-title="MOVIES CHANNEL",MASRAH
+https://blc2cr.linkip.org/live/90049_.m3u8?play=
+#EXTINF:-1 tvg-name="MASRAH 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/masrah-2-32009-b.png" group-title="MOVIES CHANNEL",MASRAH 2
+https://blc2cr.linkip.org/live/90050_.m3u8?play=
+#EXTINF:-1 tvg-name="MASRAH ZAMAN" tvg-logo="https://amirtv.surge.sh/img/v7/channels/masrah-zaman-32010-b.png" group-title="MOVIES CHANNEL",MASRAH ZAMAN
+https://blc2cr.linkip.org/live/90051_.m3u8?play=
+#EXTINF:-1 tvg-name="DEZNE" tvg-logo="https://amirtv.surge.sh/img/v7/channels/dezne-32011-b.png" group-title="MOVIES CHANNEL",DEZNE
+https://blc2cr.linkip.org/live/90054_.m3u8?play=
+#EXTINF:-1 tvg-name="ACTION" tvg-logo="https://amirtv.surge.sh/img/v7/channels/action-32012-b.png" group-title="MOVIES CHANNEL",ACTION
+https://blc2cr.linkip.org/live/90055_.m3u8?play=
+#EXTINF:-1 tvg-name="ART Aflam 1 HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/art-aflam-1-hd-33000.png" group-title="ART CHANNELS",ART Aflam 1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=368926&extension=m3u8
+#EXTINF:-1 tvg-name="ART Aflam 2 HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/art-aflam-2-hd-33001.png" group-title="ART CHANNELS",ART Aflam 2 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=368925&extension=m3u8&play_token=WAyhxjIRDJ
+#EXTINF:-1 tvg-name="ART Cinema" tvg-logo="https://amirtv.surge.sh/img/v7/channels/art-cinema-33002.png" group-title="ART CHANNELS",ART Cinema
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=368922&extension=m3u8
+#EXTINF:-1 tvg-name="ART Hekayat 1 HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/art-hekayat-1-hd-33003.png" group-title="ART CHANNELS",ART Hekayat 1 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=368924&extension=m3u8
+#EXTINF:-1 tvg-name="ART Hekayat 2 HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/art-hekayat-2-hd-33004.png" group-title="ART CHANNELS",ART Hekayat 2 HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=368923&extension=m3u8
+#EXTINF:-1 tvg-name="STC TV Sport 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/stc-tv-sport-2-34001-b.png" group-title="STC TV",STC TV Sport 2
+http://1.sharkpro.ink:80/live/7561512170/5952254616/603724.m3u8
+#EXTINF:-1 tvg-name="STC TV Sport 3" tvg-logo="https://amirtv.surge.sh/img/v7/channels/stc-tv-sport-3-34002-b.png" group-title="STC TV",STC TV Sport 3
+http://1.sharkpro.ink:80/live/7561512170/5952254616/722157.m3u8
+#EXTINF:-1 tvg-name="STC TV Sport 4" tvg-logo="https://amirtv.surge.sh/img/v7/channels/stc-tv-sport-4-34003-b.png" group-title="STC TV",STC TV Sport 4
+http://1.sharkpro.ink:80/live/7561512170/5952254616/723253.m3u8
+#EXTINF:-1 tvg-name="STC THMANYAH" tvg-logo="https://amirtv.surge.sh/img/v7/channels/stc-thmanyah-34004-b.png" group-title="STC TV",STC THMANYAH
+http://1.sharkpro.ink:80/live/7561512170/5952254616/715226.m3u8
+#EXTINF:-1 tvg-name="STC TV Cinema" tvg-logo="https://amirtv.surge.sh/img/v7/channels/stc-tv-cinema-34005-b.png" group-title="STC TV",STC TV Cinema
+http://1.sharkpro.ink:80/live/7561512170/5952254616/603812.m3u8
+#EXTINF:-1 tvg-name="STC TV Drama" tvg-logo="https://amirtv.surge.sh/img/v7/channels/stc-tv-drama-34006-b.png" group-title="STC TV",STC TV Drama
+http://1.sharkpro.ink:80/live/7561512170/5952254616/603814.m3u8
+#EXTINF:-1 tvg-name="STC TV Family" tvg-logo="https://amirtv.surge.sh/img/v7/channels/stc-tv-family-34007-b.png" group-title="STC TV",STC TV Family
+http://1.sharkpro.ink:80/live/7561512170/5952254616/603813.m3u8
+#EXTINF:-1 tvg-name="STC PLAY EWC" tvg-logo="https://amirtv.surge.sh/img/v7/channels/stc-play-ewc-34008-b.png" group-title="STC TV",STC PLAY EWC
+http://1.sharkpro.ink:80/live/7561512170/5952254616/715225.m3u8
+#EXTINF:-1 tvg-name="Shasha Sport 1 FHD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shasha-sport-1-fhd-35000.png" group-title="SHAHSA",Shasha Sport 1 FHD
+http://1.sharkpro.ink:80/live/7561512170/5952254616/843174.m3u8
+#EXTINF:-1 tvg-name="Shasha Sport 2 FHD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shasha-sport-2-fhd-35002.png" group-title="SHAHSA",Shasha Sport 2 FHD
+http://1.sharkpro.ink:80/live/7561512170/5952254616/843172.m3u8
+#EXTINF:-1 tvg-name="Shasha Sport 3 FHD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shasha-sport-3-fhd-35004.png" group-title="SHAHSA",Shasha Sport 3 FHD
+https://amirtv-gate.oko84461.workers.dev/streams/zjdj7nu6ida68mlt590t0nsi/shasha-sport-3-fhd-auto.m3u8
+#EXTINF:-1 tvg-name="SHOWTIME CINEMA 1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/showtime-cinema-1-36000-b.png" group-title="SHOWTIME",SHOWTIME CINEMA 1
+https://od.lk/d/MjNfODE0MzgyNzlfUzQ3Ymg/SHOWTIME%20CINEMA%201_040938_38.m3u8
+#EXTINF:-1 tvg-name="SHOWTIME CINEMA 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/showtime-cinema-2-36001-b.png" group-title="SHOWTIME",SHOWTIME CINEMA 2
+https://od.lk/d/MjNfODE0MzgyODNfbEdXOWo/SHOWTIME%20CINEMA%202_040942_50.m3u8
+#EXTINF:-1 tvg-name="SHOWTIME CINEMA 3" tvg-logo="https://amirtv.surge.sh/img/v7/channels/showtime-cinema-3-36002-b.png" group-title="SHOWTIME",SHOWTIME CINEMA 3
+https://od.lk/d/MjNfODE0MzgyODdfUjRqMnI/SHOWTIME%20CINEMA%203_040945_13.m3u8
+#EXTINF:-1 tvg-name="SHOWTIME CINEMA 4" tvg-logo="https://amirtv.surge.sh/img/v7/channels/showtime-cinema-4-36003-b.png" group-title="SHOWTIME",SHOWTIME CINEMA 4
+https://od.lk/d/MjNfODE0MzgyOTBfd1BzZ2g/SHOWTIME%20CINEMA%204_040948_53.m3u8
+#EXTINF:-1 tvg-name="SHOWTIME CINEMA 5" tvg-logo="https://amirtv.surge.sh/img/v7/channels/showtime-cinema-5-36004-b.png" group-title="SHOWTIME",SHOWTIME CINEMA 5
+https://od.lk/d/MjNfODE0MzgyOTRfNG5uSHM/SHOWTIME%20CINEMA%205_040951_44.m3u8
+#EXTINF:-1 tvg-name="SHOWTIME CINEMA 6" tvg-logo="https://amirtv.surge.sh/img/v7/channels/showtime-cinema-6-36005-b.png" group-title="SHOWTIME",SHOWTIME CINEMA 6
+https://od.lk/d/MjNfODE0MzgyOThfeXdpOFY/SHOWTIME%20CINEMA%206_040954_53.m3u8
+#EXTINF:-1 tvg-name="SHOWTIME MUSIC EN" tvg-logo="https://amirtv.surge.sh/img/v7/channels/showtime-music-en-36006-b.png" group-title="SHOWTIME",SHOWTIME MUSIC EN
+https://od.lk/d/MjNfODE0MzgzMDJfM2lJdG0/SHOWTIME%20MUSIC%20EN_040957_98.m3u8
+#EXTINF:-1 tvg-name="Zee Aflam" tvg-logo="https://amirtv.surge.sh/img/v7/channels/zee-aflam-37000.png" group-title="FILM ARABIC",Zee Aflam
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=368851&extension=m3u8
+#EXTINF:-1 tvg-name="Zee Alwan" tvg-logo="https://amirtv.surge.sh/img/v7/channels/zee-alwan-37001.png" group-title="FILM ARABIC",Zee Alwan
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=368852&extension=m3u8
+#EXTINF:-1 tvg-name="B4U Aflam" tvg-logo="https://amirtv.surge.sh/img/v7/channels/b4u-aflam-37002.png" group-title="FILM ARABIC",B4U Aflam
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=368854&extension=m3u8
+#EXTINF:-1 tvg-name="Nile Cinema HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/nile-cinema-37004-b.png" group-title="FILM ARABIC",Nile Cinema HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=660272&extension=m3u8
+#EXTINF:-1 tvg-name="PANORAMA FILM" tvg-logo="https://amirtv.surge.sh/img/v7/channels/panorama-film-37005.png" group-title="FILM ARABIC",PANORAMA FILM
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:AF:6D:AD&stream=660282&extension=m3u8
+#EXTINF:-1 tvg-name="Aghapy TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/aghapy-tv-38000-b.png" group-title="مصر",Aghapy TV
+https://5b622f07944df.streamlock.net/aghapy.tv/aghapy.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Al Ghad TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-ghad-tv-38001-b.png" group-title="مصر",Al Ghad TV
+https://eazyvwqssi.erbvr.com/alghadtv/alghadtv.m3u8
+#EXTINF:-1 tvg-name="Al Masriyah" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-masriyah-38002.png" group-title="مصر",Al Masriyah
+http://185.9.2.18/chid_247/index.m3u8
+#EXTINF:-1 tvg-name="ATVSat" tvg-logo="https://amirtv.surge.sh/img/v7/channels/atvsat-38003-b.png" group-title="مصر",ATVSat
+https://stream.atvsat.com/atvsatlive/smil:atvsatlive.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="CBC" tvg-logo="https://amirtv.surge.sh/img/v7/channels/cbc-38004.png" group-title="مصر",CBC
+https://flu.systemnet.tv/CBC/index.m3u8
+#EXTINF:-1 tvg-name="CBC Drama" tvg-logo="https://amirtv.surge.sh/img/v7/channels/cbc-drama-38005.png" group-title="مصر",CBC Drama
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=660295&extension=m3u8
+#EXTINF:-1 tvg-name="CBC Drama" tvg-logo="https://amirtv.surge.sh/img/v7/channels/cbc-drama-38005.png" group-title="مصر",CBC Drama
+https://flu.systemnet.tv/CBCDrama/index.m3u8
+#EXTINF:-1 tvg-name="CBC Sofra" tvg-logo="https://amirtv.surge.sh/img/v7/channels/cbc-sofra-38006.png" group-title="مصر",CBC Sofra
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=660294&extension=m3u8
+#EXTINF:-1 tvg-name="CBC Sofra" tvg-logo="https://amirtv.surge.sh/img/v7/channels/cbc-sofra-38006.png" group-title="مصر",CBC Sofra
+https://flu.systemnet.tv/CBCSofra/index.m3u8
+#EXTINF:-1 tvg-name="Coptic TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/coptic-tv-38007-b.png" group-title="مصر",Coptic TV
+https://ctv.icopts.app/CTV/index.fmp4.m3u8
+#EXTINF:-1 tvg-name="El Radio 9090 FM" tvg-logo="https://amirtv.surge.sh/img/v7/channels/el-radio-9090-fm-38008-b.png" group-title="مصر",El Radio 9090 FM
+https://9090video.mobtada.com/hls/stream.m3u8
+#EXTINF:-1 tvg-name="Elbeshara GTV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/elbeshara-gtv-38009-b.png" group-title="مصر",Elbeshara GTV
+http://media3.smc-host.com:1935/elbesharagtv.com/gtv.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Huda TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/huda-tv-38010-b.png" group-title="مصر",Huda TV
+https://cdn.bestream.io:19360/elfaro1/elfaro1.m3u8
+#EXTINF:-1 tvg-name="Koogi TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/koogi-tv-38011-b.png" group-title="مصر",Koogi TV
+https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Mazzika" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mazzika-38012.png" group-title="مصر",Mazzika
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=661076&extension=m3u8
+#EXTINF:-1 tvg-name="Mazzika" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mazzika-38012.png" group-title="مصر",Mazzika
+http://149.100.11.235:8080/Mazzika/index.m3u8
+#EXTINF:-1 tvg-name="MBC 1 Egypt" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-1-egypt-38013-b.png" group-title="مصر",MBC 1 Egypt
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-na/eec141533c90dd34722c503a296dd0d8/index.m3u8
+#EXTINF:-1 tvg-name="MBC Masr" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-masr-38014.png" group-title="مصر",MBC Masr
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d47245db6cdbb1575/index.m3u8
+#EXTINF:-1 tvg-name="MBC Masr 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-masr-2-38015.png" group-title="مصر",MBC Masr 2
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8
+#EXTINF:-1 tvg-name="MBC Masr Drama" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-masr-drama-38016.png" group-title="مصر",MBC Masr Drama
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8
+#EXTINF:-1 tvg-name="Mekameleen TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mekameleen-tv-38017.png" group-title="مصر",Mekameleen TV
+https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Mix Hollywood" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mix-hollywood-38018-b.png" group-title="مصر",Mix Hollywood
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=1211311&extension=m3u8
+#EXTINF:-1 tvg-name="Mix Hollywood" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mix-hollywood-38018-b.png" group-title="مصر",Mix Hollywood
+https://ml-pull-hwc.myco.io/MixTV/hls/index.m3u8
+#EXTINF:-1 tvg-name="NogoumFMTV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/nogoumfmtv-38019-b.png" group-title="مصر",NogoumFMTV
+https://nogoumtv.nrpstream.com/hls/stream.m3u8
+#EXTINF:-1 tvg-name="Rotana Cinema Egypt" tvg-logo="https://amirtv.surge.sh/img/v7/channels/rotana-cinema-egypt-38020-b.png" group-title="مصر",Rotana Cinema Egypt
+https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/playlist.m3u8
+#EXTINF:-1 tvg-name="Watan TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/watan-tv-38021.png" group-title="مصر",Watan TV
+https://rp.tactivemedia.com/watantv_source/live/playlist.m3u8
+#EXTINF:-1 tvg-name="Abdulmajeed Abdullah" tvg-logo="https://amirtv.surge.sh/img/v7/channels/abdulmajeed-abdullah-39000-b.png" group-title="السعودية",Abdulmajeed Abdullah
+https://d2hng5r56zpsbw.cloudfront.net/out/v1/9c4c990f44bb4767bb46271f326dd574/index.m3u8
+#EXTINF:-1 tvg-name="Aflam" tvg-logo="https://amirtv.surge.sh/img/v7/channels/aflam-39001-b.png" group-title="السعودية",Aflam
+https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8
+#EXTINF:-1 tvg-name="Al Arabiya English" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-arabiya-english-39002-b.png" group-title="السعودية",Al Arabiya English
+https://live.alarabiya.net/alarabiapublish/english/playlist_dvr.m3u8
+#EXTINF:-1 tvg-name="Al Ekhbariya" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-ekhbariya-39003-b.png" group-title="السعودية",Al Ekhbariya
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-ekhbaria/297b3ef1cd0633ad9cfba7473a686a06/index.m3u8
+#EXTINF:-1 tvg-name="Al Hadath" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-hadath-39004-b.png" group-title="السعودية",Al Hadath
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-hadath/2ff87ec4c2f3ede35295a20637d9f8fd/index.m3u8
+#EXTINF:-1 tvg-name="Al Quran Al Kareem TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-quran-al-kareem-tv-39005-b.png" group-title="السعودية",Al Quran Al Kareem TV
+http://m.live.net.sa:1935/live/quran/gmswf.m3u8
+#EXTINF:-1 tvg-name="Al Resalah" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-resalah-39006-b.png" group-title="السعودية",Al Resalah
+https://rotana.hibridcdn.net/rotananet/risala_net-7Y83PP5adWixDF93/playlist.m3u8
+#EXTINF:-1 tvg-name="Al Riyadh Radio" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-riyadh-radio-39007-b.png" group-title="السعودية",Al Riyadh Radio
+https://live.kwikmotion.com/sbrksariyadhradiolive/srpksariyadhradio/playlist.m3u8
+#EXTINF:-1 tvg-name="Al Saudiya" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-saudiya-39008-b.png" group-title="السعودية",Al Saudiya
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-saudi-tv/2ad66056b51fd8c1b624854623112e43/index.m3u8
+#EXTINF:-1 tvg-name="Al Saudiya Alaan" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-saudiya-alaan-39009-b.png" group-title="السعودية",Al Saudiya Alaan
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-ksa-now/71ed3aa814c643306c0a8bc4fcc7d17f/index.m3u8
+#EXTINF:-1 tvg-name="Al Sunnah Al Nabawiyah TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-sunnah-al-nabawiyah-tv-39010-b.png" group-title="السعودية",Al Sunnah Al Nabawiyah TV
+http://m.live.net.sa:1935/live/sunnah/gmswf.m3u8
+#EXTINF:-1 tvg-name="Alkhuzama Radio" tvg-logo="https://amirtv.surge.sh/img/v7/channels/alkhuzama-radio-39011-b.png" group-title="السعودية",Alkhuzama Radio
+https://live.kwikmotion.com/sbrksakhuzamaradiolive/srpkhuzama/playlist.m3u8
+#EXTINF:-1 tvg-name="Alwesam TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/alwesam-tv-39012-b.png" group-title="السعودية",Alwesam TV
+https://stream.addresses-sat.com/Alwesam/index.m3u8
+#EXTINF:-1 tvg-name="Asharq Discovery" tvg-logo="https://amirtv.surge.sh/img/v7/channels/asharq-discovery-39013-b.png" group-title="السعودية",Asharq Discovery
+https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8
+#EXTINF:-1 tvg-name="Asharq Documentary" tvg-logo="https://amirtv.surge.sh/img/v7/channels/asharq-documentary-39014.png" group-title="السعودية",Asharq Documentary
+https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist_dvr.m3u8
+#EXTINF:-1 tvg-name="Asharq News" tvg-logo="https://amirtv.surge.sh/img/v7/channels/asharq-news-39015-b.png" group-title="السعودية",Asharq News
+https://live-news.asharq.com/asharq.m3u8
+#EXTINF:-1 tvg-name="Asharq Radio" tvg-logo="https://amirtv.surge.sh/img/v7/channels/asharq-radio-39016-b.png" group-title="السعودية",Asharq Radio
+https://svs.itworkscdn.net/asharqradiovlive/asharqradiov/playlist.m3u8
+#EXTINF:-1 tvg-name="Atfal & Mawaheb TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/atfal-mawaheb-tv-39017-b.png" group-title="السعودية",Atfal & Mawaheb TV
+https://5aafcc5de91f1.streamlock.net/atfal1.com/atfal2/playlist.m3u8
+#EXTINF:-1 tvg-name="Bab Al Hara" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bab-al-hara-39018-b.png" group-title="السعودية",Bab Al Hara
+https://shd-amg-fast.edgenextcdn.net/tx010/playlist.m3u8
+#EXTINF:-1 tvg-name="Big Time Plus" tvg-logo="https://amirtv.surge.sh/img/v7/channels/big-time-plus-39019-b.png" group-title="السعودية",Big Time Plus
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-big-time-plus/924283f994779a311c1389698ff7e736/index.m3u8
+#EXTINF:-1 tvg-name="Dr Pal TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/dr-pal-tv-39020-b.png" group-title="السعودية",Dr Pal TV
+https://stream.cisk.tech/drpal/index.m3u8
+#EXTINF:-1 tvg-name="Fairuz" tvg-logo="https://amirtv.surge.sh/img/v7/channels/fairuz-39021-b.png" group-title="السعودية",Fairuz
+https://shd-amg-fast.edgenextcdn.net/tx029/playlist.m3u8
+#EXTINF:-1 tvg-name="Iqraa Africa & Europe" tvg-logo="https://amirtv.surge.sh/img/v7/channels/iqraa-africa-europe-39022-b.png" group-title="السعودية",Iqraa Africa & Europe
+https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv1/playlist.m3u8
+#EXTINF:-1 tvg-name="Iqraa Arabic" tvg-logo="https://amirtv.surge.sh/img/v7/channels/iqraa-arabic-39023-b.png" group-title="السعودية",Iqraa Arabic
+https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv3/playlist.m3u8
+#EXTINF:-1 tvg-name="Iqraa Quran" tvg-logo="https://amirtv.surge.sh/img/v7/channels/iqraa-quran-39024.png" group-title="السعودية",Iqraa Quran
+https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv2/playlist.m3u8
+#EXTINF:-1 tvg-name="Jeddah Radio" tvg-logo="https://amirtv.surge.sh/img/v7/channels/jeddah-radio-39025-b.png" group-title="السعودية",Jeddah Radio
+https://live.kwikmotion.com/sbrksajeddahradiolive/srpksajeddahradio/chunks.m3u8
+#EXTINF:-1 tvg-name="LBC" tvg-logo="https://amirtv.surge.sh/img/v7/channels/lbc-39026-b.png" group-title="السعودية",LBC
+https://rotana.hibridcdn.net/rotananet/lbc_net-7Y83PP5adWixDF93/playlist.m3u8
+#EXTINF:-1 tvg-name="Majid Al Mohandis" tvg-logo="https://amirtv.surge.sh/img/v7/channels/majid-al-mohandis-39027-b.png" group-title="السعودية",Majid Al Mohandis
+https://shd-amg-fast.edgenextcdn.net/tx019/playlist.m3u8
+#EXTINF:-1 tvg-name="Makkah TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/makkah-tv-39028-b.png" group-title="السعودية",Makkah TV
+https://media2.streambrothers.com:1936/8122/8122/playlist.m3u8
+#EXTINF:-1 tvg-name="Maraya" tvg-logo="https://amirtv.surge.sh/img/v7/channels/maraya-39029-b.png" group-title="السعودية",Maraya
+https://shd-amg-fast.edgenextcdn.net/tx008/playlist.m3u8
+#EXTINF:-1 tvg-name="MBC Loud" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-loud-39030-b.png" group-title="السعودية",MBC Loud
+https://radio-loud-fm.mbc.net/radio-loud-fm_1.m3u8
+#EXTINF:-1 tvg-name="MBC Mood" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-mood-39031.png" group-title="السعودية",MBC Mood
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-mood/78367bf48ccdba501d0d014a10c21031/index.m3u8
+#EXTINF:-1 tvg-name="Mohammed Abdo" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mohammed-abdo-39032-b.png" group-title="السعودية",Mohammed Abdo
+https://d2ow8h651gs7dx.cloudfront.net/out/v1/371fb663da604e659a2fb99bf89d92d4/index.m3u8
+#EXTINF:-1 tvg-name="Movies Action" tvg-logo="https://amirtv.surge.sh/img/v7/channels/movies-action-39033.png" group-title="السعودية",Movies Action
+https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8
+#EXTINF:-1 tvg-name="Movies Thriller" tvg-logo="https://amirtv.surge.sh/img/v7/channels/movies-thriller-39034-b.png" group-title="السعودية",Movies Thriller
+https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8
+#EXTINF:-1 tvg-name="Nidae AlIslam Radio" tvg-logo="https://amirtv.surge.sh/img/v7/channels/nidae-alislam-radio-39035-b.png" group-title="السعودية",Nidae AlIslam Radio
+https://live.kwikmotion.com/sbrksanedaradiolive/srpksanedaradio/playlist.m3u8
+#EXTINF:-1 tvg-name="Panorama FM" tvg-logo="https://amirtv.surge.sh/img/v7/channels/panorama-fm-39036-b.png" group-title="السعودية",Panorama FM
+https://d6izdil55uftn.cloudfront.net/out/v1/0a06d1d6377c47edbd48721ed724bd08/index.m3u8
+#EXTINF:-1 tvg-name="Quran Radio" tvg-logo="https://amirtv.surge.sh/img/v7/channels/quran-radio-39037-b.png" group-title="السعودية",Quran Radio
+https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist.m3u8
+#EXTINF:-1 tvg-name="Rabeh Saqer" tvg-logo="https://amirtv.surge.sh/img/v7/channels/rabeh-saqer-39038-b.png" group-title="السعودية",Rabeh Saqer
+https://shd-amg-fast.edgenextcdn.net/tx004/playlist.m3u8
+#EXTINF:-1 tvg-name="Rashid AlMajed" tvg-logo="https://amirtv.surge.sh/img/v7/channels/rashid-almajed-39039-b.png" group-title="السعودية",Rashid AlMajed
+https://dphwv2ufgnfsq.cloudfront.net/out/v1/59cd80dfe93a479eb8b4d79bc6f225ca/index.m3u8
+#EXTINF:-1 tvg-name="Rotana Cinema KSA" tvg-logo="https://amirtv.surge.sh/img/v7/channels/rotana-cinema-ksa-39040-b.png" group-title="السعودية",Rotana Cinema KSA
+https://rotana.hibridcdn.net/rotananet/cinema_net-7Y83PP5adWixDF93/playlist.m3u8
+#EXTINF:-1 tvg-name="Rotana Khalijia" tvg-logo="https://amirtv.surge.sh/img/v7/channels/rotana-khalijia-39046-b.png" group-title="السعودية",Rotana Khalijia
+https://rotana.hibridcdn.net/rotananet/khaleejiya_net-7Y83PP5adWixDF93/playlist.m3u8
+#EXTINF:-1 tvg-name="Saudi Thaqafiya TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/saudi-thaqafiya-tv-39048-b.png" group-title="السعودية",Saudi Thaqafiya TV
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thaqafeyyah/28c0d2a20dbf1dc049ce15d3973f494b/index.m3u8
+#EXTINF:-1 tvg-name="Saudia Radio" tvg-logo="https://amirtv.surge.sh/img/v7/channels/saudia-radio-39049-b.png" group-title="السعودية",Saudia Radio
+https://live.kwikmotion.com/sbrksasaudiaradiolive/srpksasaudiaradio/playlist.m3u8
+#EXTINF:-1 tvg-name="SBC" tvg-logo="https://amirtv.surge.sh/img/v7/channels/sbc-39050-b.png" group-title="السعودية",SBC
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-sbc/90e09c0c28db26435799b4a14892a167/index.m3u8
+#EXTINF:-1 tvg-name="Tarab" tvg-logo="https://amirtv.surge.sh/img/v7/channels/tarab-39051-b.png" group-title="السعودية",Tarab
+https://shd-amg-fast.edgenextcdn.net/tx002/playlist.m3u8
+#EXTINF:-1 tvg-name="Thikrayat TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/thikrayat-tv-39052-b.png" group-title="السعودية",Thikrayat TV
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thikrayat/8cfa8fe0c96275735745b89c683b27e3/index.m3u8
+#EXTINF:-1 tvg-name="2M" tvg-logo="https://amirtv.surge.sh/img/v7/channels/2m-40000-b.png" group-title="المغرب",2M
+http://185.9.2.18/chid_218/index.m3u8
+#EXTINF:-1 tvg-name="2M Monde" tvg-logo="https://amirtv.surge.sh/img/v7/channels/2m-monde-40001-b.png" group-title="المغرب",2M Monde
+https://cdn-globecast.akamaized.net/live/eds/2m_monde/hls_video_ts_tuhawxpiemz257adfc/2m_monde.m3u8
+#EXTINF:-1 tvg-name="2M Monde +1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/2m-monde-1-40002-b.png" group-title="المغرب",2M Monde +1
+https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8
+#EXTINF:-1 tvg-name="Al Maghribia" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-maghribia-40003-b.png" group-title="المغرب",Al Maghribia
+http://185.9.2.18/chid_205/index.m3u8
+#EXTINF:-1 tvg-name="Arryadia" tvg-logo="https://amirtv.surge.sh/img/v7/channels/arryadia-40004.png" group-title="المغرب",Arryadia
+http://149.100.11.252:8000/play/a065/index.m3u8
+#EXTINF:-1 tvg-name="Chada TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/chada-tv-40005-b.png" group-title="المغرب",Chada TV
+https://edge13.vedge.infomaniak.com/livecast/ik:chadatv/manifest.m3u8
+#EXTINF:-1 tvg-name="CNA" tvg-logo="https://amirtv.surge.sh/img/v7/channels/cna-40006-b.png" group-title="المغرب",CNA
+https://live.creacast.com/cna/stream/playlist.m3u8
+#EXTINF:-1 tvg-name="MBC 5" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-5-40007.png" group-title="المغرب",MBC 5
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8
+#EXTINF:-1 tvg-name="Medi1TV Afrique" tvg-logo="https://amirtv.surge.sh/img/v7/channels/medi1tv-afrique-40008-b.png" group-title="المغرب",Medi1TV Afrique
+https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-afrique_tm7tu45/playlist.m3u8
+#EXTINF:-1 tvg-name="Medi 1 TV Arabic" tvg-logo="https://amirtv.surge.sh/img/v7/channels/medi-1-tv-arabic-40009-b.png" group-title="المغرب",Medi 1 TV Arabic
+https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-arabic_g90v4ec/playlist.m3u8
+#EXTINF:-1 tvg-name="Medi 1 TV Maghreb" tvg-logo="https://amirtv.surge.sh/img/v7/channels/medi-1-tv-maghreb-40010-b.png" group-title="المغرب",Medi 1 TV Maghreb
+https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-maghreb_jnbspmg/playlist.m3u8
+#EXTINF:-1 tvg-name="StoryChannel TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/storychannel-tv-40011-b.png" group-title="المغرب",StoryChannel TV
+https://136044159.r.cdnsun.net/storychannel.m3u8
+#EXTINF:-1 tvg-name="Al Jazeera Documentary" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-jazeera-documentary-41000.png" group-title="قطر",Al Jazeera Documentary
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=1461537&extension=m3u8
+#EXTINF:-1 tvg-name="Al Jazeera Documentary" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-jazeera-documentary-41000.png" group-title="قطر",Al Jazeera Documentary
+https://live-hls-apps-ajd-fa.getaj.net/AJD/index.m3u8
+#EXTINF:-1 tvg-name="Al Maaref TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-maaref-tv-41001-b.png" group-title="قطر",Al Maaref TV
+https://bucharest.zeuscdn724.com/lb0/CH-AL-MA/index.m3u8
+#EXTINF:-1 tvg-name="Al Rayyan" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-rayyan-41002-b.png" group-title="قطر",Al Rayyan
+https://alrayyancdn.vidgyor.com/pub-noalrayy3pwz0l/liveabr/playlist_dvr.m3u8
+#EXTINF:-1 tvg-name="Al Rayyan Al Qadeem" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-rayyan-al-qadeem-41003-b.png" group-title="قطر",Al Rayyan Al Qadeem
+https://alrayyancdn.vidgyor.com/pub-nooldraybinbdh/liveabr/playlist_dvr.m3u8
+#EXTINF:-1 tvg-name="Alkass Four" tvg-logo="https://amirtv.surge.sh/img/v7/channels/alkass-four-41004-b.png" group-title="قطر",Alkass Four
+https://liveeu-gcp.alkassdigital.net/alkass4-p/main.m3u8
+#EXTINF:-1 tvg-name="Alkass One" tvg-logo="https://amirtv.surge.sh/img/v7/channels/alkass-one-41005-b.png" group-title="قطر",Alkass One
+https://liveeu-gcp.alkassdigital.net/alkass1-p/main.m3u8
+#EXTINF:-1 tvg-name="Alkass SHOOF" tvg-logo="https://amirtv.surge.sh/img/v7/channels/alkass-shoof-41006-b.png" group-title="قطر",Alkass SHOOF
+https://liveeu-gcp.alkassdigital.net/shooflive/main.m3u8
+#EXTINF:-1 tvg-name="Alkass SHOOF 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/alkass-shoof-2-41007-b.png" group-title="قطر",Alkass SHOOF 2
+https://liveeu-gcp.alkassdigital.net/shooflive2/main.m3u8
+#EXTINF:-1 tvg-name="Alkass Six" tvg-logo="https://amirtv.surge.sh/img/v7/channels/alkass-six-41008-b.png" group-title="قطر",Alkass Six
+https://liveeu-gcp.alkassdigital.net/alkass6-p/main.m3u8
+#EXTINF:-1 tvg-name="Alkass Three" tvg-logo="https://amirtv.surge.sh/img/v7/channels/alkass-three-41009-b.png" group-title="قطر",Alkass Three
+https://liveeu-gcp.alkassdigital.net/alkass3-p/main.m3u8
+#EXTINF:-1 tvg-name="Alkass Two" tvg-logo="https://amirtv.surge.sh/img/v7/channels/alkass-two-41010-b.png" group-title="قطر",Alkass Two
+https://liveeu-gcp.alkassdigital.net/alkass2-p/main.m3u8
+#EXTINF:-1 tvg-name="Libya Al Ahrar TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/libya-al-ahrar-tv-41011.png" group-title="قطر",Libya Al Ahrar TV
+https://stream-hls.castr.net/64490fcefe045f1b63012886/live_22d9a1f0c69c11ee9441219c2cc6d61f/index.fmp4.m3u8
+#EXTINF:-1 tvg-name="Qatar Television" tvg-logo="https://amirtv.surge.sh/img/v7/channels/qatar-television-41012-b.png" group-title="قطر",Qatar Television
+https://live.kwikmotion.com/qtv1live/qtv1.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Qatar Television 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/qatar-television-2-41013-b.png" group-title="قطر",Qatar Television 2
+https://live.kwikmotion.com/qtv2live/qtv2.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Qatar TV The Holy Quran" tvg-logo="https://amirtv.surge.sh/img/v7/channels/qatar-tv-the-holy-quran-41014-b.png" group-title="قطر",Qatar TV The Holy Quran
+https://qatartv.akamaized.net/hls/live/20000612/qtvquran/master.m3u8
+#EXTINF:-1 tvg-name="QBC" tvg-logo="https://amirtv.surge.sh/img/v7/channels/qbc-41015-b.png" group-title="قطر",QBC
+https://googlecdn1.alkassdigital.net/livestream/qbc4/main.m3u8
+#EXTINF:-1 tvg-name="Ajman TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/ajman-tv-42000-b.png" group-title="الإمارات",Ajman TV
+https://cdn1.logichost.in/ajmantv/live/playlist.m3u8
+#EXTINF:-1 tvg-name="Al Shallal TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-shallal-tv-42001-b.png" group-title="الإمارات",Al Shallal TV
+https://amg01480-alshallalfze-alshallal-ono-q0hfg.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Al Sharqiya Min Kabla" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-sharqiya-min-kabla-42002-b.png" group-title="الإمارات",Al Sharqiya Min Kabla
+https://svs.itworkscdn.net/kablatvlive/kabtv1.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Al Wousta TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-wousta-tv-42003-b.png" group-title="الإمارات",Al Wousta TV
+https://svs.itworkscdn.net/alwoustalive/alwoustatv.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Al Yaum TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-yaum-tv-42004-b.png" group-title="الإمارات",Al Yaum TV
+https://hlspackager.akamaized.net/live/DB/ALYAUM_TV/HLS/ALYAUM_TV.m3u8
+#EXTINF:-1 tvg-name="CNBC Arabiya" tvg-logo="https://amirtv.surge.sh/img/v7/channels/cnbc-arabiya-42005-b.png" group-title="الإمارات",CNBC Arabiya
+https://cnbc-live.akamaized.net/cnbc/master.m3u8
+#EXTINF:-1 tvg-name="Dubai TV International" tvg-logo="https://amirtv.surge.sh/img/v7/channels/dubai-tv-international-42006-b.png" group-title="الإمارات",Dubai TV International
+http://185.9.2.18/chid_139/index.m3u8
+#EXTINF:-1 tvg-name="Fujairah TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/fujairah-tv-42007-b.png" group-title="الإمارات",Fujairah TV
+https://live.kwikmotion.com/fujairahlive/fujairah.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="MBC Persia" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-persia-42008-b.png" group-title="الإمارات",MBC Persia
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8
+#EXTINF:-1 tvg-name="Nour TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/nour-tv-42009-b.png" group-title="الإمارات",Nour TV
+https://cdn.bestream.io:19360/elfaro4/elfaro4.m3u8
+#EXTINF:-1 tvg-name="OSN Movies Action" tvg-logo="https://amirtv.surge.sh/img/v7/channels/osn-movies-action-42010.png" group-title="الإمارات",OSN Movies Action
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=368965&extension=m3u8
+#EXTINF:-1 tvg-name="OSN Movies Action" tvg-logo="https://amirtv.surge.sh/img/v7/channels/osn-movies-action-42010.png" group-title="الإمارات",OSN Movies Action
+http://116.90.120.151:8000/play/a0ax/index.m3u8
+#EXTINF:-1 tvg-name="Peace TV Chinese" tvg-logo="https://amirtv.surge.sh/img/v7/channels/peace-tv-chinese-42011-b.png" group-title="الإمارات",Peace TV Chinese
+https://dzkyvlfyge.erbvr.com/PeaceTvChinese/index.m3u8
+#EXTINF:-1 tvg-name="Pulse95 Radio" tvg-logo="https://amirtv.surge.sh/img/v7/channels/pulse95-radio-42012-b.png" group-title="الإمارات",Pulse95 Radio
+https://svs.itworkscdn.net/pulse95live/pulse96/playlist.m3u8
+#EXTINF:-1 tvg-name="Sharjah 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/sharjah-2-42013-b.png" group-title="الإمارات",Sharjah 2
+https://svs.itworkscdn.net/smc2live/smc2tv.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Sharjah Radio" tvg-logo="https://amirtv.surge.sh/img/v7/channels/sharjah-radio-42014-b.png" group-title="الإمارات",Sharjah Radio
+https://svs.itworkscdn.net/smcradiolive/smcradiolive/playlist.m3u8
+#EXTINF:-1 tvg-name="Sharjah Radio Quran" tvg-logo="https://amirtv.surge.sh/img/v7/channels/sharjah-radio-quran-42015-b.png" group-title="الإمارات",Sharjah Radio Quran
+https://live.kwikmotion.com/smcquranlive/quranradiolive/playlist.m3u8
+#EXTINF:-1 tvg-name="Sharjah Sports" tvg-logo="https://amirtv.surge.sh/img/v7/channels/sharjah-sports-42016.png" group-title="الإمارات",Sharjah Sports
+https://svs.itworkscdn.net/smc4sportslive/smc4tv.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Sharjah TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/sharjah-tv-42017-b.png" group-title="الإمارات",Sharjah TV
+https://live.kwikmotion.com/smc1live/smc1tv.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Watar Radio" tvg-logo="https://amirtv.surge.sh/img/v7/channels/watar-radio-42018-b.png" group-title="الإمارات",Watar Radio
+https://svs.itworkscdn.net/smcwatarlive/smcwatar/playlist.m3u8
+#EXTINF:-1 tvg-name="Bahrain Quran" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bahrain-quran-43000.png" group-title="البحرين",Bahrain Quran
+https://5c7b683162943.streamlock.net/live/ngrp:bahrainquran_all/playlist.m3u8
+#EXTINF:-1 tvg-name="Bahrain Sports 1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bahrain-sports-1-43001.png" group-title="البحرين",Bahrain Sports 1
+https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
+#EXTINF:-1 tvg-name="Bahrain Sports 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bahrain-sports-2-43002.png" group-title="البحرين",Bahrain Sports 2
+https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8
+#EXTINF:-1 tvg-name="Bahrain TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/bahrain-tv-43003.png" group-title="البحرين",Bahrain TV
+https://5c7b683162943.streamlock.net/live/ngrp:bahraintvmain_all/playlist.m3u8
+#EXTINF:-1 tvg-name="Ch4Teen Documentary" tvg-logo="https://amirtv.surge.sh/img/v7/channels/ch4teen-documentary-44000-b.png" group-title="الكويت",Ch4Teen Documentary
+https://ch14.tv/live/ch4teendoc/playlist.m3u8
+#EXTINF:-1 tvg-name="KTV 1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/ktv-1-44001-b.png" group-title="الكويت",KTV 1
+https://kwtktv1ta.cdn.mangomolo.com/ktv1/smil:ktv1.stream.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="KTV 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/ktv-2-44002-b.png" group-title="الكويت",KTV 2
+https://kwtktv2ta.cdn.mangomolo.com/ktv2/smil:ktv2.stream.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="KTV Al Qurain" tvg-logo="https://amirtv.surge.sh/img/v7/channels/ktv-al-qurain-44003-b.png" group-title="الكويت",KTV Al Qurain
+https://kwtktvaqta.cdn.mangomolo.com/ktvaq/smil:tktvaq.stream.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="KTV Arabe" tvg-logo="https://amirtv.surge.sh/img/v7/channels/ktv-arabe-44004-b.png" group-title="الكويت",KTV Arabe
+https://kwtktvata.cdn.mangomolo.com/ktva/smil:tktva.stream.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="KTV Ethraa" tvg-logo="https://amirtv.surge.sh/img/v7/channels/ktv-ethraa-44005-b.png" group-title="الكويت",KTV Ethraa
+https://kwtethta.cdn.mangomolo.com/eth/smil:eth.stream.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="KTV News" tvg-logo="https://amirtv.surge.sh/img/v7/channels/ktv-news-44006-b.png" group-title="الكويت",KTV News
+https://kwtkbta.cdn.mangomolo.com/kb/smil:kb.stream.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="KTV Sport" tvg-logo="https://amirtv.surge.sh/img/v7/channels/ktv-sport-44007-b.png" group-title="الكويت",KTV Sport
+https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="KTV Sport Plus" tvg-logo="https://amirtv.surge.sh/img/v7/channels/ktv-sport-plus-44008-b.png" group-title="الكويت",KTV Sport Plus
+https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="Marina TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/marina-tv-44009-b.png" group-title="الكويت",Marina TV
+https://ffs.gulfsat.com/Marina-TV-HD/index.m3u8
+#EXTINF:-1 tvg-name="Ritmu TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/ritmu-tv-44010-b.png" group-title="الكويت",Ritmu TV
+https://659605a54e9a6.streamlock.net:8443/live/livestream/playlist.m3u8
+#EXTINF:-1 tvg-name="Alerth Alnabawi Channel" tvg-logo="https://amirtv.surge.sh/img/v7/channels/alerth-alnabawi-channel-45000-b.png" group-title="الأردن",Alerth Alnabawi Channel
+http://82.212.74.2:8000/live/7307.m3u8
+#EXTINF:-1 tvg-name="Alhaqeqa Aldawlia" tvg-logo="https://amirtv.surge.sh/img/v7/channels/alhaqeqa-aldawlia-45001-b.png" group-title="الأردن",Alhaqeqa Aldawlia
+https://ghaasiflu.online/alhqeqa/index.m3u8
+#EXTINF:-1 tvg-name="Altaghier TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/altaghier-tv-45002-b.png" group-title="الأردن",Altaghier TV
+https://jmc-live.ercdn.net/altaghier/altaghier.m3u8
+#EXTINF:-1 tvg-name="Amman TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/amman-tv-45003-b.png" group-title="الأردن",Amman TV
+https://ammantv-live.ercdn.net/ammantvhd/ammantvhd.m3u8
+#EXTINF:-1 tvg-name="Jordan Archive" tvg-logo="https://amirtv.surge.sh/img/v7/channels/jordan-archive-45004-b.png" group-title="الأردن",Jordan Archive
+https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Archive/playlist.m3u8
+#EXTINF:-1 tvg-name="Jordan Comedy" tvg-logo="https://amirtv.surge.sh/img/v7/channels/jordan-comedy-45005-b.png" group-title="الأردن",Jordan Comedy
+https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Comedy/playlist.m3u8
+#EXTINF:-1 tvg-name="Jordan Drama" tvg-logo="https://amirtv.surge.sh/img/v7/channels/jordan-drama-45006-b.png" group-title="الأردن",Jordan Drama
+https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Drama/playlist.m3u8
+#EXTINF:-1 tvg-name="Jordan Kitchen" tvg-logo="https://amirtv.surge.sh/img/v7/channels/jordan-kitchen-45007-b.png" group-title="الأردن",Jordan Kitchen
+https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/cooking/playlist.m3u8
+#EXTINF:-1 tvg-name="Jordan Satellite Channel" tvg-logo="https://amirtv.surge.sh/img/v7/channels/jordan-satellite-channel-45008-b.png" group-title="الأردن",Jordan Satellite Channel
+https://jrtv-live.ercdn.net/jordanhd/jordanhd.m3u8
+#EXTINF:-1 tvg-name="Jordan Songs" tvg-logo="https://amirtv.surge.sh/img/v7/channels/jordan-songs-45009-b.png" group-title="الأردن",Jordan Songs
+https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Song/playlist.m3u8
+#EXTINF:-1 tvg-name="Jordan Sport" tvg-logo="https://amirtv.surge.sh/img/v7/channels/jordan-sport-45010-b.png" group-title="الأردن",Jordan Sport
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=660745&extension=m3u8
+#EXTINF:-1 tvg-name="Jordan Sport" tvg-logo="https://amirtv.surge.sh/img/v7/channels/jordan-sport-45010-b.png" group-title="الأردن",Jordan Sport
+http://93.184.10.248/JordanSport/index.m3u8
+#EXTINF:-1 tvg-name="Jordan Tourism" tvg-logo="https://amirtv.surge.sh/img/v7/channels/jordan-tourism-45011-b.png" group-title="الأردن",Jordan Tourism
+https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Tourism/playlist.m3u8
+#EXTINF:-1 tvg-name="Kaifa TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/kaifa-tv-45012-b.png" group-title="الأردن",Kaifa TV
+http://82.212.74.2:8000/live/7311.m3u8
+#EXTINF:-1 tvg-name="Melody FM Jordan" tvg-logo="https://amirtv.surge.sh/img/v7/channels/melody-fm-jordan-45013-b.png" group-title="الأردن",Melody FM Jordan
+https://cdn3.wowza.com/1/OVRrOWxXUEswS2Yv/eGVxSWZy/hls/live/playlist.m3u8
+#EXTINF:-1 tvg-name="Radio Fann Jordan Studio" tvg-logo="https://amirtv.surge.sh/img/v7/channels/radio-fann-jordan-studio-45014-b.png" group-title="الأردن",Radio Fann Jordan Studio
+http://45.63.116.205/hls2/stream1.m3u8
+#EXTINF:-1 tvg-name="Radio Yaqeen Jordan City View" tvg-logo="https://amirtv.surge.sh/img/v7/channels/radio-yaqeen-jordan-city-view-45015-b.png" group-title="الأردن",Radio Yaqeen Jordan City View
+http://45.63.116.205/hls4/stream1.m3u8
+#EXTINF:-1 tvg-name="Rotana Radio Jordan Studio" tvg-logo="https://amirtv.surge.sh/img/v7/channels/rotana-radio-jordan-studio-45016-b.png" group-title="الأردن",Rotana Radio Jordan Studio
+http://45.63.116.205/hls/stream1.m3u8
+#EXTINF:-1 tvg-name="Rotana Tarab Jordan City View" tvg-logo="https://amirtv.surge.sh/img/v7/channels/rotana-tarab-jordan-city-view-45017-b.png" group-title="الأردن",Rotana Tarab Jordan City View
+http://45.63.116.205/hls3/stream1.m3u8
+#EXTINF:-1 tvg-name="El Watania 1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/el-watania-1-46000-b.png" group-title="تونس",El Watania 1
+https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/chunklist.m3u8
+#EXTINF:-1 tvg-name="El Watania 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/el-watania-2-46001-b.png" group-title="تونس",El Watania 2
+https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/playlist.m3u8?DVR
+#EXTINF:-1 tvg-name="Jawhara TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/jawhara-tv-46002-b.png" group-title="تونس",Jawhara TV
+http://streaming.toutech.net:1935/live/mp4:jawharafm.sdp/playlist.m3u8
+#EXTINF:-1 tvg-name="Mosaique FM" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mosaique-fm-46003-b.png" group-title="تونس",Mosaique FM
+https://webcam.mosaiquefm.net/mosatv/_definst_/studio/playlist.m3u8?DVR
+#EXTINF:-1 tvg-name="StoryChannel TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/storychannel-tv-46004-b.png" group-title="تونس",StoryChannel TV
+https://136044159.r.cdnsun.net/storychannel.m3u8
+#EXTINF:-1 tvg-name="Al Masar TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-masar-tv-47000-b.png" group-title="ليبيا",Al Masar TV
+https://starmenajo.com/hls/almasar/index.m3u8
+#EXTINF:-1 tvg-name="Libya Al Ahrar TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/libya-al-ahrar-tv-47001.png" group-title="ليبيا",Libya Al Ahrar TV
+https://stream-hls.castr.net/64490fcefe045f1b63012886/live_22d9a1f0c69c11ee9441219c2cc6d61f/index.fmp4.m3u8
+#EXTINF:-1 tvg-name="Libya Al Wataniya" tvg-logo="https://amirtv.surge.sh/img/v7/channels/libya-al-wataniya-47002-b.png" group-title="ليبيا",Libya Al Wataniya
+https://cdn-globecast.akamaized.net/live/eds/libya_al_watanya/hls_roku/index.m3u8
+#EXTINF:-1 tvg-name="StoryChannel TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/storychannel-tv-47003-b.png" group-title="ليبيا",StoryChannel TV
+https://136044159.r.cdnsun.net/storychannel.m3u8
+#EXTINF:-1 tvg-name="Tanasuh TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/tanasuh-tv-47004-b.png" group-title="ليبيا",Tanasuh TV
+https://kilolink.pulsarstarsolutions.com/live/smil:tanasuhtv.smil/manifest.m3u8
+#EXTINF:-1 tvg-name="Wasat TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/wasat-tv-47005-b.png" group-title="ليبيا",Wasat TV
+https://alwasattv.hibridcdn.net/alwasattv/alwasat_abr/playlist.m3u8
+#EXTINF:-1 tvg-name="AL24 News" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al24-news-48000-b.png" group-title="الجزائر",AL24 News
+https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_240p/chunks.m3u8
+#EXTINF:-1 tvg-name="Amou Yazid TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/amou-yazid-tv-48001-b.png" group-title="الجزائر",Amou Yazid TV
+http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8
+#EXTINF:-1 tvg-name="CNA" tvg-logo="https://amirtv.surge.sh/img/v7/channels/cna-48002-b.png" group-title="الجزائر",CNA
+https://live.creacast.com/cna/stream/playlist.m3u8
+#EXTINF:-1 tvg-name="El-Heddaf TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/el-heddaf-tv-48003.png" group-title="الجزائر",El-Heddaf TV
+https://live.elheddaftv.com:8081/elheddaftv/index.m3u8
+#EXTINF:-1 tvg-name="Elwatania TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/elwatania-tv-48004-b.png" group-title="الجزائر",Elwatania TV
+https://livesstream.work.gd:5443/WebRTCApp/streams/stream.m3u8
+#EXTINF:-1 tvg-name="StoryChannel TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/storychannel-tv-48005-b.png" group-title="الجزائر",StoryChannel TV
+https://136044159.r.cdnsun.net/storychannel.m3u8
+#EXTINF:-1 tvg-name="TV2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/tv2-48006-b.png" group-title="الجزائر",TV2
+http://185.9.2.18/chid_347/index.m3u8
+#EXTINF:-1 tvg-name="ALG| EL FADJR TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/alg-el-fadjr-tv-48007-b.png" group-title="الجزائر",ALG| EL FADJR TV
+https://od.lk/s/MTRfNDU5NDI0MjhfTVdXbXg/ALG_%20EL%20FADJR%20TV.m3u8
+#EXTINF:-1 tvg-name="ABNsat" tvg-logo="https://amirtv.surge.sh/img/v7/channels/abnsat-49000-b.png" group-title="العراق",ABNsat
+https://mediaserver.abnvideos.com/streams/abnsat.m3u8
+#EXTINF:-1 tvg-name="Afaq TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/afaq-tv-49001-b.png" group-title="العراق",Afaq TV
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=660394&extension=m3u8
+#EXTINF:-1 tvg-name="Afaq TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/afaq-tv-49001-b.png" group-title="العراق",Afaq TV
+https://stream.afaq.iq/live/channel/afaqtv/playlist.m3u8
+#EXTINF:-1 tvg-name="Afarin Baxcha" tvg-logo="https://amirtv.surge.sh/img/v7/channels/afarin-baxcha-49002-b.png" group-title="العراق",Afarin Baxcha
+https://5dcabf026b188.streamlock.net/afarinTV/livestream/playlist.m3u8
+#EXTINF:-1 tvg-name="Afarin TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/afarin-tv-49003.png" group-title="العراق",Afarin TV
+https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8
+#EXTINF:-1 tvg-name="Al Iraqia" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-iraqia-49004-b.png" group-title="العراق",Al Iraqia
+https://imn-live.esite-lab.com/hls/iraqia-general.m3u8
+#EXTINF:-1 tvg-name="Al Iraqia Kurdish" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-iraqia-kurdish-49005-b.png" group-title="العراق",Al Iraqia Kurdish
+https://imn-live.esite-lab.com/hls/iraqia-kurdish.m3u8
+#EXTINF:-1 tvg-name="Al Iraqia News" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-iraqia-news-49006-b.png" group-title="العراق",Al Iraqia News
+https://imn-live.esite-lab.com/hls/iraqia-news.m3u8
+#EXTINF:-1 tvg-name="Al Iraqia Sport" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-iraqia-sport-49007-b.png" group-title="العراق",Al Iraqia Sport
+https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8
+#EXTINF:-1 tvg-name="Al Janoub TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-janoub-tv-49008-b.png" group-title="العراق",Al Janoub TV
+https://live.alissahost.net/hls/test.m3u8
+#EXTINF:-1 tvg-name="Al Rasheed TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-rasheed-tv-49009-b.png" group-title="العراق",Al Rasheed TV
+https://media1.livaat.com/static/AL-RASHEED-HD/playlist.m3u8
+#EXTINF:-1 tvg-name="Al Sharqiya" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-sharqiya-49010.png" group-title="العراق",Al Sharqiya
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=660411&extension=m3u8
+#EXTINF:-1 tvg-name="Al Sharqiya" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-sharqiya-49010.png" group-title="العراق",Al Sharqiya
+http://185.9.2.18/chid_144/index.m3u8
+#EXTINF:-1 tvg-name="Al-Aimma TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-aimma-tv-49011-b.png" group-title="العراق",Al-Aimma TV
+https://alaimma.tv/live/index.m3u8
+#EXTINF:-1 tvg-name="Al-Jawadain TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-jawadain-tv-49012-b.png" group-title="العراق",Al-Jawadain TV
+https://live.aljawadain.org/live/aljawadaintv/playlist.m3u8
+#EXTINF:-1 tvg-name="Al-Naeem TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-naeem-tv-49013-b.png" group-title="العراق",Al-Naeem TV
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=660393&extension=m3u8
+#EXTINF:-1 tvg-name="Al-Naeem TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-naeem-tv-49013-b.png" group-title="العراق",Al-Naeem TV
+http://37.238.136.61/hls/stream.m3u8
+#EXTINF:-1 tvg-name="Al-Sharqiya News" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-sharqiya-news-49014-b.png" group-title="العراق",Al-Sharqiya News
+https://5d94523502c2d.streamlock.net/alsharqiyalive/mystream/playlist.m3u8
+#EXTINF:-1 tvg-name="Alabbassia TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/alabbassia-tv-49015-b.png" group-title="العراق",Alabbassia TV
+https://stream.alabbassia.com/live/alabbassia/index.m3u8
+#EXTINF:-1 tvg-name="Alawla TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/alawla-tv-49016-b.png" group-title="العراق",Alawla TV
+https://live.alawla.tv/hls/stream.m3u8
+#EXTINF:-1 tvg-name="Alghadeer TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/alghadeer-tv-49017.png" group-title="العراق",Alghadeer TV
+https://sd343444.vodu.store:3356/live/Alghadeer/index.m3u8
+#EXTINF:-1 tvg-name="Alhurra" tvg-logo="https://amirtv.surge.sh/img/v7/channels/alhurra-49018.png" group-title="العراق",Alhurra
+https://mbn-ingest-worldsafe.akamaized.net/hls/live/2038900/MBN_Alhurra_Worldsafe_HLS/master.m3u8
+#EXTINF:-1 tvg-name="Alhurra Iraq" tvg-logo="https://amirtv.surge.sh/img/v7/channels/alhurra-iraq-49019-b.png" group-title="العراق",Alhurra Iraq
+https://mbn-ingest-worldsafe.akamaized.net/hls/live/2038899/MBN_Iraq_Worldsafe_HLS/master.m3u8
+#EXTINF:-1 tvg-name="Alquran" tvg-logo="https://amirtv.surge.sh/img/v7/channels/alquran-49020-b.png" group-title="العراق",Alquran
+https://ktvlive.online/stream/hls/ch1.m3u8
+#EXTINF:-1 tvg-name="Amozhgary TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/amozhgary-tv-49021-b.png" group-title="العراق",Amozhgary TV
+https://app-live.org/live/3268334b/index.m3u8
+#EXTINF:-1 tvg-name="Anwar TV2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/anwar-tv2-49022-b.png" group-title="العراق",Anwar TV2
+https://cloud.odysee.live/content/f92670235a1ce2bce4cf77671cc4dcc2188baa1d/master.m3u8
+#EXTINF:-1 tvg-name="AVA Family" tvg-logo="https://amirtv.surge.sh/img/v7/channels/ava-family-49023-b.png" group-title="العراق",AVA Family
+https://familyhls.avatv.live/hls/stream.m3u8
+#EXTINF:-1 tvg-name="Avar TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/avar-tv-49024-b.png" group-title="العراق",Avar TV
+https://avr.host247.net/live/AvarTv/playlist.m3u8
+#EXTINF:-1 tvg-name="BeitolAbbas TV Channel" tvg-logo="https://amirtv.surge.sh/img/v7/channels/beitolabbas-tv-channel-49025-b.png" group-title="العراق",BeitolAbbas TV Channel
+https://live.beitolabbas.tv/live/beitolabbastv.m3u8
+#EXTINF:-1 tvg-name="Channel 8 Kurdish" tvg-logo="https://amirtv.surge.sh/img/v7/channels/channel-8-kurdish-49026-b.png" group-title="العراق",Channel 8 Kurdish
+https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8
+#EXTINF:-1 tvg-name="Dijlah TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/dijlah-tv-49027-b.png" group-title="العراق",Dijlah TV
+https://ghaasiflu.online/Dijlah/index.m3u8
+#EXTINF:-1 tvg-name="EmanTv" tvg-logo="https://amirtv.surge.sh/img/v7/channels/emantv-49028-b.png" group-title="العراق",EmanTv
+https://avr.host247.net/live/emantv/playlist.m3u8
+#EXTINF:-1 tvg-name="FarmodaTV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/farmodatv-49029-b.png" group-title="العراق",FarmodaTV
+https://avr.host247.net/live/FarmodaTV/playlist.m3u8
+#EXTINF:-1 tvg-name="Imam Hussein TV 1" tvg-logo="https://amirtv.surge.sh/img/v7/channels/imam-hussein-tv-1-49030-b.png" group-title="العراق",Imam Hussein TV 1
+http://fa.imamhossaintv.com/live/ih1.m3u8
+#EXTINF:-1 tvg-name="Imam Hussein TV 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/imam-hussein-tv-2-49031-b.png" group-title="العراق",Imam Hussein TV 2
+http://ar.imamhossaintv.com/live/ih2.m3u8
+#EXTINF:-1 tvg-name="Imam Hussein TV 3" tvg-logo="https://amirtv.surge.sh/img/v7/channels/imam-hussein-tv-3-49032-b.png" group-title="العراق",Imam Hussein TV 3
+http://en.imamhossaintv.com/live/ih3.m3u8
+#EXTINF:-1 tvg-name="Imam Hussein TV 4" tvg-logo="https://amirtv.surge.sh/img/v7/channels/imam-hussein-tv-4-49033-b.png" group-title="العراق",Imam Hussein TV 4
+http://ur.imamhossaintv.com/live/ih4.m3u8
+#EXTINF:-1 tvg-name="Imam Hussein TV 5" tvg-logo="https://amirtv.surge.sh/img/v7/channels/imam-hussein-tv-5-49034-b.png" group-title="العراق",Imam Hussein TV 5
+http://live.al-zahratv.com/live/playlist.m3u8
+#EXTINF:-1 tvg-name="Imam Hussein TV 6" tvg-logo="https://amirtv.surge.sh/img/v7/channels/imam-hussein-tv-6-49035-b.png" group-title="العراق",Imam Hussein TV 6
+http://live.imamhossaintv.com/live/ih6.m3u8
+#EXTINF:-1 tvg-name="iNEWS TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/inews-tv-49036-b.png" group-title="العراق",iNEWS TV
+https://live.i-news.tv/hls/stream.m3u8
+#EXTINF:-1 tvg-name="Iraq Future" tvg-logo="https://amirtv.surge.sh/img/v7/channels/iraq-future-49037-b.png" group-title="العراق",Iraq Future
+https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_040/Stream/playlist.m3u8
+#EXTINF:-1 tvg-name="Ishtar TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/ishtar-tv-49038-b.png" group-title="العراق",Ishtar TV
+https://stream.ishtartv.com/live/iShtarHD/playlist.m3u8
+#EXTINF:-1 tvg-name="Karbala Documentary" tvg-logo="https://amirtv.surge.sh/img/v7/channels/karbala-documentary-49039-b.png" group-title="العراق",Karbala Documentary
+https://ktvlive.online/stream/hls/ch3.m3u8
+#EXTINF:-1 tvg-name="Kurd Channel" tvg-logo="https://amirtv.surge.sh/img/v7/channels/kurd-channel-49040-b.png" group-title="العراق",Kurd Channel
+https://kurdchhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-name="Kurdistan 24" tvg-logo="https://amirtv.surge.sh/img/v7/channels/kurdistan-24-49041-b.png" group-title="العراق",Kurdistan 24
+https://hlspackager.akamaized.net/live/DB/K24/HLS/K24.m3u8
+#EXTINF:-1 tvg-name="Kurdistan TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/kurdistan-tv-49042-b.png" group-title="العراق",Kurdistan TV
+https://5a3ed7a72ed4b.streamlock.net/live/SMIL:myStream.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Kurdsat" tvg-logo="https://amirtv.surge.sh/img/v7/channels/kurdsat-49043.png" group-title="العراق",Kurdsat
+https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8
+#EXTINF:-1 tvg-name="Kurdsat News" tvg-logo="https://amirtv.surge.sh/img/v7/channels/kurdsat-news-49044-b.png" group-title="العراق",Kurdsat News
+https://hlspackager.akamaized.net/live/DB/KURDSAT_NEWS/HLS/KURDSAT_NEWS.m3u8
+#EXTINF:-1 tvg-name="Manu Chat" tvg-logo="https://amirtv.surge.sh/img/v7/channels/manu-chat-49045-b.png" group-title="العراق",Manu Chat
+https://vmi747311.contaboserver.net/hls/livetv.m3u8
+#EXTINF:-1 tvg-name="Marjaeyat TV Arabic" tvg-logo="https://amirtv.surge.sh/img/v7/channels/marjaeyat-tv-arabic-49046-b.png" group-title="العراق",Marjaeyat TV Arabic
+https://livefa.marjaeyattv.com/mtv_ar/playlist.m3u8
+#EXTINF:-1 tvg-name="Marjaeyat TV English" tvg-logo="https://amirtv.surge.sh/img/v7/channels/marjaeyat-tv-english-49047-b.png" group-title="العراق",Marjaeyat TV English
+https://livefa.marjaeyattv.com/mtv_en/playlist.m3u8
+#EXTINF:-1 tvg-name="Marjaeyat TV Persian" tvg-logo="https://amirtv.surge.sh/img/v7/channels/marjaeyat-tv-persian-49048-b.png" group-title="العراق",Marjaeyat TV Persian
+https://livefa.marjaeyattv.com/mtv_fa/playlist.m3u8
+#EXTINF:-1 tvg-name="MBC Iraq" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mbc-iraq-49049-b.png" group-title="العراق",MBC Iraq
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-iraq/e38c44b1b43474e1c39cb5b90203691e/index.m3u8
+#EXTINF:-1 tvg-name="Mixkurdy" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mixkurdy-49050-b.png" group-title="العراق",Mixkurdy
+https://avr.host247.net/live/Mix-kurdy/playlist.m3u8
+#EXTINF:-1 tvg-name="NRT TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/nrt-tv-49051.png" group-title="العراق",NRT TV
+https://media.streambrothers.com:1936/8226/8226/playlist.m3u8
+#EXTINF:-1 tvg-name="Payam TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/payam-tv-49052-b.png" group-title="العراق",Payam TV
+https://hlspackager.akamaized.net/live/DB/PAYAM_TV/HLS/PAYAM_TV.m3u8
+#EXTINF:-1 tvg-name="Rudaw TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/rudaw-tv-49053.png" group-title="العراق",Rudaw TV
+https://hlspackager.akamaized.net/live/DB/RUDAW/HLS/RUDAW.m3u8
+#EXTINF:-1 tvg-name="Samarra TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/samarra-tv-49054-b.png" group-title="العراق",Samarra TV
+https://live.bradosti.net/live/samaraweb_playlist.m3u8
+#EXTINF:-1 tvg-name="Shams TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shams-tv-49055-b.png" group-title="العراق",Shams TV
+https://stream.shams.tv/hls/stream.m3u8
+#EXTINF:-1 tvg-name="UTV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/utv-49056-b.png" group-title="العراق",UTV
+https://mn-nl.mncdn.com/utviraqi2/64c80359/index.m3u8
+#EXTINF:-1 tvg-name="Waar TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/waar-tv-49057.png" group-title="العراق",Waar TV
+https://hlspackager.akamaized.net/live/DB/WAAR_HD/HLS/WAAR_HD.m3u8
+#EXTINF:-1 tvg-name="Zagros TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/zagros-tv-49058-b.png" group-title="العراق",Zagros TV
+https://hlspackager.akamaized.net/live/DB/ZAGROS_TV/HLS/ZAGROS_TV.m3u8
+#EXTINF:-1 tvg-name="Al Alamiya 2" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-alamiya-2-50000-b.png" group-title="السودان",Al Alamiya 2
+http://82.212.74.98:8000/live/7815.m3u8
+#EXTINF:-1 tvg-name="Dabanga TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/dabanga-tv-50001-b.png" group-title="السودان",Dabanga TV
+https://hls.dabangasudan.org/hls/stream.m3u8
+#EXTINF:-1 tvg-name="Sudan TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/sudan-tv-50002-b.png" group-title="السودان",Sudan TV
+https://cdn-globecast.akamaized.net/live/eds/sudan_tv/hls_roku/index.m3u8
+#EXTINF:-1 tvg-name="Aghani Aghani TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/aghani-aghani-tv-51000-b.png" group-title="لبنان",Aghani Aghani TV
+https://cdn.streamlane.tv/hls/aghanitv/index.m3u8
+#EXTINF:-1 tvg-name="Al Ittihad" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-ittihad-51001.png" group-title="لبنان",Al Ittihad
+http://185.105.4.151:8080/_defapp_/ittihad/index.m3u8
+#EXTINF:-1 tvg-name="Al Jadeed" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-jadeed-51002-b.png" group-title="لبنان",Al Jadeed
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:C4:1C:65&stream=660511&extension=m3u8
+#EXTINF:-1 tvg-name="Al Jadeed" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-jadeed-51002-b.png" group-title="لبنان",Al Jadeed
+http://185.9.2.18/chid_391/mono.m3u8
+#EXTINF:-1 tvg-name="Al Manar" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-manar-51003-b.png" group-title="لبنان",Al Manar
+https://edge.fastpublish.me/live/index.m3u8
+#EXTINF:-1 tvg-name="Al Mayadeen" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-mayadeen-51004-b.png" group-title="لبنان",Al Mayadeen
+https://mdnlv.cdn.octivid.com/almdn/smil:mpegts.stream.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Aliman TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/aliman-tv-51005-b.png" group-title="لبنان",Aliman TV
+https://svs.itworkscdn.net/alimanlive/imantv.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="ALWifak News TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/alwifak-news-tv-51006-b.png" group-title="لبنان",ALWifak News TV
+http://alwifaklive.info:1935/live/myStream/playlist.m3u8
+#EXTINF:-1 tvg-name="Arabica TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/arabica-tv-51007-b.png" group-title="لبنان",Arabica TV
+http://istream.binarywaves.com:8081/hls/arabica/playlist.m3u8
+#EXTINF:-1 tvg-name="Assirat TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/assirat-tv-51008-b.png" group-title="لبنان",Assirat TV
+https://softverse.b-cdn.net/Assirat/assiratobs/playlist.m3u8
+#EXTINF:-1 tvg-name="CharityTV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/charitytv-51009-b.png" group-title="لبنان",CharityTV
+http://185.105.4.236:1935/live/ngrp:livestream_all/live.m3u8
+#EXTINF:-1 tvg-name="Future TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/future-tv-51010.png" group-title="لبنان",Future TV
+https://live.kwikmotion.com/futurelive/ftv.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Lana TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/lana-tv-51011-b.png" group-title="لبنان",Lana TV
+https://cdn.streamlane.tv/hls/ltv/master.m3u8
+#EXTINF:-1 tvg-name="mfm" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mfm-51012-b.png" group-title="لبنان",mfm
+https://hms.pfs.gdn/hms/v1/broadcast/hlmvmp2hfriode891/playlist.m3u8
+#EXTINF:-1 tvg-name="MTV Lebanon" tvg-logo="https://amirtv.surge.sh/img/v7/channels/mtv-lebanon-51013-b.png" group-title="لبنان",MTV Lebanon
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mtv-lebanon/b8ebb2a5affb812f1541712adde10e26/index.m3u8
+#EXTINF:-1 tvg-name="Nabaa TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/nabaa-tv-51014-b.png" group-title="لبنان",Nabaa TV
+http://31.14.40.237:1935/live/Nabaa/playlist.m3u8
+#EXTINF:-1 tvg-name="Nour Al Koddass" tvg-logo="https://amirtv.surge.sh/img/v7/channels/nour-al-koddass-51015-b.png" group-title="لبنان",Nour Al Koddass
+https://svs.itworkscdn.net/nour1satlive/livestream/playlist.m3u8
+#EXTINF:-1 tvg-name="Nour Al Sharq" tvg-logo="https://amirtv.surge.sh/img/v7/channels/nour-al-sharq-51016-b.png" group-title="لبنان",Nour Al Sharq
+https://svs.itworkscdn.net/nour8satlive/livestream/playlist.m3u8
+#EXTINF:-1 tvg-name="Nour El Shabeb" tvg-logo="https://amirtv.surge.sh/img/v7/channels/nour-el-shabeb-51017-b.png" group-title="لبنان",Nour El Shabeb
+https://svs.itworkscdn.net/nour3satlive/livestream/playlist.m3u8
+#EXTINF:-1 tvg-name="Nour Mariam" tvg-logo="https://amirtv.surge.sh/img/v7/channels/nour-mariam-51018-b.png" group-title="لبنان",Nour Mariam
+https://svs.itworkscdn.net/nour9satlive/livestream/playlist.m3u8
+#EXTINF:-1 tvg-name="NourSAT" tvg-logo="https://amirtv.surge.sh/img/v7/channels/noursat-51019-b.png" group-title="لبنان",NourSAT
+https://svs.itworkscdn.net/nour4satlive/livestream/playlist.m3u8
+#EXTINF:-1 tvg-name="Noursat English" tvg-logo="https://amirtv.surge.sh/img/v7/channels/noursat-english-51020-b.png" group-title="لبنان",Noursat English
+https://svs.itworkscdn.net/noursatenglive/noursateng.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="One TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/one-tv-51021-b.png" group-title="لبنان",One TV
+https://hms.pfs.gdn/v1/broadcast/one/playlist.m3u8
+#EXTINF:-1 tvg-name="OneFM" tvg-logo="https://amirtv.surge.sh/img/v7/channels/onefm-51022-b.png" group-title="لبنان",OneFM
+https://hms.pfs.gdn/v1/broadcast/onefm/playlist.m3u8
+#EXTINF:-1 tvg-name="OTV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/otv-51023-b.png" group-title="لبنان",OTV
+https://otv.hibridcdn.net/otv/tv_abr/playlist.m3u8
+#EXTINF:-1 tvg-name="Palestine Al Yawm" tvg-logo="https://amirtv.surge.sh/img/v7/channels/palestine-al-yawm-51024-b.png" group-title="لبنان",Palestine Al Yawm
+https://live.paltodaytv.com/paltv/live/playlist_sfm4s.m3u8
+#EXTINF:-1 tvg-name="Red TV Lebanon" tvg-logo="https://amirtv.surge.sh/img/v7/channels/red-tv-lebanon-51025-b.png" group-title="لبنان",Red TV Lebanon
+https://live.kwikmotion.com/redtvlive/redtv.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Senses TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/senses-tv-51026-b.png" group-title="لبنان",Senses TV
+http://31.14.41.69:8080/hls/sensesonline/index.m3u8
+#EXTINF:-1 tvg-name="Taha TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/taha-tv-51027-b.png" group-title="لبنان",Taha TV
+https://stream.starmenajo.com/hls/app/live/ts:fhd.m3u8
+#EXTINF:-1 tvg-name="Tele Liban" tvg-logo="https://amirtv.surge.sh/img/v7/channels/tele-liban-51028-b.png" group-title="لبنان",Tele Liban
+https://cdn.catiacast.video/abr/ed8f807e2548db4507d2a6f4ba0c4a06/playlist.m3u8
+#EXTINF:-1 tvg-name="UNews" tvg-logo="https://amirtv.surge.sh/img/v7/channels/unews-51029.png" group-title="لبنان",UNews
+https://cdn.catiacast.video/abr/9436b5ab3c1171ab04a59af11951292f/playlist.m3u8
+#EXTINF:-1 tvg-name="Voice of Lebanon" tvg-logo="https://amirtv.surge.sh/img/v7/channels/voice-of-lebanon-51030-b.png" group-title="لبنان",Voice of Lebanon
+https://svs.itworkscdn.net/vdltvlive/vdltv.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="LBC HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/lbc-51031-b.png" group-title="لبنان",LBC HD
+https://od.lk/s/MTRfNDU5Mjc4OTNfcDd2ME8/LB%20-%20LBC%20HD.m3u8
+#EXTINF:-1 tvg-name="LBC International" tvg-logo="https://amirtv.surge.sh/img/v7/channels/lbc-international-51032-b.png" group-title="لبنان",LBC International
+https://od.lk/s/MTRfNDU5Mjc4OTRfanB4djY/LB%20-%20LBC%20INTERNATIONAL.m3u8
+#EXTINF:-1 tvg-name="LBC 2 HD" tvg-logo="https://amirtv.surge.sh/img/v7/channels/lbc-2-51033-b.png" group-title="لبنان",LBC 2 HD
+https://od.lk/s/MTRfNDU5Mjc4NzVfQ3V4YUc/LBC%202%20HD.m3u8
+#EXTINF:-1 tvg-name="Ajyal TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/ajyal-tv-52000-b.png" group-title="فلسطين",Ajyal TV
+http://htvajyal.mada.ps:8888/ajyal/index.m3u8
+#EXTINF:-1 tvg-name="Al Madina" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-madina-52001-b.png" group-title="فلسطين",Al Madina
+https://streaming.zaytonatube.com:8081/AlMadinatv/almadina21/index.m3u8
+#EXTINF:-1 tvg-name="Al Najah News" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-najah-news-52002-b.png" group-title="فلسطين",Al Najah News
+https://streaming.najah.edu:8443/hls/AlNajah.m3u8
+#EXTINF:-1 tvg-name="Falastini TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/falastini-tv-52003-b.png" group-title="فلسطين",Falastini TV
+https://rp.tactivemedia.com/palestiniantv_source/live/playlist.m3u8
+#EXTINF:-1 tvg-name="Holy Quran Radio Nablus" tvg-logo="https://amirtv.surge.sh/img/v7/channels/holy-quran-radio-nablus-52004-b.png" group-title="فلسطين",Holy Quran Radio Nablus
+http://streaming.zaytonatube.com:8080/holyquran/holyquran/video.m3u8
+#EXTINF:-1 tvg-name="Kolalnas TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/kolalnas-tv-52005-b.png" group-title="فلسطين",Kolalnas TV
+https://htvint.mada.ps/kolalnas/index.m3u8
+#EXTINF:-1 tvg-name="Ma'an TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/ma-an-tv-52006-b.png" group-title="فلسطين",Ma'an TV
+https://htvmada.mada.ps:4443/maannews/index.m3u8
+#EXTINF:-1 tvg-name="MusawaChannel" tvg-logo="https://amirtv.surge.sh/img/v7/channels/musawachannel-52007-b.png" group-title="فلسطين",MusawaChannel
+https://pbc.furrera.ps/musawahd/index.m3u8
+#EXTINF:-1 tvg-name="Nablus TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/nablus-tv-52008-b.png" group-title="فلسطين",Nablus TV
+http://htvmada.mada.ps:8888/nabluslive/index.m3u8
+#EXTINF:-1 tvg-name="Palestine Edu" tvg-logo="https://amirtv.surge.sh/img/v7/channels/palestine-edu-52009-b.png" group-title="فلسطين",Palestine Edu
+https://pbc.furrera.ps/PalestineEDU/index.m3u8
+#EXTINF:-1 tvg-name="Palestine Mubasher" tvg-logo="https://amirtv.surge.sh/img/v7/channels/palestine-mubasher-52010-b.png" group-title="فلسطين",Palestine Mubasher
+https://pbc.furrera.ps/palestinelivehd/index.m3u8
+#EXTINF:-1 tvg-name="Palestine Satellite Channel" tvg-logo="https://amirtv.surge.sh/img/v7/channels/palestine-satellite-channel-52011.png" group-title="فلسطين",Palestine Satellite Channel
+https://pbc.furrera.ps/palestinehd/index.m3u8
+#EXTINF:-1 tvg-name="Palestine Today" tvg-logo="https://amirtv.surge.sh/img/v7/channels/palestine-today-52012-b.png" group-title="فلسطين",Palestine Today
+https://live.paltodaytv.com/paltv/live/playlist.m3u8
+#EXTINF:-1 tvg-name="Radio Albalad TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/radio-albalad-tv-52013-b.png" group-title="فلسطين",Radio Albalad TV
+http://streaming.zaytonatube.com:8080/radioalbalad/radioalbalad/playlist.m3u8
+#EXTINF:-1 tvg-name="Rajeen TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/rajeen-tv-52014-b.png" group-title="فلسطين",Rajeen TV
+https://mn-nl.mncdn.com/palabroad/live/playlist.m3u8
+#EXTINF:-1 tvg-name="Seraj TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/seraj-tv-52015-b.png" group-title="فلسطين",Seraj TV
+https://43869de4e1a0d641.servers.dvcloud.tv/hls/al_aqsa_channel/6udfi7v8a3eof6nlps6e9ovfrs65c7l7.m3u8
+#EXTINF:-1 tvg-name="Shabab FM" tvg-logo="https://amirtv.surge.sh/img/v7/channels/shabab-fm-52016-b.png" group-title="فلسطين",Shabab FM
+https://streaming.zaytonatube.com:8081/ShababFM/shabab/index.m3u8
+#EXTINF:-1 tvg-name="Watar TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/watar-tv-52017-b.png" group-title="فلسطين",Watar TV
+http://htvint.mada.ps:8889/orient/index.m3u8
+#EXTINF:-1 tvg-name="Wattan TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/wattan-tv-52018-b.png" group-title="فلسطين",Wattan TV
+https://htvmada.mada.ps:4443/wattan/index.m3u8
+#EXTINF:-1 tvg-name="Al-Souriya TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/al-souriya-tv-53000-b.png" group-title="سوريا",Al-Souriya TV
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-souriya-tv/e3150760fa5fd62776225433b8c3d406/index.m3u8
+#EXTINF:-1 tvg-name="Alalam News Channel Syria" tvg-logo="https://amirtv.surge.sh/img/v7/channels/alalam-news-channel-syria-53001-b.png" group-title="سوريا",Alalam News Channel Syria
+http://live2.alalam.ir/live/Alalam/index.m3u8
+#EXTINF:-1 tvg-name="Alikhbaria Syria" tvg-logo="https://amirtv.surge.sh/img/v7/channels/alikhbaria-syria-53002-b.png" group-title="سوريا",Alikhbaria Syria
+http://185.9.2.18/chid_423/index.m3u8
+#EXTINF:-1 tvg-name="Althania" tvg-logo="https://amirtv.surge.sh/img/v7/channels/althania-53003-b.png" group-title="سوريا",Althania
+https://live.kwikmotion.com/syriatv02live/syriatv02.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Damascus Radio" tvg-logo="https://amirtv.surge.sh/img/v7/channels/damascus-radio-53004-b.png" group-title="سوريا",Damascus Radio
+https://radiodamascus.ortas.live/RDimshq/RDimshqLive/playlist.m3u8
+#EXTINF:-1 tvg-name="Halab Today TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/halab-today-tv-53005-b.png" group-title="سوريا",Halab Today TV
+https://halabtoday-live.lg.mncdn.com/halabtoday/livestream/playlist.m3u8
+#EXTINF:-1 tvg-name="Prime" tvg-logo="https://amirtv.surge.sh/img/v7/channels/prime-53006-b.png" group-title="سوريا",Prime
+https://mn-nl.mncdn.com/primetv/live/index.m3u8
+#EXTINF:-1 tvg-name="Rojava TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/rojava-tv-53007-b.png" group-title="سوريا",Rojava TV
+https://hlspackager.akamaized.net/live/DB/ROJAVA_HD/HLS/ROJAVA_HD.m3u8
+#EXTINF:-1 tvg-name="Ronahi TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/ronahi-tv-53008-b.png" group-title="سوريا",Ronahi TV
+https://hlspackager.akamaized.net/live/DB/RONAHI_TV/HLS/RONAHI_TV.m3u8
+#EXTINF:-1 tvg-name="Syria TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/syria-tv-53009-b.png" group-title="سوريا",Syria TV
+https://live.kwikmotion.com/syriatvlive/syriatv.smil/playlist_dvr.m3u8
+#EXTINF:-1 tvg-name="Welat TV" tvg-logo="https://amirtv.surge.sh/img/v7/channels/welat-tv-53010-b.png" group-title="سوريا",Welat TV
+https://stream.badinan.xyz/welat/tv/playlist.m3u8
